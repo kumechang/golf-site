@@ -1952,6 +1952,16 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "田村市運動公園",
+      "prefecture": "福島県",
+      "municipality": "田村市",
+      "municipality_code": "07211",
+      "source_url": "https://tamura-sportspark.com/facility",
+      "surveyed_at": "2026-11-30T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "福島県",
@@ -4181,7 +4191,7 @@
       "prefecture": "埼玉県",
       "municipality": "熊谷市",
       "municipality_code": "11202",
-      "source_url": "https://www.city.kumagaya.lg.jp/shisetsu/sports/tonesou.html",
+      "source_url": "https://www.city.kumagaya.lg.jp/shisei/shisetsu/1003437/1008956/1003456.html",
       "surveyed_at": "2026-10-18T00:11:41Z",
       "flags": []
     },
@@ -4191,7 +4201,7 @@
       "prefecture": "埼玉県",
       "municipality": "熊谷市",
       "municipality_code": "11202",
-      "source_url": "https://www.city.kumagaya.lg.jp/shisetsu/sports/konansogokoen.html",
+      "source_url": "https://www.city.kumagaya.lg.jp/shisei/shisetsu/1003437/1008956/1003457.html",
       "surveyed_at": "2026-10-18T00:11:41Z",
       "flags": []
     },
@@ -4201,7 +4211,7 @@
       "prefecture": "埼玉県",
       "municipality": "熊谷市",
       "municipality_code": "11202",
-      "source_url": "https://www.city.kumagaya.lg.jp/kumagaya-sc/facility-map/index.html",
+      "source_url": "https://www.city.kumagaya.lg.jp/kumagaya/1005730.html",
       "surveyed_at": "2026-10-18T00:11:41Z",
       "flags": []
     },
@@ -7877,6 +7887,36 @@
       "municipality_code": "19209",
       "source_url": "https://www.city.hokuto.yamanashi.jp/docs/1300.html",
       "surveyed_at": "2026-10-17T23:55:26Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "やはた公園",
+      "prefecture": "山梨県",
+      "municipality": "甲斐市",
+      "municipality_code": "19210",
+      "source_url": "https://www.city.kai.yamanashi.jp/page/4597.html",
+      "surveyed_at": "2026-11-30T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "中下条公園",
+      "prefecture": "山梨県",
+      "municipality": "甲斐市",
+      "municipality_code": "19210",
+      "source_url": "https://www.city.kai.yamanashi.jp/page/4563.html",
+      "surveyed_at": "2026-11-30T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "鳥ヶ池芝生公園",
+      "prefecture": "山梨県",
+      "municipality": "甲斐市",
+      "municipality_code": "19210",
+      "source_url": "https://www.city.kai.yamanashi.jp/page/4575.html",
+      "surveyed_at": "2026-11-30T00:00:00Z",
       "flags": []
     },
     {
@@ -17496,6 +17536,16 @@
       "municipality_code": "45201",
       "source_url": "https://www.city.miyazaki.miyazaki.jp/health/sports/8689.html",
       "surveyed_at": "2026-10-17T23:53:14Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "中郷市民広場",
+      "prefecture": "宮崎県",
+      "municipality": "都城市",
+      "municipality_code": "45202",
+      "source_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9638.html",
+      "surveyed_at": "2026-11-30T00:00:00Z",
       "flags": []
     },
     {
