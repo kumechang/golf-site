@@ -28,7 +28,7 @@ const residentOnly = !!e.target && /在住|在勤|在学|お住まい|住民|市
 const telHref = e.contactPhone ? `tel:${e.contactPhone.replace(/-/g, '')}` : null;
 ---
 
-<li class={`break-inside-avoid rounded-xl border p-4 sm:p-5 ${wrap}`} data-event data-end={variant === 'upcoming' ? e.end ?? undefined : undefined} data-deadline={variant === 'upcoming' ? e.deadline ?? undefined : undefined}>
+<li id={`ev-${e.id}`} class={`break-inside-avoid rounded-xl border p-4 sm:p-5 ${wrap}`} data-event data-end={variant === 'upcoming' ? e.end ?? undefined : undefined} data-deadline={variant === 'upcoming' ? e.deadline ?? undefined : undefined}>
   <Heading class="text-lg font-bold leading-snug text-slate-900">{e.name}</Heading>
 
   <div class="mt-2 flex flex-wrap gap-2">
