@@ -4,6 +4,7 @@ import Breadcrumb from '../../../components/Breadcrumb.astro';
 import PrefEventCard from '../../../components/PrefEventCard.astro';
 import { loadPrefEvents, type PrefSummary } from '../../../data/pref-events';
 import { todayJst } from '../../../data/events';
+import { eventLd } from '../../../data/event-jsonld';
 
 export function getStaticPaths() {
   const today = todayJst();
@@ -63,6 +64,11 @@ const breadcrumbItems = [
   { name: '地域別の大会予定表', href: '/community/events/' },
   { name: s.name, href: Astro.url.pathname },
 ];
+// 検索エンジン向けの構造化データ（Event）。これから開かれる、会場の分かる、中止・延期でないものだけ（src/data/event-jsonld.ts）
+const pageBase = new URL(Astro.url.pathname, Astro.site).toString();
+const eventsJsonLd = s.indexable
+  ? upOpen.map((e) => eventLd({ name: e.name, start: e.start, end: e.end, venue: e.venue, municipality: e.municipality, prefecture: s.name, organizer: e.organizer, fee: e.fee, cancelled: e.cancelled, postponed: e.postponed, pageUrl: `${pageBase}#ev-${e.id}`, sourceUrl: e.sourceUrl }, today)).filter((x) => x !== null)
+  : [];
 const h2 = 'mt-12 text-2xl font-bold leading-snug text-slate-900';
 const link = 'font-bold text-green-800 underline underline-offset-2 hover:text-green-900';
 ---
@@ -203,6 +209,7 @@ const link = 'font-bold text-green-800 underline underline-offset-2 hover:text-g
       </ul>
     </section>
   </div>
+  {eventsJsonLd.length > 0 && <script type="application/ld+json" set:html={JSON.stringify(eventsJsonLd)} />}
 </BaseLayout>
 
 <script>

@@ -5,6 +5,7 @@ import EventCard from '../../../components/EventCard.astro';
 import { getPrefectureBySlug } from '../../../data/prefectures';
 import { loadPrefEvents } from '../../../data/pref-events';
 import { prefectures } from '../../../data/prefectures';
+import { eventLd } from '../../../data/event-jsonld';
 import { loadEvents, groupEvents, todayJst, jstDate, daysBetween, STALE_DAYS } from '../../../data/events';
 
 const title = 'グラウンドゴルフの大会予定表｜県ごとに探す';
@@ -44,6 +45,12 @@ const breadcrumbItems = [
   { name: '地域別の大会予定表', href: Astro.url.pathname },
 ];
 
+// 検索エンジン向けの構造化データ（Event）。協会などの予定表のうち、これから開かれる、会場の分かるものだけ（src/data/event-jsonld.ts）
+const hubBase = new URL(Astro.url.pathname, Astro.site).toString();
+const hubEvents = [...groups.flatMap((g) => g.events), ...wide];
+const eventsJsonLd = hubEvents
+  .map((e) => eventLd({ name: e.name, start: e.start, end: e.end, venue: e.venue, municipality: e.city, prefecture: e.prefecture, organizer: e.organizer, fee: null, pageUrl: `${hubBase}#ev-${e.id}`, sourceUrl: e.sourceUrl }, today))
+  .filter((x) => x !== null);
 const h2 = 'mt-12 text-2xl font-bold leading-snug text-slate-900';
 const link = 'font-bold text-green-800 underline underline-offset-2 hover:text-green-900';
 ---
@@ -198,6 +205,7 @@ const link = 'font-bold text-green-800 underline underline-offset-2 hover:text-g
       </ul>
     </section>
   </div>
+  {eventsJsonLd.length > 0 && <script type="application/ld+json" set:html={JSON.stringify(eventsJsonLd)} />}
 </BaseLayout>
 
 <script>

@@ -2,7 +2,7 @@
 // dist/ の全HTMLを読み、公開前に直せる不具合を一覧にする（外部サイトは見ない。外部リンクの確認は scripts/places/check-links.mjs）。
 //  - 内部リンク切れ・#アンカー切れ  - title/description の欠け・重複・長さ  - h1 が1つでないページ
 //  - alt の無い画像  - Amazon リンクの tag 欠け  - サイトマップのページが noindex のもの / canonical 欠け
-//  - 禁止語（運営者が決めた言葉づかい）の混入
+//  - 禁止語（運営者が決めた言葉づかい）の混入  - 構造化データ（JSON-LD）の不備（Event の必須項目、終わったEvent、画面に無い名前）
 import { readdirSync, readFileSync, statSync, existsSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -53,6 +53,18 @@ for (const [u, html] of pages) {
       if (!target && !isFile) { add('内部リンク切れ', u, href); continue; }
       if (hash && target && !idsOf(pages.get(target)).has(hash)) add('#アンカー切れ', u, href);
     } else if (hash && !ids.has(hash)) add('#アンカー切れ', u, href);
+  }
+  // 構造化データ（JSON-LD）: 読めること、Event は必須項目があり、終わったものでなく、画面に名前が出ていること
+  const visible = textOf(html.replace(/<script[\s\S]*?<\/script>/g, ''));
+  for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+    let j;
+    try { j = JSON.parse(m[1]); } catch { add('構造化データが読めない', u); continue; }
+    for (const x of Array.isArray(j) ? j : [j]) {
+      if (x?.['@type'] !== 'Event') continue;
+      for (const k of ['name', 'startDate', 'location']) if (!x[k]) add('Event に必須項目が無い', u, `${x.name ?? '?'}: ${k}`);
+      if (x.startDate && (x.endDate ?? x.startDate) < new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10)) add('Event が終わっている', u, `${x.name}（${x.startDate}）`);
+      if (x.name && !visible.includes(x.name)) add('Event の名前が画面に無い', u, x.name);
+    }
   }
   const main = textOf(html.match(/<main[\s\S]*<\/main>/)?.[0] ?? html);
   for (const re of FORBIDDEN) {
