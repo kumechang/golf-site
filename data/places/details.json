@@ -9745,6 +9745,90 @@
       "source_kind": "municipal",
       "source_url": "https://www.city.hioki.kagoshima.jp/shakyo02/shisetsu/taiku/030.html",
       "fetched_at": "2026-11-26T00:00:00Z"
+    },
+    {
+      "municipality_code": "08220",
+      "municipality": "つくば市",
+      "prefecture": "茨城県",
+      "name": "つくばウェルネスパーク エリアC スポーツフィールド(多目的広場)",
+      "address": null,
+      "phone": "029-867-5210",
+      "phone_is_contact": false,
+      "source_kind": "municipal",
+      "source_url": "https://tsukuba-wp.com/location/%e3%82%a8%e3%83%aa%e3%82%a2%ef%bd%83%e3%80%80%e3%82%b9%e3%83%9d%e3%83%bc%e3%83%84%e3%83%95%e3%82%a3%e3%83%bc%e3%83%ab%e3%83%89-2/",
+      "fetched_at": "2026-12-06T00:00:00Z"
+    },
+    {
+      "municipality_code": "11222",
+      "municipality": "越谷市",
+      "prefecture": "埼玉県",
+      "name": "しらこばと運動公園第2競技場",
+      "address": "埼玉県越谷市大字砂原39番地",
+      "phone": "048-971-3230",
+      "phone_is_contact": false,
+      "source_kind": "municipal",
+      "source_url": "https://www.city.koshigaya.saitama.jp/toiawase/shisetsu/sportskouen/kyogijo/shirakobato-dai2.html",
+      "fetched_at": "2026-12-06T00:00:00Z"
+    },
+    {
+      "municipality_code": "45202",
+      "municipality": "都城市",
+      "prefecture": "宮崎県",
+      "name": "横市市民広場",
+      "address": "宮崎県都城市蓑原町1624番地",
+      "phone": "0986-23-9546",
+      "phone_is_contact": true,
+      "source_kind": "municipal",
+      "source_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9634.html",
+      "fetched_at": "2026-12-06T00:00:00Z"
+    },
+    {
+      "municipality_code": "45202",
+      "municipality": "都城市",
+      "prefecture": "宮崎県",
+      "name": "鷹尾市民広場",
+      "address": "宮崎県都城市蓑原町3037番地",
+      "phone": "0986-23-9546",
+      "phone_is_contact": true,
+      "source_kind": "municipal",
+      "source_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9633.html",
+      "fetched_at": "2026-12-06T00:00:00Z"
+    },
+    {
+      "municipality_code": "10207",
+      "municipality": "館林市",
+      "prefecture": "群馬県",
+      "name": "つつじが岡公園",
+      "address": "群馬県館林市つつじ町553-7外",
+      "phone": "0276-47-5155",
+      "phone_is_contact": true,
+      "source_kind": "municipal",
+      "source_url": "https://www.city.tatebayashi.gunma.jp/s068/map/010/20201030142921.html",
+      "fetched_at": "2026-12-06T00:00:00Z"
+    },
+    {
+      "municipality_code": "10207",
+      "municipality": "館林市",
+      "prefecture": "群馬県",
+      "name": "多々良沼公園",
+      "address": "群馬県館林市高根町749-1外",
+      "phone": "0276-47-5155",
+      "phone_is_contact": true,
+      "source_kind": "municipal",
+      "source_url": "https://www.city.tatebayashi.gunma.jp/s068/map/030/20201030143301.html",
+      "fetched_at": "2026-12-06T00:00:00Z"
+    },
+    {
+      "municipality_code": "35201",
+      "municipality": "下関市",
+      "prefecture": "山口県",
+      "name": "乃木浜総合公園グラウンド・ゴルフ場",
+      "address": null,
+      "phone": "083-231-1933",
+      "phone_is_contact": true,
+      "source_kind": "municipal",
+      "source_url": "https://www.city.shimonoseki.lg.jp/soshiki/76/3940.html",
+      "fetched_at": "2026-12-06T00:00:00Z"
     }
   ]
 }

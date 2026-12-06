@@ -531,6 +531,18 @@
     {
       "source_url": "https://www.city.itoshima.lg.jp/c012/index.html",
       "exclude": true
+    },
+    {
+      "source_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/oshitate/index.html",
+      "exclude": true
+    },
+    {
+      "source_url": "https://www.city.nagasaki.lg.jp/page/1677.html",
+      "exclude": true
+    },
+    {
+      "source_url": "https://www.city.hashimoto.lg.jp/material/files/group/64/R8_sports_youkou.pdf",
+      "exclude": true
     }
   ]
 }
