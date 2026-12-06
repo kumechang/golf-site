@@ -2313,6 +2313,16 @@
     },
     {
       "kind": "facility",
+      "name": "つくばウェルネスパーク エリアC スポーツフィールド(多目的広場)",
+      "prefecture": "茨城県",
+      "municipality": "つくば市",
+      "municipality_code": "08220",
+      "source_url": "https://tsukuba-wp.com/location/%e3%82%a8%e3%83%aa%e3%82%a2%ef%bd%83%e3%80%80%e3%82%b9%e3%83%9d%e3%83%bc%e3%83%84%e3%83%95%e3%82%a3%e3%83%bc%e3%83%ab%e3%83%89-2/",
+      "surveyed_at": "2026-12-06T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "東光台運動公園",
       "prefecture": "茨城県",
       "municipality": "つくば市",
@@ -3445,6 +3455,16 @@
     },
     {
       "kind": "facility",
+      "name": "つつじが岡公園",
+      "prefecture": "群馬県",
+      "municipality": "館林市",
+      "municipality_code": "10207",
+      "source_url": "https://www.city.tatebayashi.gunma.jp/s068/map/010/20201030142921.html",
+      "surveyed_at": "2026-12-06T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "ブルドックTCCフィールド高根(高根運動場)",
       "prefecture": "群馬県",
       "municipality": "館林市",
@@ -3461,6 +3481,16 @@
       "municipality_code": "10207",
       "source_url": "https://www.city.tatebayashi.gunma.jp/s094/map/050/20201105162456.html",
       "surveyed_at": "2026-10-17T22:15:52Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "多々良沼公園",
+      "prefecture": "群馬県",
+      "municipality": "館林市",
+      "municipality_code": "10207",
+      "source_url": "https://www.city.tatebayashi.gunma.jp/s068/map/030/20201030143301.html",
+      "surveyed_at": "2026-12-06T00:00:00Z",
       "flags": []
     },
     {
@@ -4593,6 +4623,26 @@
       "municipality_code": "11222",
       "source_url": "https://www.city.koshigaya.saitama.jp/toiawase/shisetsu/sportskouen/kyogijo/shirakobato-kyougijou.html",
       "surveyed_at": "2026-10-18T00:11:16Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "しらこばと運動公園第2競技場",
+      "prefecture": "埼玉県",
+      "municipality": "越谷市",
+      "municipality_code": "11222",
+      "source_url": "https://www.city.koshigaya.saitama.jp/toiawase/shisetsu/sportskouen/kyogijo/shirakobato-dai2.html",
+      "surveyed_at": "2026-12-06T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "総合公園多目的運動場",
+      "prefecture": "埼玉県",
+      "municipality": "越谷市",
+      "municipality_code": "11222",
+      "source_url": "https://kyuujyou.kosi-kanri.com/facility02/",
+      "surveyed_at": "2026-12-06T00:00:00Z",
       "flags": []
     },
     {
@@ -15294,6 +15344,16 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "乃木浜総合公園グラウンド・ゴルフ場",
+      "prefecture": "山口県",
+      "municipality": "下関市",
+      "municipality_code": "35201",
+      "source_url": "https://www.city.shimonoseki.lg.jp/soshiki/76/3940.html",
+      "surveyed_at": "2026-12-06T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "山口県",
@@ -17546,6 +17606,26 @@
       "municipality_code": "45202",
       "source_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9638.html",
       "surveyed_at": "2026-11-30T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "横市市民広場",
+      "prefecture": "宮崎県",
+      "municipality": "都城市",
+      "municipality_code": "45202",
+      "source_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9634.html",
+      "surveyed_at": "2026-12-06T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "鷹尾市民広場",
+      "prefecture": "宮崎県",
+      "municipality": "都城市",
+      "municipality_code": "45202",
+      "source_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9633.html",
+      "surveyed_at": "2026-12-06T00:00:00Z",
       "flags": []
     },
     {
