@@ -240,20 +240,6 @@
       "surveyed_at": "2026-11-24T00:00:00Z"
     },
     {
-      "id": "G-11225-018",
-      "prefecture": "埼玉県",
-      "municipality": "入間市",
-      "municipality_code": "11225",
-      "name": "高倉グラウンドゴルフ愛好会",
-      "kind": "同好会",
-      "place": null,
-      "schedule": "学校開放の予約枠 2026年11月7日・21日・28日 9:00〜12:30",
-      "source_url": "https://www.city.iruma.saitama.jp/material/files/group/39/081029toyooka.pdf",
-      "source_year": null,
-      "stale": false,
-      "surveyed_at": "2026-11-24T00:00:00Z"
-    },
-    {
       "id": "G-11231-019",
       "prefecture": "埼玉県",
       "municipality": "桶川市",
