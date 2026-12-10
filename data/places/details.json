@@ -522,18 +522,6 @@
       "municipality_code": "05210",
       "municipality": "由利本荘市",
       "prefecture": "秋田県",
-      "name": "ナイスアリーナ(由利本荘アリーナ)",
-      "address": null,
-      "phone": null,
-      "phone_is_contact": false,
-      "source_kind": "web",
-      "source_url": "https://www.city.yurihonjo.lg.jp/1001503/1002095/1002108/1003651.html",
-      "fetched_at": "2026-10-20T00:40:00Z"
-    },
-    {
-      "municipality_code": "05210",
-      "municipality": "由利本荘市",
-      "prefecture": "秋田県",
       "name": "ぽぽろっこグラウンドゴルフ場",
       "address": "秋田県由利本荘市岩谷町字西越36",
       "phone": "0184-62-1126",
@@ -4980,18 +4968,6 @@
       "phone_is_contact": false,
       "source_kind": "web",
       "source_url": "https://www.city.toyokawa.lg.jp/shisetsu/sports_sushisetsu/16547.html",
-      "fetched_at": "2026-10-20T00:40:00Z"
-    },
-    {
-      "municipality_code": "23207",
-      "municipality": "豊川市",
-      "prefecture": "愛知県",
-      "name": "かわしんビクトリースタジアム(豊川公園野球場)",
-      "address": null,
-      "phone": null,
-      "phone_is_contact": false,
-      "source_kind": "web",
-      "source_url": "https://www.city.toyokawa.lg.jp/shisetsu/sports_sushisetsu/16523.html",
       "fetched_at": "2026-10-20T00:40:00Z"
     },
     {
@@ -9660,18 +9636,6 @@
       "phone_is_contact": false,
       "source_kind": "municipal",
       "source_url": "https://www.city.isesaki.lg.jp/kanko_bunka_sports/sports/sportsshisetsu_yagaikatsudoshisetsu/15759.html",
-      "fetched_at": "2026-11-26T00:00:00Z"
-    },
-    {
-      "municipality_code": "13107",
-      "municipality": "墨田区",
-      "prefecture": "東京都",
-      "name": "竪川親水公園 グランドゴルフ場",
-      "address": null,
-      "phone": null,
-      "phone_is_contact": false,
-      "source_kind": "municipal",
-      "source_url": "https://www.city.sumida.lg.jp/sisetu_info/kouen/kunai_park_annai/sumida_park/park61.html",
       "fetched_at": "2026-11-26T00:00:00Z"
     },
     {
