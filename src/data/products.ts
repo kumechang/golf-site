@@ -256,8 +256,8 @@ export const products: Product[] = [
     priceCheckedAt: '2026-10-30',
     setContents: 'ボールポーチ本体',
     material: '合成繊維',
-    recommendedFor: 'ベルトなどに付けてボールを携帯したい方',
-    reasonSelected: 'HATACHI公式のフック式ポーチで、ベルト等に取り付けてボールを持ち運びやすい。',
+    recommendedFor: 'ズボンに差し込んでボールを携帯したい方',
+    reasonSelected: 'HATACHIのフック式ポーチで、ズボンに差し込んで使い、ボールを1個収納できる。',
     tags: ['under-10000', 'gift', 'accessory'],
   },
   {
@@ -474,7 +474,7 @@ export const products: Product[] = [
     priceYen: 1140,
     priceBand: 'entry',
     priceCheckedAt: '2026-10-30',
-    setContents: 'ボール（「3ピース」が構造か個数かは商品ページで確認できていません）',
+    setContents: 'ボール（中実3層構造。メーカーの商品ページに日本グラウンド・ゴルフ協会認定品の記載あり）',
     material: 'プラスチック（商品ページの記載）',
     recommendedFor: 'JGGAの認定品と記載されたボールを探している方、予備球を探している方',
     reasonSelected:

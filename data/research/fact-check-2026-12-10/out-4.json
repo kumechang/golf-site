@@ -1,0 +1,714 @@
+[
+ {
+  "slug": "tournament-overview",
+  "claim": "日本グラウンド・ゴルフ協会（JGGA）の大会情報ページには、全国交歓大会、全国レディス交歓大会、各地のブロック大会などが主催大会として掲載されています。",
+  "verdict": "ok",
+  "evidence": "「日本グラウンド・ゴルフ協会 主催大会」の表に第39回全国交歓大会、第20回全国レディス交歓大会、8ブロック大会、第21回ジュニア発祥地大会が載る。ほかに第80回国民スポーツ大会も掲載。",
+  "source_url": "https://www.groundgolf.or.jp/tournaments/thisyear-tournaments/",
+  "suggestion": null
+ },
+ {
+  "slug": "tournament-overview",
+  "claim": "ブロック大会は、いくつかの都道府県をまとめた地域の大会です。JGGAの大会情報ページに、北海道・東北、関東、北信越、東海、近畿、中国、四国、九州の8つが、JGGAの主催大会として掲載されています。",
+  "verdict": "ok",
+  "evidence": "2026年の表に北海道・東北/関東/北信越/東海/近畿/中国/四国/九州の各ブロック大会が主催大会として載る。",
+  "source_url": "https://www.groundgolf.or.jp/tournaments/thisyear-tournaments/",
+  "suggestion": null
+ },
+ {
+  "slug": "tournament-overview",
+  "claim": "全国交歓大会、全国レディス交歓大会、ジュニア発祥地大会などが、JGGAの主催大会として掲載されています。",
+  "verdict": "ok",
+  "evidence": "3大会とも主催大会の表に掲載（ジュニア発祥地大会は第21回・鳥取県・8月）。",
+  "source_url": "https://www.groundgolf.or.jp/tournaments/thisyear-tournaments/",
+  "suggestion": null
+ },
+ {
+  "slug": "tournament-overview",
+  "claim": "全国規模の大会の参加資格は、当サイトでは確認できていません。「レディス」「ジュニア」など対象が名前に出ている大会も、要項で確認してください。",
+  "verdict": "fix",
+  "evidence": "JGGAの今年度ページから要項PDFが読める。全国交歓大会は「２０２６年度…日本グラウンド・ゴルフ協会登録会員とする。」。レディス大会は登録女性会員。",
+  "source_url": "https://www.groundgolf.or.jp/fileManager/public/pdf/2026%E5%85%A8%E5%9B%BD.pdf",
+  "suggestion": "全国規模の大会の参加資格は、JGGAが掲載している要項で確認できます。第39回全国交歓大会（2026年10月、鳥取県）の要項では、参加資格は2026年度のJGGA登録会員で、参加は前年度の登録会員数による参加割当を基準とする、とされていました。第20回全国レディス交歓大会の要項では登録女性会員でした。ジュニア発祥地大会の要項は確認できていません。"
+ },
+ {
+  "slug": "tournament-overview",
+  "claim": "全国規模の大会と、北信越以外のブロック大会の参加資格：各大会の要項、または主催者へ",
+  "verdict": "fix",
+  "evidence": "関東ブロック要項は「２０２６年度…登録会員とする。」、四国ブロック要項は「…登録会員に限る。」。北海道・東北/東海/近畿/中国/九州は画像PDFで本文を読めず未確認。",
+  "source_url": "https://www.groundgolf.or.jp/fileManager/public/pdf/2026%E9%96%A2%E6%9D%B1%E5%A4%A7%E4%BC%9A%E8%A6%81%E9%A0%85.pdf",
+  "suggestion": "全国規模の大会、関東ブロック、四国ブロックの要項では、参加資格は2026年度のJGGA登録会員でした。北海道・東北、東海、近畿、中国、九州のブロック大会の参加資格は、要項の本文を読めておらず確認できていません。各大会の要項、または主催者へ"
+ },
+ {
+  "slug": "tournament-overview",
+  "claim": "出場の決まり方（予選、推薦、抽選などの仕組みがあるか）：JGGAの公開情報では確認できていません。各大会の要項、または都道府県のグラウンド・ゴルフ協会へ",
+  "verdict": "fix",
+  "evidence": "全国交歓大会要項に「参加申込は、各都道府県協会でとりまとめ…参加割当表に基づいて」とあり、登録会員数による参加割当が書かれている。予選の有無は書かれていない。",
+  "source_url": "https://www.groundgolf.or.jp/fileManager/public/pdf/2026%E5%85%A8%E5%9B%BD.pdf",
+  "suggestion": "出場の決まり方：全国交歓大会の要項では、参加は前年度の登録会員数による参加割当を基準とし、申込は各都道府県協会でとりまとめるとされています。予選などの有無は要項に書かれていません。各大会の要項、または都道府県のグラウンド・ゴルフ協会へ"
+ },
+ {
+  "slug": "tournament-overview",
+  "claim": "登録会員を参加資格とする大会があります。一例が、令和8年度の北信越ブロック交歓大会の要項です。",
+  "verdict": "ok",
+  "evidence": "北信越要項「令和 8 年度…協会登録会員とする。」（期日 令和8年5月13日、主管 福井県協会）。",
+  "source_url": "https://www.groundgolf.or.jp/fileManager/public/pdf/2026%E5%8C%97%E4%BF%A1%E8%B6%8A.pdf",
+  "suggestion": null
+ },
+ {
+  "slug": "tournament-overview",
+  "claim": "申込先はJGGAではなく、主管の県協会でした。クラブとボールはJGGA認定品とする条件も書かれていました",
+  "verdict": "ok",
+  "evidence": "北信越要項: 主管・申込先は福井県グラウンド・ゴルフ協会、「クラブ、ボールはＪＧＧＡ認定品とする。」",
+  "source_url": "https://www.groundgolf.or.jp/fileManager/public/pdf/2026%E5%8C%97%E4%BF%A1%E8%B6%8A.pdf",
+  "suggestion": null
+ },
+ {
+  "slug": "tournament-overview",
+  "claim": "登録の方法や費用は当サイトでは確認できていないため、お住まいの都道府県のグラウンド・ゴルフ協会や地域のクラブにお問い合わせください。",
+  "verdict": "fix",
+  "evidence": "JGGA FAQ「都道府県協会を通して日本協会へ登録することで会員になる」。会員規程第3条に会費（正会員 年20,000円、普通会員 年500円）。個人の登録区分や都道府県協会側の費用は規程から分からない。",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": "日本グラウンド・ゴルフ協会（JGGA）の登録は、お住まいの地域の都道府県協会を通して行うとされています。会員規程には、JGGAへの会費として正会員が年20,000円、普通会員が年500円と定められています。個人が登録する場合の区分や、都道府県協会・クラブ側で別に必要になる費用は確認できていないため、お住まいの都道府県のグラウンド・ゴルフ協会や地域のクラブにお問い合わせください。"
+ },
+ {
+  "slug": "tournament-overview",
+  "claim": "登録の区分、費用、手続き：お住まいの都道府県のグラウンド・ゴルフ協会、または地域のクラブへ",
+  "verdict": "unverified",
+  "evidence": "手続きの流れ（都道府県協会経由）と会員規程上の会費はJGGAサイトで確認できるが、個人の区分と実際の負担額は分からないため、聞き先の案内自体は妥当。上の項目の修正に合わせて「手続きは都道府県協会経由」と書き分けるとよい。",
+  "source_url": "https://www.groundgolf.or.jp/organization/membership-rules/",
+  "suggestion": "登録の区分、費用：お住まいの都道府県のグラウンド・ゴルフ協会、または地域のクラブへ（JGGAへの登録は都道府県協会を通して行います）"
+ },
+ {
+  "slug": "tournament-overview",
+  "claim": "一方、香川県の2026年の大会の要項では、参加資格が「県GG協会会員および一般愛好者」とされていました。",
+  "verdict": "ok",
+  "evidence": "要項［５］参加資格「県ＧＧ協会会員および一般愛好者」。大会は2026年10月1日、高松市立東部運動公園。",
+  "source_url": "https://www.pref.kagawa.lg.jp/documents/55375/15groundgolf.pdf",
+  "suggestion": null
+ },
+ {
+  "slug": "tournament-overview",
+  "claim": "香川県の2026年の大会（みなスポ!かがわ2026グラウンド・ゴルフ【東】大会）",
+  "verdict": "ok",
+  "evidence": "要項の題名は「みなスポ！かがわ2026グラウンド・ゴルフ【東】大会」。",
+  "source_url": "https://www.pref.kagawa.lg.jp/documents/55375/15groundgolf.pdf",
+  "suggestion": null
+ },
+ {
+  "slug": "tournament-overview",
+  "claim": "北信越の要項と香川県の要項には、用具をJGGA認定品とする条件がありました。",
+  "verdict": "ok",
+  "evidence": "北信越:「クラブ、ボールはＪＧＧＡ認定品」。香川:「用具は…日本グラウンド・ゴルフ協会認定品を使用すること」。",
+  "source_url": "https://www.pref.kagawa.lg.jp/documents/55375/15groundgolf.pdf",
+  "suggestion": null
+ },
+ {
+  "slug": "tournament-overview",
+  "claim": "JGGAの会員規程には、入会申請は都道府県のグラウンド・ゴルフ協会が取りまとめること、会員の有効期間は4月1日から翌年3月31日までであることが書かれています。",
+  "verdict": "ok",
+  "evidence": "第7条「都道府県…協会は、各入会申請を取りまとめ」、第5条「毎年4月1日から翌年の3月31日まで」。",
+  "source_url": "https://www.groundgolf.or.jp/organization/membership-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "tournament-overview",
+  "claim": "会員規程の第8条には、会員は日本協会と市町村・都道府県の各協会の事業等に参加ができる、とあります。",
+  "verdict": "ok",
+  "evidence": "第8条「会員は本会及び市町村、都道府県の各協会の実施する事業等に参加ができる」。",
+  "source_url": "https://www.groundgolf.or.jp/organization/membership-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "tournament-overview",
+  "claim": "会員でないと出られない、とは書かれていません。",
+  "verdict": "ok",
+  "evidence": "第8条は会員にできることの記述で、非会員の参加可否には触れていない。",
+  "source_url": "https://www.groundgolf.or.jp/organization/membership-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "tournament-overview",
+  "claim": "一部の自治体の市民大会の要項では、参加できる方を市内在住・在勤・在学の方としていました。用具を主催者が用意するとしている例や、初心者向けのチーム編成を記載し、用具の貸出を記載している例もあります。",
+  "verdict": "unverified",
+  "evidence": "本文に出典リンクがなく、該当する自治体の要項は今回確認できていない。",
+  "source_url": "https://www.groundgolf.or.jp/fileManager/public/pdf/2026%E5%85%A8%E5%9B%BD.pdf",
+  "suggestion": "一部の自治体の市民大会の要項に、参加できる方を市内在住・在勤・在学の方としている例があります。（出典の自治体名と要項へのリンクを添える。添えられない場合は削除）"
+ },
+ {
+  "slug": "tournament-overview",
+  "claim": "「交歓」は親睦を深めるという意味の言葉です。",
+  "verdict": "ok",
+  "evidence": "北信越要項の趣旨「…会員の親睦と広く楽しむスポーツの意義・高揚を図り」。国語辞典的な語義で、JGGA固有の定義ではない。",
+  "source_url": "https://www.groundgolf.or.jp/fileManager/public/pdf/2026%E5%8C%97%E4%BF%A1%E8%B6%8A.pdf",
+  "suggestion": null
+ },
+ {
+  "slug": "tournament-overview",
+  "claim": "確認した要項には、ゴルフのハンディキャップのような仕組みは出てきませんでした。",
+  "verdict": "ok",
+  "evidence": "北信越・香川・全国・関東・四国の要項に該当する記載なし（今回読めた要項の範囲）。",
+  "source_url": "https://www.groundgolf.or.jp/fileManager/public/pdf/2026%E5%85%A8%E5%9B%BD.pdf",
+  "suggestion": null
+ },
+ {
+  "slug": "tournament-overview",
+  "claim": "全国レディス交歓大会（FAQ・参加資格）／本文「ジュニア発祥地大会」の参加資格",
+  "verdict": "unverified",
+  "evidence": "ジュニア発祥地大会の要項PDFはJGGA今年度ページにリンクがなく未確認。",
+  "source_url": "https://www.groundgolf.or.jp/tournaments/thisyear-tournaments/",
+  "suggestion": null
+ },
+ {
+  "slug": "tournament-overview",
+  "claim": "JGGAが主催する大会は、次のページに掲載されています。（今年度の大会／今後の大会予定）",
+  "verdict": "ok",
+  "evidence": "「今年度の大会」ページは存在し、2026年大会スケジュールを掲載。「今後の大会予定」はサイトのナビに存在。",
+  "source_url": "https://www.groundgolf.or.jp/tournaments/thisyear-tournaments/",
+  "suggestion": null
+ },
+ {
+  "slug": "tournament-overview",
+  "claim": "videos: 主催事業「第8回所長杯グラウンド・ゴルフ大会」（新潟県少年自然の家）／令和8年 東蟹谷三世代交流グランドゴルフ大会（東蟹谷公民館）",
+  "verdict": "unverified",
+  "evidence": "YouTube動画のタイトル・投稿者名は今回確認していない。",
+  "source_url": "https://www.youtube.com/",
+  "suggestion": "確認後に必要なら修正（事実関係は動画ページで照合）"
+ },
+ {
+  "slug": "how-to-hit-and-distance",
+  "claim": "日本グラウンド・ゴルフ協会（JGGA）の標準コースは、50m・30m・25m・15mが各2ホールの、合計8ホールです",
+  "verdict": "ok",
+  "evidence": "ルール第16条「標準コースは、50ｍ、30ｍ、25ｍ、15ｍ 各2ホールの合計8ホール」。",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "how-to-hit-and-distance",
+  "claim": "ただし、場所によってホール数や距離が異なるコースもあります。",
+  "verdict": "ok",
+  "evidence": "JGGA「グラウンド・ゴルフとは？」:「場所によって距離やホールポストの数を自由に設定でき」。",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": null
+ },
+ {
+  "slug": "how-to-hit-and-distance",
+  "claim": "JGGAのルールでは、ゲーム中は、いかなる打球練習（ボールを打つ練習）も禁止されており、違反すると1打が加えられます。",
+  "verdict": "ok",
+  "evidence": "第6条「ゲーム中いかなる打球練習も行ってはならない。…1打付加する。」",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "how-to-hit-and-distance",
+  "claim": "JGGAのルールには、「打つとき、人的な援助やアドバイスを求めたり、受けたりしてプレーしてはならない（違反は1打付加）」という定めがあります。",
+  "verdict": "fix",
+  "evidence": "第7条は「物的・人的な援助やアドバイス」「…求めたり、受けたりしてプレーしてはならない」。「物的」を含み、本文のかぎ括弧内は原文と一致しない。",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": "JGGAのルール（第7条）には、打つとき、物的・人的な援助やアドバイスなどを求めたり、受けたりしてプレーしてはならず、違反は1打付加という定めがあります。"
+ },
+ {
+  "slug": "how-to-hit-and-distance",
+  "claim": "日本グラウンド・ゴルフ協会（JGGA）のルールでは、打つときに人的な援助やアドバイスを求めたり受けたりしてプレーすることが禁じられており、違反すると1打が付加されます。（FAQ）",
+  "verdict": "ok",
+  "evidence": "第7条に人的な援助・アドバイスの禁止と「1打付加する」。",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "how-to-hit-and-distance",
+  "claim": "ボールは、クラブのヘッドで正しく打つことになっています。ボールを押し出したり、かき寄せたりすると反則で、1打が加えられます（ルール上は「1打付加」）。",
+  "verdict": "ok",
+  "evidence": "第9条「クラブのヘッドで正しく打ち、押し出したりかき寄せたりしない。本条の反則は1打付加」。",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "how-to-hit-and-distance",
+  "claim": "ボールに当たらなかった空振り（ルール上は「から振り」）は、打数に数えません。",
+  "verdict": "ok",
+  "evidence": "第9条「ただし、から振りの場合は打数に数えない。」",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "how-to-hit-and-distance",
+  "claim": "1打目はスタートマットから打ちます。",
+  "verdict": "ok",
+  "evidence": "第4条「スタートマットから打ち始め」。",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "how-to-hit-and-distance",
+  "claim": "ホールインは、ボールが輪の中に入って静止した状態（公式には「トマリ」）です。",
+  "verdict": "ok",
+  "evidence": "第4条「ホールポスト内に静止した状態「トマリ」」。はじめよう頁「ホールイン（入って静止した状態）」。",
+  "source_url": "https://www.groundgolf.or.jp/about/get-started/",
+  "suggestion": null
+ },
+ {
+  "slug": "how-to-hit-and-distance",
+  "claim": "ホールポストは、輪（ホール）と、番号の旗を付けたポールでできています。",
+  "verdict": "unverified",
+  "evidence": "JGGAの頁には「この輪の中にボールを入れます」とあるのみ。旗とポールの構成はJGGAの確認できた頁に記載なし。",
+  "source_url": "https://www.groundgolf.or.jp/about/get-started/",
+  "suggestion": "ホールポストは、ボールを入れる輪（ホール）を備えた用具です。（旗・ポールの構成は書かず、JGGAの記載の範囲にとどめる）"
+ },
+ {
+  "slug": "how-to-hit-and-distance",
+  "claim": "ゴルフはクラブを持ち替えて距離を調整しますが、このゲームでは1本のクラブでプレーするのが一般的です。振りの大きさで調整する方が多いようです",
+  "verdict": "unverified",
+  "evidence": "JGGAのルール・はじめよう頁に、使うクラブの本数や調整のしかたの記載なし（「専用のクラブ」とあるのみ）。「一般的」「多い」を裏づける一次情報は見つからない。",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": "ゴルフはクラブを持ち替えて距離を調整しますが、このゲームでは同じクラブのまま、振りの大きさで調整する方もいます"
+ },
+ {
+  "slug": "how-to-hit-and-distance",
+  "claim": "打面に傾斜をつけないクラブを使い、ボールは主に地面を転がして運びます。",
+  "verdict": "unverified",
+  "evidence": "「ボールが空中を飛ぶことはない」はJGGAの頁で確認できる。クラブの打面に傾斜がないことは、JGGA頁には記載なし。",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "ボールが空中を飛ぶことはなく、地面を転がして運びます。"
+ },
+ {
+  "slug": "how-to-hit-and-distance",
+  "claim": "一般に、クラブは両手で持つ方が多いようです。",
+  "verdict": "overclaim",
+  "evidence": "JGGAのルールに持ち方の記載なし。「一般に」「多い」の根拠がない。",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": "クラブは両手で持つ方法があります。"
+ },
+ {
+  "slug": "how-to-hit-and-distance",
+  "claim": "ゲーム開始前に試し打ちができるかどうかは、会場や主催者によって扱いが異なる可能性があるため、案内に従ってください。",
+  "verdict": "ok",
+  "evidence": "ルールはゲーム中の打球練習を禁止。開始前の扱いは規定されておらず、この記述は「可能性」として妥当。",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "how-to-hit-and-distance",
+  "claim": "練習は、ゲームとは別の時間に行うのが決まりです。",
+  "verdict": "ok",
+  "evidence": "第6条はゲーム中の打球練習を禁止。「別の時間に行う」はその言い換えとして整合。",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "how-to-hit-and-distance",
+  "claim": "videos: 023 channel「グラウンドゴルフ上達の基本」ほか3本",
+  "verdict": "unverified",
+  "evidence": "YouTubeの動画タイトル・投稿者名は今回確認していない。",
+  "source_url": "https://www.youtube.com/",
+  "suggestion": "確認後に必要なら修正"
+ },
+ {
+  "slug": "gift-guide",
+  "claim": "グラウンドゴルフ用品は、贈り物としても選ばれています。",
+  "verdict": "overclaim",
+  "evidence": "贈答での購入実態を示す一次情報なし。",
+  "source_url": "https://www.groundgolf.or.jp/equipment-suppliers/",
+  "suggestion": "グラウンドゴルフ用品は、贈り物にすることもできます。"
+ },
+ {
+  "slug": "gift-guide",
+  "claim": "多くのクラブは右打ち専用・左打ち専用に分かれているため、利き手が分からないまま贈ると使えないことがあります。",
+  "verdict": "ok",
+  "evidence": "HATACHI（パワードソールクラブ3）は右打ち／左打ちを分けて販売。一方でニチヨーF-700・K-210、HATACHI両打者用入門クラブは左右兼用。",
+  "source_url": "https://store.hatachi.jp/collections/groundgolf",
+  "suggestion": null
+ },
+ {
+  "slug": "gift-guide",
+  "claim": "右打ち・左打ちのどちらでも使える「両面打ち」タイプのクラブを選ぶと、利き手の違いによる不都合を避けやすくなります。",
+  "verdict": "ok",
+  "evidence": "ニチヨー「両面打ち『LRモデル』K-210」、HATACHI「両打者用入門クラブ(左右共通)」など左右兼用モデルが現行販売中。",
+  "source_url": "https://nichiyojp.myshopify.com/products.json",
+  "suggestion": null
+ },
+ {
+  "slug": "gift-guide",
+  "claim": "本記事で紹介しているニチヨーの4点セットは、商品ページの仕様欄に「手の向き：両利き」とあります。",
+  "verdict": "unverified",
+  "evidence": "ニチヨー公式ストアの商品一覧にK-1700「特選入門用4点セット」が見当たらない（廃番・Amazon専売の可能性）。Amazonは利用規約上読んでいない。",
+  "source_url": "https://nichiyojp.myshopify.com/products.json",
+  "suggestion": "（確認できるまで「両利き」の記載は外すか、Amazon商品ページの記載として日付を添える）"
+ },
+ {
+  "slug": "gift-guide",
+  "claim": "ニチヨー 特選入門用4点セット K-1700：9,980円（確認日2026-11-10）、クラブ＋ボール＋ケース等の4点セット",
+  "verdict": "unverified",
+  "evidence": "メーカーのストアに同名商品がなく、価格・セット内容を一次情報で確認できない。",
+  "source_url": "https://nichiyojp.myshopify.com/products.json",
+  "suggestion": "メーカー掲載を確認できないため、紹介を見合わせるか「確認できていません」と明記"
+ },
+ {
+  "slug": "gift-guide",
+  "claim": "ニチヨー ホールインワン自宅練習セット：6,480円、ホールポスト・スタートマット等",
+  "verdict": "unverified",
+  "evidence": "メーカーのストアに同名商品がなく確認できない。また本文では「2万円前後」の節に置かれ、価格帯とも合わない。",
+  "source_url": "https://nichiyojp.myshopify.com/products.json",
+  "suggestion": "メーカー掲載を確認できないため、紹介を見合わせるか価格帯の節を移す"
+ },
+ {
+  "slug": "gift-guide",
+  "claim": "すでにグラウンドゴルフを続けていて、次の1本を検討している方には、上位モデル帯のクラブが喜ばれる傾向があります。誕生日や退職祝いなど、特別な機会の贈り物としても選ばれています。",
+  "verdict": "overclaim",
+  "evidence": "「喜ばれる傾向」「選ばれています」を示す調査・出典なし。",
+  "source_url": "https://www.groundgolf.or.jp/equipment-suppliers/",
+  "suggestion": "すでにグラウンドゴルフを続けていて、次の1本を検討している方には、上位モデル帯のクラブも選択肢になります。"
+ },
+ {
+  "slug": "gift-guide",
+  "claim": "ウエストポーチは3,000円台で、小物の節で挙げた価格より少し上になります。",
+  "verdict": "unverified",
+  "evidence": "データは3,141円（Amazon検索結果の表示価格）。メーカー（HATACHI）の現行ウエストポーチは2,970円で、ノースウェイ品は確認できず。",
+  "source_url": "https://store.hatachi.jp/collections/groundgolf",
+  "suggestion": "ウエストポーチは3,000円前後で、小物の節で挙げた価格より少し上になります。（Amazonの確認日を添える）"
+ },
+ {
+  "slug": "gift-guide",
+  "claim": "HATACHI 公認ボール グラウンドゴルフボール：790円、樹脂製（直径60mm±1mm、重さ75〜95gのJGGA規格に適合）",
+  "verdict": "unverified",
+  "evidence": "HATACHIのストアで「スタンダードな公認ボール」カラーボールBH3001は1,100円、直径約6cm・約94g・「(公社)日本グラウンド・ゴルフ協会認定品」。±1mmとJGGA規格の数値はJGGA頁に記載なし。価格差（790円/1,100円）はAmazon側の値で未確認。",
+  "source_url": "https://store.hatachi.jp/collections/groundgolf",
+  "suggestion": "樹脂製（直径約6cm、重さ約94g。商品ページに「日本グラウンド・ゴルフ協会認定品」の記載）。（±1mm・75〜95gの規格値は出典が確認できるまで外す）"
+ },
+ {
+  "slug": "gift-guide",
+  "claim": "HATACHI ウィン4 ボール：1,140円、「3ピース」が構造か個数かは商品ページで確認できていません",
+  "verdict": "fix",
+  "evidence": "メーカーのウィン4は「中実3層構造ボール」「(公社)日本グラウンド・ゴルフ協会認定品」。3ピースは構造（3層）を指す。メーカーのストア価格は1,650円（Amazon価格とは別）。",
+  "source_url": "https://store.hatachi.jp/collections/groundgolf",
+  "suggestion": "ウィン4：中実3層構造のボール（メーカーの商品ページに「(公社)日本グラウンド・ゴルフ協会認定品」の記載）。メーカーのストア価格は1,650円（2026-12-10確認）。"
+ },
+ {
+  "slug": "gift-guide",
+  "claim": "HATACHI エアロボール 2025年：1,883円、青×赤、商品ページにJGGA認定の記載は確認できていない",
+  "verdict": "ok",
+  "evidence": "現行のエアロボール（3層真中空）は1,870円・15色（ブルー×レッドあり）で、商品説明にJGGA認定の記載なし。2025年版Amazon品の価格は未確認。",
+  "source_url": "https://store.hatachi.jp/collections/groundgolf",
+  "suggestion": null
+ },
+ {
+  "slug": "gift-guide",
+  "claim": "HATACHI フック式ボールポーチ：1,650円、ベルト等に取り付けてボールを持ち運びやすい",
+  "verdict": "fix",
+  "evidence": "メーカーのBH7907は1,650円で価格は一致。説明は「ズボンに差し込むだけのフック式」「ボールを一個収納可能」でベルト取付とは書かれていない。",
+  "source_url": "https://store.hatachi.jp/collections/groundgolf",
+  "suggestion": "フック式で、ズボンに差し込んで使うボールポーチ（ボール1個を収納）。"
+ },
+ {
+  "slug": "gift-guide",
+  "claim": "HATACHI ストレッチ手袋 BH8080：2,023円、片手用か両手用か・右用左用は確認できていない",
+  "verdict": "unverified",
+  "evidence": "メーカーのBH8080は2,420円、二本指切りタイプ・磁石付き・SS〜LL。片手用／両手用や右左の記載はなく、依然確認できない。2,023円はAmazon価格で未確認。",
+  "source_url": "https://store.hatachi.jp/collections/groundgolf",
+  "suggestion": "BH8080：メーカーのストア価格は2,420円（2026-12-10確認）。手の向きは確認できていません。"
+ },
+ {
+  "slug": "gift-guide",
+  "claim": "HATACHI ウルトラストレッチグローブ：2,200円、ストレッチ素材、枚数は未確認",
+  "verdict": "unverified",
+  "evidence": "メーカーのBH8028は2,970円。甲はトリノクールR（UPF50+、吸水速乾）、左手ベルトに磁石。2,200円はAmazon価格で未確認。",
+  "source_url": "https://store.hatachi.jp/collections/groundgolf",
+  "suggestion": "ウルトラストレッチグローブ：メーカーのストア価格は2,970円（2026-12-10確認）。"
+ },
+ {
+  "slug": "gift-guide",
+  "claim": "レザックス Racrec 両手用グローブ RCGL-6001 1,980円／asics 磁石付きグローブ 2,860円／ノースウェイ ウエストポーチ 3,141円／GOKEI サンバイザー 2,470円",
+  "verdict": "unverified",
+  "evidence": "メーカーの商品ページを今回読めていない（Amazonは利用規約上読まず、asicsは接続拒否）。レザックス・ノースウェイ・GOKEIはJGGA用具取扱い企業の一覧にもない。",
+  "source_url": "https://www.groundgolf.or.jp/equipment-suppliers/",
+  "suggestion": "メーカーの商品ページで価格・仕様を確認できるまで「確認時点の参考価格」の注記を付ける"
+ },
+ {
+  "slug": "gift-guide",
+  "claim": "hatachi-entry-set: HATACHI お楽しみ3点セット ハードフェイスクラブ 84cm 11,980円（利き手の記載なし）",
+  "verdict": "unverified",
+  "evidence": "メーカーの類似品「ハードフェイスクラブ2 お得な3点セット」は12,540円、右打ち・84cm、「(公社)日本グラウンド・ゴルフ協会認定品」。同一商品か判別できず、利き手が「記載なし」とは言えない可能性がある。",
+  "source_url": "https://store.hatachi.jp/collections/groundgolf",
+  "suggestion": "（同一商品なら）右打ち・84cm、メーカーの商品ページに認定品の記載。"
+ },
+ {
+  "slug": "gift-guide",
+  "claim": "HATACHI パワードソールクラブ3 クラブ・ケース・ボールセット BH1477（右打ち）19,000円／20,000円台の上位セット",
+  "verdict": "unverified",
+  "evidence": "メーカーのBH1477は3点セット19,800円（セール、通常29,480円）、右打ち、クラブ・ケース・ボール付き、認定品。Amazon価格19,000円との差は未確認。",
+  "source_url": "https://store.hatachi.jp/collections/groundgolf",
+  "suggestion": "メーカーのストア価格は19,800円（2026-12-10確認）"
+ },
+ {
+  "slug": "gift-guide",
+  "claim": "asics ストロングショット ハイパー 19,350円／マルシン産業 ブリリアントモデル 84cm 19,800円／MIZUNO オールスターMX 14,000円",
+  "verdict": "unverified",
+  "evidence": "MIZUNO・asicsの商品頁は取得が拒否され未確認。検索結果ではasics「GGストロングショットハイパーTC」が税込25,300円。「ブリリアントモデル」はニチヨーのSB-1810（17,800円、右・左あり、認定品）があり、マルシン産業の同名品は確認できない（ブランド誤記の可能性）。",
+  "source_url": "https://nichiyojp.myshopify.com/products.json",
+  "suggestion": "メーカー確認ができるまで価格は「確認できていません」とし、ブリリアントモデルのブランド表記（マルシン産業）を再確認する"
+ },
+ {
+  "slug": "best-club-sets",
+  "claim": "協会の用具の決まり（用具標準規則）に合う素材・規格であること",
+  "verdict": "unverified",
+  "evidence": "JGGAの頁で確認できるのはルール第5条「定められたものを使用」と認定企業一覧まで。「用具標準規則」という名称・内容はJGGAの頁で確認できない。",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": "クラブ、ボール、ホールポスト、スタートマットは、JGGAのルールで「定められたもの」を使うとされています。（規則名は確認できるまで書かない）"
+ },
+ {
+  "slug": "best-club-sets",
+  "claim": "実績のあるスポーツ用品・グラウンドゴルフ専門メーカーであること",
+  "verdict": "overclaim",
+  "evidence": "JGGAの用具取扱い企業一覧にはアシックス、HATACHI、ニチヨー、マルシン産業などが載るが、MIZUNOは載っていない。「実績」を裏づける出典なし。",
+  "source_url": "https://www.groundgolf.or.jp/equipment-suppliers/",
+  "suggestion": "JGGAの用具取扱い企業として紹介されているメーカー、または一般のスポーツ用品メーカーの商品であること"
+ },
+ {
+  "slug": "best-club-sets",
+  "claim": "紹介している商品は、メーカー名をもとに選んだもので、日本グラウンド・ゴルフ協会（JGGA）が認定していると示すものではありません。",
+  "verdict": "ok",
+  "evidence": "HATACHI BH1477/BH1460などは各商品頁に「認定品」の記載がある一方、他社は未確認で、この断り書きは妥当。",
+  "source_url": "https://store.hatachi.jp/collections/groundgolf",
+  "suggestion": null
+ },
+ {
+  "slug": "best-club-sets",
+  "claim": "MIZUNOのスタンダード帯のモデルは、振りやすさや打感の作り込みに定評があります。",
+  "verdict": "overclaim",
+  "evidence": "「定評」の根拠なし。MIZUNOはJGGA用具取扱い企業一覧にもなく、商品頁も取得できなかった。",
+  "source_url": "https://www.groundgolf.or.jp/equipment-suppliers/",
+  "suggestion": "MIZUNOのスタンダード帯のモデルです。右打ち専用で、クラブ本体のみの商品です。"
+ },
+ {
+  "slug": "best-club-sets",
+  "claim": "HATACHIの上位セット、asics、マルシン産業のモデルは、競技志向の方や打感にこだわりたい方に向いています。",
+  "verdict": "overclaim",
+  "evidence": "向き不向きを裏づける出典なし。メーカー頁は性能面の特徴（例: BH1477「グラスファイバーをTPUでサンド」）を説明するのみ。",
+  "source_url": "https://store.hatachi.jp/collections/groundgolf",
+  "suggestion": "HATACHIの上位セット、asics、マルシン産業のモデルは、上位モデル帯の価格のモデルです。"
+ },
+ {
+  "slug": "best-club-sets",
+  "claim": "大会の要項には、クラブとボールをJGGA認定品とすると書かれているものがあります。",
+  "verdict": "ok",
+  "evidence": "北信越「クラブ、ボールはＪＧＧＡ認定品とする。」四国「クラブ、ボールは…認定品を使用のこと」。",
+  "source_url": "https://www.groundgolf.or.jp/fileManager/public/pdf/2026%E5%8C%97%E4%BF%A1%E8%B6%8A.pdf",
+  "suggestion": null
+ },
+ {
+  "slug": "best-club-sets",
+  "claim": "商品ページやパッケージに「JGGA認定」といった記載があるかを確かめておくと安心です。",
+  "verdict": "ok",
+  "evidence": "HATACHIの商品頁に「(公社)日本グラウンド・ゴルフ協会認定品」の記載あり。",
+  "source_url": "https://store.hatachi.jp/collections/groundgolf",
+  "suggestion": null
+ },
+ {
+  "slug": "best-club-sets",
+  "claim": "価格と上達のしやすさは必ずしも比例しません。…価格帯は素材の仕上げやブランドによる違いが中心です。",
+  "verdict": "overclaim",
+  "evidence": "メーカー頁では価格帯でヘッド素材や構造が異なる（例: BH1477は「グラスファイバーをTPUでサンドした最新フェイス」、BH1460は硬質樹脂フェイス）。違いは仕上げとブランドが中心とは言えない。",
+  "source_url": "https://store.hatachi.jp/collections/groundgolf",
+  "suggestion": "価格と上達のしやすさは、比例するとは限りません。価格帯の違いには、ヘッドの素材や構造、ブランドなどが関わります。"
+ },
+ {
+  "slug": "best-club-sets",
+  "claim": "掲載している価格は2026年10月時点でAmazon.co.jpにて確認した参考価格です。",
+  "verdict": "fix",
+  "evidence": "商品データ上、ニチヨー4点セットの確認日は2026-11-10で、他の商品は2026-10-30。10月時点とは限らない。Amazonの価格は利用規約上読んでおらず検証していない。",
+  "source_url": "https://www.groundgolf.or.jp/equipment-suppliers/",
+  "suggestion": "掲載している価格は2026年10月〜11月にAmazon.co.jpで確認した参考価格です。"
+ },
+ {
+  "slug": "best-club-sets",
+  "claim": "ニチヨー、HATACHIのエントリー帯モデルは、初めての1本として手に取りやすい価格帯です。（ニチヨー4点セット9,980円／HATACHI 3点セット11,980円）",
+  "verdict": "unverified",
+  "evidence": "メーカーのストアでHATACHI ハードフェイスクラブ2 3点セットは12,540円、両打者用入門クラブは7,700円。ニチヨーK-1700は見当たらない。Amazon価格は未確認。",
+  "source_url": "https://store.hatachi.jp/collections/groundgolf",
+  "suggestion": "ニチヨー、HATACHIのエントリー帯モデルです。（価格は確認日つきで商品カードのみに載せる）"
+ },
+ {
+  "slug": "best-club-sets",
+  "claim": "なお、ニチヨーの4点セットは、商品ページの仕様欄に「手の向き：両利き」とあるので、利き手を選ばず使いたい方にも向いています。",
+  "verdict": "unverified",
+  "evidence": "ニチヨー公式ストアにK-1700が見当たらず、仕様欄の記載を一次情報で確認できない。",
+  "source_url": "https://nichiyojp.myshopify.com/products.json",
+  "suggestion": "（確認できるまで外す）"
+ },
+ {
+  "slug": "best-club-sets",
+  "claim": "クラブは右打ち専用・左打ち専用のモデルが多く、購入前に必ず確認すべきポイントです。",
+  "verdict": "ok",
+  "evidence": "HATACHI・ニチヨーとも右／左を分けたモデルがあり、左右兼用モデルもある。",
+  "source_url": "https://store.hatachi.jp/collections/groundgolf",
+  "suggestion": null
+ },
+ {
+  "slug": "best-club-sets",
+  "claim": "商品によってボール・ケースが含まれるものと、クラブ本体のみのものがあります。",
+  "verdict": "ok",
+  "evidence": "HATACHI BH1460/BH1477は「クラブ＋ケース＋ボール」の3点セット、BH2863などはクラブ単品。",
+  "source_url": "https://store.hatachi.jp/collections/groundgolf",
+  "suggestion": null
+ },
+ {
+  "slug": "best-club-sets",
+  "claim": "MIZUNO オールスターMX（右打用）14,000円／asics ストロングショット ハイパー 19,350円／マルシン産業 ブリリアントモデル 84cm 19,800円",
+  "verdict": "unverified",
+  "evidence": "MIZUNO・asicsの頁は取得できず（接続拒否）。ブリリアントモデルはニチヨーSB-1810（17,800円・認定品・右左あり）が確認でき、マルシン産業の同名品は見つからない。商品がブランドと一致しているか、販売終了でないか再確認が必要。",
+  "source_url": "https://nichiyojp.myshopify.com/products.json",
+  "suggestion": "価格を確認日つきで再確認。ブリリアントモデルのブランド表記を要確認"
+ },
+ {
+  "slug": "shoes-and-apparel",
+  "claim": "JGGAのルールなど、確認したページには靴の規定の記載は見当たりませんでした（2026年11月時点）。",
+  "verdict": "ok",
+  "evidence": "2026-12-10にルール・はじめよう・FAQ・用具取扱い企業の頁を確認。靴・服装の記載なし。",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "shoes-and-apparel",
+  "claim": "ルールに「クラブ、ボール、ホールポスト、スタートマットは定められたものを使用する」という趣旨の記載があります。靴は挙がっていません。",
+  "verdict": "ok",
+  "evidence": "第5条「…スタートマットは定められたものを使用しなければならない」。",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "shoes-and-apparel",
+  "claim": "佐世保市の大会開催要項：「運動靴」の条件の中に、スパイク、ハイヒール、革靴を挙げた記載があります。スパイクやハイヒール、革靴は不可と読めます。",
+  "verdict": "ok",
+  "evidence": "要項「運動靴（※スパイクハイヒール、革靴不可）を準備してください。」。要項は令和7年度版（ファイル名R7）で、2026年の要項ではない。",
+  "source_url": "https://sasebosports.com/wp/wp-content/uploads/2023/10/R7_%E5%8C%97%E9%83%A8%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E3%82%B0%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89%E3%83%BB%E3%82%B4%E3%83%AB%E3%83%95%E5%A4%A7%E4%BC%9A%E9%96%8B%E5%82%AC%E8%A6%81%E9%A0%85.pdf",
+  "suggestion": null
+ },
+ {
+  "slug": "shoes-and-apparel",
+  "claim": "佐世保市の例では、前日の13時に開催を判断するとされています。",
+  "verdict": "ok",
+  "evidence": "要項「大会前日の１３時００分に態度決定し」。",
+  "source_url": "https://sasebosports.com/wp/wp-content/uploads/2023/10/R7_%E5%8C%97%E9%83%A8%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E3%82%B0%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89%E3%83%BB%E3%82%B4%E3%83%AB%E3%83%95%E5%A4%A7%E4%BC%9A%E9%96%8B%E5%82%AC%E8%A6%81%E9%A0%85.pdf",
+  "suggestion": null
+ },
+ {
+  "slug": "shoes-and-apparel",
+  "claim": "五霞町のグラウンド・ゴルフ大会（2026年10月）：持ち物として「動きやすい服装・運動靴」と書かれています。五霞町の例では、雨天の場合は翌日に順延でした。",
+  "verdict": "ok",
+  "evidence": "要項「令和８年１０月７日（水）※雨天時１０月８日（木）に順延」「持ち物：…動きやすい服装・運動靴」。",
+  "source_url": "https://www.town.goka.lg.jp/data/doc/1785715700_doc_40_0.pdf",
+  "suggestion": null
+ },
+ {
+  "slug": "shoes-and-apparel",
+  "claim": "練馬区の多目的広場：グラウンド・ゴルフにも使える広場で、芝生を守るため、スパイク（金具・ポイント）は禁止とされています。",
+  "verdict": "ok",
+  "evidence": "利用可能種目に「グラウンドゴルフ」、禁止行為に「スパイク（金具・ポイントとも）の使用」。",
+  "source_url": "https://nerima-sports.jp/matsukaze/hiroba/newpage5.html",
+  "suggestion": null
+ },
+ {
+  "slug": "shoes-and-apparel",
+  "claim": "滋賀県の希望が丘文化公園：芝地ではスパイクシューズや下駄を使わないよう案内しています。これはグラウンド・ゴルフ専用の決まりではなく、公園全体の決まりです。",
+  "verdict": "ok",
+  "evidence": "「芝生の保護にご協力ください。・スパイクシューズ、下駄は使用しないでください。」（芝地での行為）。",
+  "source_url": "https://www.kiboupark-shiga.or.jp/rules",
+  "suggestion": null
+ },
+ {
+  "slug": "shoes-and-apparel",
+  "claim": "足幅の「E」は…E、2E、3E、4Eと数が増えるほど幅広の表記です。ただし、同じ「4E」でも基準はメーカーや商品によって違うことがあります。",
+  "verdict": "unverified",
+  "evidence": "日本産業規格 JIS S 5037（靴のサイズ）の原文は読めておらず、販売店・コラムの説明のみ。一次情報で未確認。",
+  "source_url": "https://www.jisc.go.jp/",
+  "suggestion": "足幅の「E」は足囲の目安を表す記号で、E、2E、3E、4Eと数が増えるほど幅広とされています（規格の原文は未確認）。"
+ },
+ {
+  "slug": "shoes-and-apparel",
+  "claim": "足囲は、親指と小指の付け根の出っ張りを通るように巻き尺で一周して測るのが一般的です。",
+  "verdict": "unverified",
+  "evidence": "販売店の解説では同趣旨だが、JIS・日本靴工業会などの一次情報は未確認。",
+  "source_url": "https://www.jisc.go.jp/",
+  "suggestion": "足囲は、親指と小指の付け根の出っ張りを通るように巻き尺で一周して測る、と説明されています。"
+ },
+ {
+  "slug": "shoes-and-apparel",
+  "claim": "4Eは、かなり幅広の表記です。足幅が広めの方でも、余裕を感じることが多いサイズです。足幅が分からない贈り物なら、4Eから選ぶ考え方もあります。",
+  "verdict": "unverified",
+  "evidence": "裏づける一次情報なし。幅広すぎて合わない場合もあり、断定的な助言として根拠が弱い。",
+  "source_url": "https://www.jisc.go.jp/",
+  "suggestion": "4Eは、幅広の表記です。足幅が分からない贈り物では、幅の表記と返品条件を確かめてから選ぶ方法があります。"
+ },
+ {
+  "slug": "shoes-and-apparel",
+  "claim": "「撥水」は水をはじく加工、「防水」は水が入りにくい作りを指すのが一般的です。",
+  "verdict": "unverified",
+  "evidence": "一次情報（JIS・メーカーの定義）は確認していない。ムーンスターM196頁は「4cm4時間防水」と独自基準で表記。",
+  "source_url": "https://www.moonstar.co.jp/store/products/detail/12322326",
+  "suggestion": "「撥水」「防水」の意味は商品によって違うため、商品ページの説明で確かめましょう。"
+ },
+ {
+  "slug": "shoes-and-apparel",
+  "claim": "Amazonが発送する商品には、30日の返品保証がついています。",
+  "verdict": "overclaim",
+  "evidence": "Amazon.co.jpのヘルプでは、返品は原則として商品到着から30日以内に受け付けるとされ、「保証」ではなく商品・出品者で条件が異なる。ヘルプ頁そのものは検索結果の要約で確認（利用規約上、直接取得はしていない）。",
+  "source_url": "https://www.amazon.co.jp/gp/help/customer/display.html?nodeId=GKM69DUUYKQWKWX7",
+  "suggestion": "Amazon.co.jpが発送する商品は、原則として到着後30日以内に返品を申請できます（商品・出品者によって条件が異なります）。"
+ },
+ {
+  "slug": "shoes-and-apparel",
+  "claim": "シューズは10点、価格の安い順に並べています。",
+  "verdict": "ok",
+  "evidence": "商品データの価格は3,614円→3,682円→…→18,860円の昇順で10点（価格はAmazon表示のため未確認）。",
+  "source_url": "https://www.groundgolf.or.jp/equipment-suppliers/",
+  "suggestion": null
+ },
+ {
+  "slug": "shoes-and-apparel",
+  "claim": "ムーンスター M196（男性向け）：男性向けで、足幅が広め（4E）・防水の記載があり、5,000円以下の靴",
+  "verdict": "unverified",
+  "evidence": "ムーンスター頁にメンズ・4E・「4cm4時間防水」の記載は確認（4E・防水は一致）。ただしメーカーのオンラインストア価格は5,500円（税込）で、5,000円以下はAmazon価格（3,614円）の話。Amazon価格は未確認。なおmoonstar.co.jp/store/ はrobots.txtで名指しのAIクローラーに禁止されており、1頁のみ取得して以後は読んでいない。",
+  "source_url": "https://www.moonstar.co.jp/store/products/detail/12322326",
+  "suggestion": "男性向けで、足幅が広め（4E）・防水の記載がある靴（メーカーのオンラインストアの価格は5,500円。Amazonの価格は確認日を添えて記載）"
+ },
+ {
+  "slug": "shoes-and-apparel",
+  "claim": "ムーンスター L171（女性向け）：女性向けで、4E・防水、5,000円以下（3,682円）、22〜25cm",
+  "verdict": "unverified",
+  "evidence": "メーカー頁は読めていない（robots.txtの意向を踏まえ未取得）。同シリーズM196のメーカー価格が5,500円であることから、5,000円以下はAmazon価格依存と推測されるが確認できない。",
+  "source_url": "https://www.moonstar.co.jp/",
+  "suggestion": "メーカーの商品頁で確認できるまで価格は「Amazonでの確認時点の参考価格」とする"
+ },
+ {
+  "slug": "shoes-and-apparel",
+  "claim": "アキレス LJM 9020（男性4E・女性3E）5,255円／LJM 9030 6E 4,753円",
+  "verdict": "unverified",
+  "evidence": "アキレス公式のニュース頁で該当型番を確認できなかった。",
+  "source_url": "https://www.achilles.jp/news/",
+  "suggestion": "メーカー頁を確認できるまで足幅・価格は「商品ページの記載（Amazon）」と出典を明記"
+ },
+ {
+  "slug": "shoes-and-apparel",
+  "claim": "ダンロップ DM287（面ファスナー、防水、4E）5,604円／DUNLOP REFINED DM2001 4,481円",
+  "verdict": "unverified",
+  "evidence": "メーカー頁は読めていない。着脱・防水・足幅は商品名の記載にもとづく。",
+  "source_url": "https://www.amazon.co.jp/",
+  "suggestion": "メーカー頁を確認できるまで商品名・Amazon記載にもとづくと明記"
+ },
+ {
+  "slug": "shoes-and-apparel",
+  "claim": "MIZUNO LD40 VII GTX（メンズ、3E・4E）18,860円／ME-05 GTX3（3E）10,846円／WAVE FRD WP（3E）8,487円／ウエーブフリーライド2 SW（4E）7,194円",
+  "verdict": "unverified",
+  "evidence": "MIZUNOの商品頁は取得が拒否された。検索結果の要約では、LD40 VII GTXはユニセックスで3E（B1GC2406）と4E（B1GC2407 SW GTX）の別品番、価格は24,200円（税込）などで、本文の18,860円・メンズ表記と食い違う可能性がある。",
+  "source_url": "https://jpn.mizuno.com/ec/disp/attgrp/B1GC2406/",
+  "suggestion": "LD40 VII GTX は品番・足幅・価格をMIZUNOの商品頁で再確認し、必要なら「メンズ」表記を「ユニセックス」に直す"
+ },
+ {
+  "slug": "shoes-and-apparel",
+  "claim": "グラウンドゴルフ専用品ではなく、一般のウォーキングシューズです。",
+  "verdict": "ok",
+  "evidence": "紹介の10点はいずれもメーカー・商品名で「ウォーキングシューズ」等と表記され、JGGAの靴の規定もない。",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": null
+ }
+]

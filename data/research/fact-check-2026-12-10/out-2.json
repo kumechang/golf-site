@@ -1,0 +1,562 @@
+[
+ {
+  "slug": "from-golf-to-ground-golf",
+  "claim": "グラウンドゴルフは、専用のクラブでボールを打ち、「ホールポスト」にボールを入れるまでに何打かかったかを競うスポーツです。",
+  "verdict": "ok",
+  "evidence": "JGGA: 「ホールポストにホールインするまでの打数を数えます」",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": null
+ },
+ {
+  "slug": "from-golf-to-ground-golf",
+  "claim": "ホールポストは、地面に置く低い輪（ホール）と、番号を付けた旗のポールでできています。",
+  "verdict": "unverified",
+  "evidence": "JGGAのリーフレットは「ホールポストの輪の中」、ルールブック改訂表は「旗」に触れるが、「低い」「番号を付けた」の記述は確認できない",
+  "source_url": "https://www.groundgolf.or.jp/fileManager/public/pdf/GG%E3%82%92%E6%A5%BD%E3%81%97%E3%82%82%E3%81%86.pdf",
+  "suggestion": "ホールポストは、ボールを入れる輪と、旗のついたポールでできています。"
+ },
+ {
+  "slug": "from-golf-to-ground-golf",
+  "claim": "ボールがこの輪の中に入って静止すると、ホールイン（公式には「トマリ」）です。",
+  "verdict": "ok",
+  "evidence": "ルール第4条「ホールポスト内に静止した状態「トマリ」」。2025年版は「底円の内側に静止」と説明",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "from-golf-to-ground-golf",
+  "claim": "1ホールごとにスタートからホールインまでの打数を数え、決められたホール数（8ホールが一般的）を回って合計打数の少なさを競います。",
+  "verdict": "ok",
+  "evidence": "ルール第16条「合計8ホールで構成する」標準コース。リーフレット「合計打数が最も少ない人が勝ち」",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "from-golf-to-ground-golf",
+  "claim": "基本は個人のスコアを競う形です。",
+  "verdict": "ok",
+  "evidence": "JGGAのQ&Aは個人ゲームの順位を先に示す（団体ゲームの順位も別にある）",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": null
+ },
+ {
+  "slug": "from-golf-to-ground-golf",
+  "claim": "ゴルフでは、広いコースで状況に応じて複数のクラブを使い分けながら、グリーン上のカップを目指して進めていきます。",
+  "verdict": "ok",
+  "evidence": "R&Aゴルフ規則4.1b: ラウンド中のクラブは14本以内。複数クラブを使い分ける前提",
+  "source_url": "https://www.randa.org/ja-JP/rog/the-rules-of-golf/rule-4",
+  "suggestion": null
+ },
+ {
+  "slug": "from-golf-to-ground-golf",
+  "claim": "ゴルフでは、状況に応じて複数のクラブをバッグに入れて使い分けます。グラウンドゴルフは、基本的にクラブ1本とボールでプレーします。",
+  "verdict": "unverified",
+  "evidence": "ゴルフ側はR&A規則（14本以内）で確認。グラウンドゴルフ側の「クラブ1本」を定めた記述は、JGGAのルール16条・Q&A・リーフレットにない（用具は「定められたもの」とのみある）",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": "ゴルフでは、状況に応じて複数のクラブをバッグに入れて使い分けます。グラウンドゴルフは、専用のクラブとボールでプレーします。"
+ },
+ {
+  "slug": "from-golf-to-ground-golf",
+  "claim": "ゴルフ用のクラブは、グラウンドゴルフの用具としては想定されていないため、手持ちのクラブをそのまま使うことは基本的にできません。",
+  "verdict": "ok",
+  "evidence": "ルール第5条「定められたものを使用しなければならない」。JGGAは認定メーカーの用具を案内",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "from-golf-to-ground-golf",
+  "claim": "グラウンドゴルフのクラブには、公益社団法人日本グラウンド・ゴルフ協会（JGGA）の用具標準規則があり、全長は50cm以上100cm以下、ヘッドは滑らかな木製で、打面に傾斜をつけない、といった規格が定められています。",
+  "verdict": "unverified",
+  "evidence": "「用具標準規則」の全長50cm以上100cm以下・打面に傾斜なしは、JGGA旧サイトPDF（検索結果の抜粋）で確認したが、現行サイトでは原文を開けなかった。「滑らかな木製」は確認できず、JGGA認定品にはウレタン・アイオノマーのフェイスや真鍮・アルミのソールの製品がある",
+  "source_url": "https://shop.aspryer.jp/collections/products",
+  "suggestion": "グラウンドゴルフのクラブには、公益社団法人日本グラウンド・ゴルフ協会（JGGA）の用具標準規則があり、全長は50cm以上100cm以下で、打面に傾斜をつけない、といった規格が定められています。"
+ },
+ {
+  "slug": "from-golf-to-ground-golf",
+  "claim": "体験教室：無料〜数百円程度のことが多い（教室によって異なります）",
+  "verdict": "unverified",
+  "evidence": "体験教室の参加費を示す一次情報（JGGA・自治体）は確認できず。豊明市の案内はクラブ等の貸出を示すが体験の参加費は記載なし",
+  "source_url": "https://www.city.toyoake.lg.jp/secure/27109/groundgolf_annai.pdf",
+  "suggestion": "体験教室：参加費は教室によって異なります"
+ },
+ {
+  "slug": "from-golf-to-ground-golf",
+  "claim": "続ける場合のクラブとボール：1万円台〜2万円台が一つの目安",
+  "verdict": "ok",
+  "evidence": "JGGA認定品のクラブは19,800〜27,500円、ボールは1,650〜1,870円（ASPRYER）。他社には7,700円の入門クラブもあり、あくまで目安",
+  "source_url": "https://shop.aspryer.jp/collections/products",
+  "suggestion": null
+ },
+ {
+  "slug": "from-golf-to-ground-golf",
+  "claim": "クラブやサークルに参加する場合：会費（年会費・月会費など）がかかることがあります。公共のコースでは施設利用料がかかる場合もあります",
+  "verdict": "ok",
+  "evidence": "豊明市の例: 会の年会費は4,000円・6,000円。月会費・施設利用料は個別には確認していないが「ことがあります」の範囲",
+  "source_url": "https://www.city.toyoake.lg.jp/secure/27109/groundgolf_annai.pdf",
+  "suggestion": null
+ },
+ {
+  "slug": "from-golf-to-ground-golf",
+  "claim": "グラウンドゴルフは、8ホールを回る形が一般的です。",
+  "verdict": "ok",
+  "evidence": "ルール第16条「標準コースは…合計8ホール」",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "from-golf-to-ground-golf",
+  "claim": "会場は専用コースのほか、公園や広場、河川敷など身近な場所にコースを設置して行われることもあります。",
+  "verdict": "ok",
+  "evidence": "JGGA Q&A「公園や河川敷、グラウンドなど、場所を選ばずプレーできる」",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": null
+ },
+ {
+  "slug": "from-golf-to-ground-golf",
+  "claim": "グラウンドゴルフは、都道府県のグラウンド・ゴルフ協会を単位とした団体の仕組みがあり、地域のクラブや教室を通じて参加する形があります（公共のコースなどでは、クラブに所属せずに利用できる場合もあります）。",
+  "verdict": "ok",
+  "evidence": "JGGA Q&A「都道府県協会を通して日本協会へ登録」。認定コース規程「利用者に制限がないこと」",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": null
+ },
+ {
+  "slug": "from-golf-to-ground-golf",
+  "claim": "基本は個人のスコアを競うため、チームで作戦を組む形とは異なります。",
+  "verdict": "ok",
+  "evidence": "JGGAのQ&Aは個人ゲームの順位を示す。団体ゲームもあるが「基本は個人」の範囲",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": null
+ },
+ {
+  "slug": "from-golf-to-ground-golf",
+  "claim": "体験教室では、その日に同じ組になった人と一緒に回ることが多いでしょう。",
+  "verdict": "unverified",
+  "evidence": "体験教室の運営形態を示す一次情報は確認できない（推測の記述）",
+  "source_url": "https://www.city.toyoake.lg.jp/secure/27109/groundgolf_annai.pdf",
+  "suggestion": "体験教室では、同じ組になった人と一緒に回ることがあります。"
+ },
+ {
+  "slug": "from-golf-to-ground-golf",
+  "claim": "グラウンドゴルフにも独自の打ち方や攻め方があり、大会も開かれています",
+  "verdict": "ok",
+  "evidence": "JGGAサイトに大会情報（今年度の大会・今後の大会予定）の掲載あり",
+  "source_url": "https://www.groundgolf.or.jp/tournaments/",
+  "suggestion": null
+ },
+ {
+  "slug": "from-golf-to-ground-golf",
+  "claim": "体験教室は無料〜数百円程度のことが多く、多くの教室でクラブやボールを借りられますが、貸し出しの有無や条件は教室によって異なります。",
+  "verdict": "overclaim",
+  "evidence": "参加費・貸出の「多く」を示す統計は確認できない。豊明市の協会は体験プレーでクラブ等を貸出す例",
+  "source_url": "https://www.city.toyoake.lg.jp/secure/27109/groundgolf_annai.pdf",
+  "suggestion": "体験教室は参加費が教室によって異なり、クラブやボールを借りられる教室もありますが、貸し出しの有無や条件は教室によって異なります。"
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "走る・跳ぶ場面がほぼなく、8ホール程度を自分のペースで歩きながらプレーできる",
+  "verdict": "unverified",
+  "evidence": "8ホールの標準コースはルール第16条で確認。「走る・跳ぶ場面がほぼない」「自分のペースで歩く」を定めた記述はJGGAにない（時間の制限なし、との記述はある）",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": "8ホール程度を、時間の制限なく歩きながらプレーできる"
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "クラブ・ボールで1万円台〜2万円台（体験教室は無料〜数百円）",
+  "verdict": "unverified",
+  "evidence": "クラブ・ボールは19,800〜27,500円＋1,650〜1,870円（ASPRYER）で目安として妥当。体験教室の「無料〜数百円」を示す一次情報は確認できない",
+  "source_url": "https://shop.aspryer.jp/collections/products",
+  "suggestion": "クラブ・ボールで1万円台〜2万円台（体験教室の費用は教室による）"
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "スコアを競う要素があり、仲間と自然に交流しやすい",
+  "verdict": "ok",
+  "evidence": "JGGAの理念「プレーヤー同士の交流や触れ合いなどがとても重視」。協会の立場としての記述",
+  "source_url": "https://www.groundgolf.or.jp/about/philosophy/",
+  "suggestion": null
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "クラブとボールがあれば公園でも始められる。体験教室も多い",
+  "verdict": "fix",
+  "evidence": "JGGAは用具として専用のクラブ・ボール・ホールポスト・スタートマットを挙げる。クラブとボールだけでは始められない。体験教室の「多い」は統計なし",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "ホールポストやスタートマットなどの用具があれば公園でも始められる。体験教室もある"
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "屋外中心。天候や気温に左右される",
+  "verdict": "ok",
+  "evidence": "JGGA「運動場、河川敷、公園、庭などどこでも」。屋外での実施が前提",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": null
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "自分のペースで強度を調整しやすい",
+  "verdict": "unverified",
+  "evidence": "厚労省「身体活動・運動ガイド2023」は歩行を推奨活動に挙げるが、強度調整のしやすさを他種目と比べた記述は確認できない",
+  "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/undou/",
+  "suggestion": null
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "基本0円（靴以外の道具は不要）",
+  "verdict": "unverified",
+  "evidence": "費用そのものを示す一次情報は確認できない（一般的に妥当な記述）",
+  "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/undou/",
+  "suggestion": null
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "グラウンドゴルフと近い、負担の少ない動き",
+  "verdict": "unverified",
+  "evidence": "日本パークゴルフ協会は「健康的なスポーツ」とするのみで、体への負担の程度やグラウンドゴルフとの近さを示す記述は確認できない",
+  "source_url": "https://www.parkgolf.or.jp/about/what/index.html",
+  "suggestion": "クラブでボールを打ち、打数を競うスポーツ"
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "専用クラブ・ボールが必要（目安はグラウンドゴルフに近い）",
+  "verdict": "ok",
+  "evidence": "日本パークゴルフ協会「専用のクラブ、ボール、ティーを使います」。メーカー価格はクラブ24,200〜39,820円・ボール1,320〜2,750円（一部）で、グラウンドゴルフよりやや高い製品もある",
+  "source_url": "https://www.parkgolf.or.jp/about/what/index.html",
+  "suggestion": null
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "スコアを競う要素がある",
+  "verdict": "ok",
+  "evidence": "日本パークゴルフ協会「カップインするまでの打数を競い合い」",
+  "source_url": "https://www.parkgolf.or.jp/about/what/index.html",
+  "suggestion": null
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "専用のパークゴルフ場が必要な分、近くに施設がない地域もある",
+  "verdict": "unverified",
+  "evidence": "同協会は公認コースを地域別に掲載するが、施設のない地域の有無を示す記述は確認できない",
+  "source_url": "https://www.parkgolf.or.jp/about/what/index.html",
+  "suggestion": "専用のパークゴルフ場でプレーする"
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "走る場面は少ないが、チームでの動きが求められる",
+  "verdict": "ok",
+  "evidence": "日本ゲートボール連合「手軽で体力的な負担も少ない」「チームスポーツ」。「走る場面は少ない」の直接の記述はない",
+  "source_url": "https://gateball.or.jp/play/play_01.html",
+  "suggestion": null
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "専用スティック・ボールが必要。会費は団体による",
+  "verdict": "ok",
+  "evidence": "用具紹介にスティックとボール（赤白10個一組）。会費は団体別で個別に確認していないが「団体による」の範囲",
+  "source_url": "https://gateball.or.jp/play/play_02.html",
+  "suggestion": null
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "5人1組のチーム戦。仲間との一体感や連携を楽しめる",
+  "verdict": "ok",
+  "evidence": "ボールは赤5・白5の10個一組、競技者10人（1チーム5人）。「チーム全員で協力しながら」",
+  "source_url": "https://gateball.or.jp/play/play_02.html",
+  "suggestion": null
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "チームでの参加が基本で、練習や大会の予定を合わせる形が中心",
+  "verdict": "unverified",
+  "evidence": "「チームスポーツ」は確認。練習・大会の予定の合わせ方に関する記述は確認できない",
+  "source_url": "https://gateball.or.jp/play/play_01.html",
+  "suggestion": "チームでの参加が基本"
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "負担は非常に軽い",
+  "verdict": "overclaim",
+  "evidence": "かんぽ生命の説明は「たった3分で全身を動かす」にとどまり、負担の程度を示す記述は確認できない",
+  "source_url": "https://www.jp-life.japanpost.jp/health/column/health-lab_030.html",
+  "suggestion": "負担は軽め"
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "0円",
+  "verdict": "unverified",
+  "evidence": "ラジオ体操の費用に関する記述は確認できない（道具不要で妥当な記述）",
+  "source_url": "https://www.jp-life.japanpost.jp/health/column/health-lab_030.html",
+  "suggestion": null
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "今日からでも道具なしで始められる。数分で終わる",
+  "verdict": "ok",
+  "evidence": "かんぽ生命「たった3分で全身を動かすことのできる「ラジオ体操」」",
+  "source_url": "https://www.jp-life.japanpost.jp/health/column/health-lab_030.html",
+  "suggestion": null
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "屋外・屋内どちらでも可",
+  "verdict": "unverified",
+  "evidence": "実施場所に関する記述は確認できない",
+  "source_url": "https://www.jp-life.japanpost.jp/health/column/health-lab_030.html",
+  "suggestion": null
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "教室の月謝や参加費が発生することが多い",
+  "verdict": "unverified",
+  "evidence": "ヨガ・体操教室の費用を示す一次情報は確認できない",
+  "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/undou/",
+  "suggestion": null
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "都道府県ごとにグラウンド・ゴルフ協会があり、問い合わせれば地域のクラブやコース情報を紹介してもらえる窓口が見つけやすい点も強みです。",
+  "verdict": "ok",
+  "evidence": "JGGA Q&A「各都道府県協会へお問い合わせください」（コース案内）。クラブ情報の紹介まで明記はない",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": null
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "グラウンドゴルフは「体への負担が少なく、ゲーム性や仲間との交流もある」というバランスの良さが特徴です。",
+  "verdict": "unverified",
+  "evidence": "JGGAの健康調査は愛好者で「ロコモ度1・2のリスクが40％以上低い」とする横断調査で、負担の少なさそのものや他競技との比較は示していない",
+  "source_url": "https://www.groundgolf.or.jp/applications/free-materials/",
+  "suggestion": "グラウンドゴルフは、ゲーム性や仲間との交流がある点が特徴です。"
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "グラウンドゴルフのプレー自体には、走る動作も跳ぶ動作もほとんど含まれていません。",
+  "verdict": "unverified",
+  "evidence": "JGGAに動作の内容を定めた記述はない（ボールは空中を飛ばない旨はある）",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "グラウンドゴルフは、ボールが空中を飛ぶことのないスポーツです。"
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "プレーするのは主に芝生や土のグラウンドで、8ホール程度を歩いて回るのが一般的です。",
+  "verdict": "ok",
+  "evidence": "認定コース規程「芝、人工芝、土、砂いずれでも可」。標準コースは8ホール",
+  "source_url": "https://www.groundgolf.or.jp/certified-courses/course-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "練習は1人でも可能ですが、実際のプレーは複数人で行うのが一般的です。",
+  "verdict": "overclaim",
+  "evidence": "JGGA「1人でも…プレーを楽しむことができる」。複数人が一般的とする統計は確認できない",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "1人でもプレーでき、人数に制限はありません。"
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "体験教室では道具の持ち方から丁寧に教えてもらえることがほとんどです。",
+  "verdict": "overclaim",
+  "evidence": "体験教室での指導内容の実態を示す一次情報は確認できない",
+  "source_url": "https://www.city.toyoake.lg.jp/secure/27109/groundgolf_annai.pdf",
+  "suggestion": "体験教室では、道具の持ち方から教えてもらえる場合があります。"
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "多くの体験教室では、クラブとボールをその場で無料または少額で貸し出しています。",
+  "verdict": "overclaim",
+  "evidence": "豊明市協会は体験プレーでクラブ等を貸出す例を示すが、「多く」「無料または少額」の根拠は確認できない",
+  "source_url": "https://www.city.toyoake.lg.jp/secure/27109/groundgolf_annai.pdf",
+  "suggestion": "体験教室によっては、クラブとボールを貸し出しています。"
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "クラブの握り方や、ボールを転がすような打ち方の基本を数分かけて説明してくれます。",
+  "verdict": "unverified",
+  "evidence": "JGGAリーフレットは「クラブを後ろに振り上げて…当てて、そのまま振り抜きます」と説明。「転がすような」打ち方とは記されていない",
+  "source_url": "https://www.groundgolf.or.jp/fileManager/public/pdf/GG%E3%82%92%E6%A5%BD%E3%81%97%E3%82%82%E3%81%86.pdf",
+  "suggestion": "クラブの握り方や、ボールの打ち方の基本を数分かけて説明してくれます。"
+ },
+ {
+  "slug": "retirement-hobby-comparison",
+  "claim": "体験教室に一人で参加しやすい",
+  "verdict": "unverified",
+  "evidence": "体験教室への参加のしやすさを示す一次情報は確認できない（豊明市協会は「随時受付」「見学・体験プレー」を案内）",
+  "source_url": "https://www.city.toyoake.lg.jp/secure/27109/groundgolf_annai.pdf",
+  "suggestion": null
+ },
+ {
+  "slug": "retirement-hobby-comparison",
+  "claim": "スコアを競うゲームのため、参加者同士で自然に会話が生まれやすい",
+  "verdict": "ok",
+  "evidence": "JGGAの理念「プレーヤー同士の交流や触れ合いなどがとても重視」。協会の立場としての記述",
+  "source_url": "https://www.groundgolf.or.jp/about/philosophy/",
+  "suggestion": null
+ },
+ {
+  "slug": "retirement-hobby-comparison",
+  "claim": "クラブ・ボールで1万円台〜2万円台（体験教室は無料〜数百円）",
+  "verdict": "unverified",
+  "evidence": "クラブ・ボールは19,800〜27,500円＋1,650〜1,870円（ASPRYER）で目安として妥当。体験教室の「無料〜数百円」は一次情報で確認できない",
+  "source_url": "https://shop.aspryer.jp/collections/products",
+  "suggestion": "クラブ・ボールで1万円台〜2万円台（体験教室の費用は教室による）"
+ },
+ {
+  "slug": "retirement-hobby-comparison",
+  "claim": "数ホール一緒に回るだけで顔見知りになりやすい",
+  "verdict": "overclaim",
+  "evidence": "根拠となる調査・一次情報は確認できない",
+  "source_url": "https://www.groundgolf.or.jp/about/philosophy/",
+  "suggestion": "数ホール一緒に回ることで、顔を合わせる機会が生まれる"
+ },
+ {
+  "slug": "retirement-hobby-comparison",
+  "claim": "都道府県ごとの協会や自治体の相談窓口が見つけやすい",
+  "verdict": "unverified",
+  "evidence": "都道府県協会はJGGA Q&Aで確認。「自治体の相談窓口」は確認できない",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": "都道府県ごとの協会に問い合わせられる"
+ },
+ {
+  "slug": "retirement-hobby-comparison",
+  "claim": "土・苗・道具で数千円〜",
+  "verdict": "unverified",
+  "evidence": "家庭菜園の初期費用を示す農林水産省等の一次情報は確認できない",
+  "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/undou/",
+  "suggestion": null
+ },
+ {
+  "slug": "retirement-hobby-comparison",
+  "claim": "機材によって幅が大きい（すでにお持ちのスマートフォンなら実質0円）",
+  "verdict": "unverified",
+  "evidence": "費用に関する一次情報は確認できない（一般的に妥当な記述）",
+  "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/undou/",
+  "suggestion": null
+ },
+ {
+  "slug": "retirement-hobby-comparison",
+  "claim": "ほとんどの場合0円",
+  "verdict": "unverified",
+  "evidence": "ボランティア活動の参加費の実態を示す一次情報は確認できない。「ほとんど」は断定が強い",
+  "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/undou/",
+  "suggestion": "活動によっては0円"
+ },
+ {
+  "slug": "retirement-hobby-comparison",
+  "claim": "入会金・受講料で数千円〜1万円台程度のことが多い",
+  "verdict": "unverified",
+  "evidence": "朝日カルチャーセンター新宿の1講座（3回）は会員9,900円＋設備費495円（2022年の講座）で近い水準。入会金や「多い」は確認できない",
+  "source_url": "https://koza.asahiculture.jp/index.php?action=DWWebKoza_AN&is_mypage=1&module=Course&record=6e592664-a98a-f445-db1a-62d693fd7247",
+  "suggestion": "入会金・受講料は講座によって異なる"
+ },
+ {
+  "slug": "retirement-hobby-comparison",
+  "claim": "道具が既にある施設も多く、初期費用は抑えやすい",
+  "verdict": "unverified",
+  "evidence": "日本棋院の教室で初回体験が無料・550円とする案内はあるが、道具の備え付けの状況を示す一次情報は確認できない",
+  "source_url": "https://www.nihonkiin.or.jp/sisetsu/ichigaya/docs/igoschool_panf202604.pdf",
+  "suggestion": "初期費用は抑えやすい場合がある"
+ },
+ {
+  "slug": "retirement-hobby-comparison",
+  "claim": "専用クラブ・ボールが必要（目安はグラウンドゴルフに近い）",
+  "verdict": "ok",
+  "evidence": "日本パークゴルフ協会「専用のクラブ、ボール、ティーを使います」。クラブ24,200〜39,820円（一部メーカー）で、グラウンドゴルフよりやや高い製品もある",
+  "source_url": "https://www.parkgolf.or.jp/about/what/index.html",
+  "suggestion": null
+ },
+ {
+  "slug": "retirement-hobby-comparison",
+  "claim": "専用のパークゴルフ場が必要な分、近くに施設がない地域もある",
+  "verdict": "unverified",
+  "evidence": "同協会は公認コースを地域別に掲載するが、施設のない地域の有無を示す記述は確認できない",
+  "source_url": "https://www.parkgolf.or.jp/about/what/index.html",
+  "suggestion": "専用のパークゴルフ場でプレーする"
+ },
+ {
+  "slug": "retirement-hobby-comparison",
+  "claim": "決められたホール数（8ホールが一般的）を、同じ組の参加者と一緒に回るのが基本のプレー形式のため",
+  "verdict": "ok",
+  "evidence": "ルール第16条「8ホール」。第2条等に「同伴のプレーヤー」の記述あり",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "retirement-hobby-comparison",
+  "claim": "「今日初めて来た」と伝えれば、周りから声をかけてもらえることも珍しくありません。",
+  "verdict": "overclaim",
+  "evidence": "体験教室での実態を示す一次情報は確認できない",
+  "source_url": "https://www.groundgolf.or.jp/about/philosophy/",
+  "suggestion": "「今日初めて来た」と伝えると、周りから声をかけてもらえることもあります。"
+ },
+ {
+  "slug": "retirement-hobby-comparison",
+  "claim": "多くの体験教室では、その場でクラブとボールを無料または少額で貸し出しています。",
+  "verdict": "overclaim",
+  "evidence": "豊明市協会は体験プレーでクラブ等を貸出す例を示すが、「多く」「無料または少額」の根拠は確認できない",
+  "source_url": "https://www.city.toyoake.lg.jp/secure/27109/groundgolf_annai.pdf",
+  "suggestion": "体験教室によっては、その場でクラブとボールを貸し出しています。"
+ },
+ {
+  "slug": "retirement-hobby-comparison",
+  "claim": "グラウンドゴルフは、ホールポストに何打で入れられるかを競うゲームです。",
+  "verdict": "ok",
+  "evidence": "JGGA「ホールインするまでの打数を数えます」",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": null
+ },
+ {
+  "slug": "retirement-hobby-comparison",
+  "claim": "体験教室が無料〜数百円で参加でき、道具のレンタルもある趣味を選べば、初期費用を抑えて始められます。",
+  "verdict": "unverified",
+  "evidence": "グラウンドゴルフに限れば体験の参加費の一次情報は確認できない（貸出の例は豊明市協会）",
+  "source_url": "https://www.city.toyoake.lg.jp/secure/27109/groundgolf_annai.pdf",
+  "suggestion": "体験教室の参加費や道具のレンタルの有無を確認できる趣味を選べば、初期費用を見積もりやすくなります。"
+ },
+ {
+  "slug": "from-golf-to-ground-golf",
+  "claim": "専用のクラブ1本とボール（クラブの全長は50〜100cm）",
+  "verdict": "unverified",
+  "evidence": "「クラブ1本」を定めた記述はJGGAに確認できない。全長50〜100cmはJGGA旧サイトPDFの検索抜粋のみで現行サイトでは原文を開けなかった",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": "専用のクラブとボール（クラブの全長は50〜100cm）"
+ },
+ {
+  "slug": "from-golf-to-ground-golf",
+  "claim": "体験教室は無料〜数百円程度のことが多く、続ける場合のクラブとボールは1万円台〜2万円台が一つの目安です。クラブや教室に入ると会費がかかる場合もあり、教室や商品によって幅があるため、事前に確認してみましょう。",
+  "verdict": "unverified",
+  "evidence": "クラブ・ボールは19,800〜27,500円＋1,650〜1,870円（ASPRYER）で妥当。会費は豊明市の例で年4,000〜6,000円。体験教室の「無料〜数百円」は一次情報で確認できない",
+  "source_url": "https://shop.aspryer.jp/collections/products",
+  "suggestion": "体験教室の費用は教室によって異なります。続ける場合のクラブとボールは1万円台〜2万円台が一つの目安です。クラブや教室に入ると会費がかかる場合もあり、教室や商品によって幅があるため、事前に確認してみましょう。"
+ },
+ {
+  "slug": "from-golf-to-ground-golf",
+  "claim": "ゴルフが距離やクラブを使い分けるのに対し、グラウンドゴルフは専用のクラブで、ホールポストの輪にボールを入れて止めるまでの打数を数える別のスポーツです。",
+  "verdict": "ok",
+  "evidence": "JGGAは専用のクラブ・ボール等を使い、ホールポストにホールインするまでの打数を数えると説明。ゴルフは14本以内で使い分け（R&A）",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": null
+ },
+ {
+  "slug": "gentle-exercise-comparison",
+  "claim": "体験教室は無料〜数百円程度で参加できることが多く、道具のレンタルが含まれる場合もあります。続けると決めてから道具を揃える場合、クラブとボールで1万円台〜2万円台が一つの目安です。",
+  "verdict": "unverified",
+  "evidence": "クラブ・ボールは19,800〜27,500円＋1,650〜1,870円（ASPRYER）で妥当。体験教室の「無料〜数百円」は一次情報で確認できない。貸出は豊明市協会の例あり",
+  "source_url": "https://shop.aspryer.jp/collections/products",
+  "suggestion": "体験教室の参加費は教室によって異なり、道具のレンタルが含まれる場合もあります。続けると決めてから道具を揃える場合、クラブとボールで1万円台〜2万円台が一つの目安です。"
+ },
+ {
+  "slug": "retirement-hobby-comparison",
+  "claim": "グラウンドゴルフは体験教室・体験会があるため、知り合いがいない状態からでも一人で参加しやすい趣味です。",
+  "verdict": "unverified",
+  "evidence": "体験教室・体験会の存在は豊明市協会の案内で確認（見学・体験プレー、随時受付）。「一人で参加しやすい」を示す一次情報は確認できない",
+  "source_url": "https://www.city.toyoake.lg.jp/secure/27109/groundgolf_annai.pdf",
+  "suggestion": "グラウンドゴルフは体験教室・体験会がある地域があり、知り合いがいない状態から参加できる場合があります。"
+ },
+ {
+  "slug": "retirement-hobby-comparison",
+  "claim": "スコアや作品など「共通の目的」がある趣味は自然な会話のきっかけが生まれやすく、グラウンドゴルフのようなゲーム性のある趣味はその一例です。",
+  "verdict": "unverified",
+  "evidence": "JGGAは理念として交流・触れ合いの重視を述べるが、会話のきっかけの生まれやすさを示す調査は確認できない",
+  "source_url": "https://www.groundgolf.or.jp/about/philosophy/",
+  "suggestion": "グラウンドゴルフは、プレーヤー同士の交流や触れ合いを大切にするスポーツです。"
+ }
+]

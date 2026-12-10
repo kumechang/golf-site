@@ -1,0 +1,426 @@
+[
+ {
+  "slug": "cost",
+  "claim": "自治体やグラウンド・ゴルフ協会の支部が主催する体験会は、無料〜数百円程度で参加できることが多い傾向にあります。",
+  "verdict": "fix",
+  "evidence": "多摩市の体験教室は費用「不要」。JGGAの都道府県協会は支部ではなく正会員（各都道府県の統括団体）。「多い傾向」を示す統計は見つからない",
+  "source_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003884.html",
+  "suggestion": "自治体やグラウンド・ゴルフ協会（都道府県協会など）が主催する体験会には、無料〜数百円程度で参加できる例があります。"
+ },
+ {
+  "slug": "cost",
+  "claim": "道具のレンタルが含まれている場合、追加費用がかからないケースも少なくありません。",
+  "verdict": "unverified",
+  "evidence": "多摩市は「クラブやボールは貸し出しがあります」と案内。「少なくない」とする集計は確認できない",
+  "source_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003884.html",
+  "suggestion": "道具のレンタルが含まれていて、追加費用がかからない体験会もあります。"
+ },
+ {
+  "slug": "cost",
+  "claim": "クラブ：1本1万円前後〜が一つの目安です（モデルにより幅があります）。",
+  "verdict": "overclaim",
+  "evidence": "認定メーカーのストア掲載価格はクラブ単体で入門用7,700円、一般モデルは17,600〜49,500円（ハタチ）、19,800〜27,500円（アスプライヤー）。2026-12-10時点",
+  "source_url": "https://store.hatachi.jp/collections/groundgolf",
+  "suggestion": "クラブ：入門用で1万円前後から、認定メーカー2社のストアでは2万〜3万円台のモデルが多く並んでいます（モデルにより幅があります）。"
+ },
+ {
+  "slug": "cost",
+  "claim": "ボール：数千円程度で複数個入りのセットが購入できます",
+  "verdict": "fix",
+  "evidence": "ハタチは1個1,100〜1,980円、アスプライヤーは1,650〜1,870円の単品掲載。複数個入りの単品セットは確認できず",
+  "source_url": "https://store.hatachi.jp/collections/groundgolf",
+  "suggestion": "ボール：1個1,000円台から購入できます。"
+ },
+ {
+  "slug": "cost",
+  "claim": "シューズ・ウェアは普段のスニーカーや動きやすい服で代用できるため、必須の追加費用ではありません",
+  "verdict": "ok",
+  "evidence": "多摩市の持ち物欄に「動きやすい服装」「運動靴」とあり、専用品の指定なし（自治体教室の一例）",
+  "source_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003884.html",
+  "suggestion": null
+ },
+ {
+  "slug": "cost",
+  "claim": "道具一式をまとめて揃える場合、クラブとボールで1万円台〜2万円台が一つの目安になります",
+  "verdict": "fix",
+  "evidence": "ハタチのクラブ・ボール・ケース3点セットは12,540円と19,800円、単品は24,200〜39,600円のモデルが多い。クラブ約2万円＋ボール約1,650円（アスプライヤー）で2万円台前半、上位モデルは3万円台",
+  "source_url": "https://store.hatachi.jp/collections/groundgolf",
+  "suggestion": "道具一式をまとめて揃える場合、クラブとボールで1万円前後〜3万円台が一つの目安になります。"
+ },
+ {
+  "slug": "cost",
+  "claim": "地域のグラウンドゴルフクラブやサークルに参加する場合、年会費や月会費が発生することが一般的です。",
+  "verdict": "overclaim",
+  "evidence": "クラブ会費の実態を示す一次情報は見つからない。JGGAの会員規程は普通会員年500円（協会登録分）で、クラブ会費とは別",
+  "source_url": "https://www.groundgolf.or.jp/organization/membership-rules/",
+  "suggestion": "地域のグラウンドゴルフクラブやサークルに参加する場合、年会費や月会費が発生することがあります。"
+ },
+ {
+  "slug": "cost",
+  "claim": "また、公共のコースを利用する場合は施設利用料がかかることもあります。",
+  "verdict": "unverified",
+  "evidence": "施設ごとの料金規定は施設の案内次第で、全体像を示す一次情報は確認できない。「こともある」の範囲の記述で誤りとは言えない",
+  "source_url": "https://www.groundgolf.or.jp/certified-courses/",
+  "suggestion": "本文のままでよい（個別施設の案内を確認する旨の記述は既にある）。"
+ },
+ {
+  "slug": "cost",
+  "claim": "体験段階では大きな費用をかけずに始められるスポーツです。",
+  "verdict": "ok",
+  "evidence": "多摩市の体験教室は費用「不要」・用具貸出あり。JGGA認定コース等の利用料は別",
+  "source_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003884.html",
+  "suggestion": null
+ },
+ {
+  "slug": "cost",
+  "claim": "教室によってはレンタル用の道具を用意している場合があります（FAQ）",
+  "verdict": "ok",
+  "evidence": "多摩市「クラブやボールは貸し出しがあります」",
+  "source_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003884.html",
+  "suggestion": null
+ },
+ {
+  "slug": "cost",
+  "claim": "継続的に通う場合は多くの方が自分専用のクラブを購入しています。（FAQ）",
+  "verdict": "overclaim",
+  "evidence": "購入割合を示す統計は見つからない",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": "継続的に通う場合は、自分専用のクラブを購入する方もいます。"
+ },
+ {
+  "slug": "cost",
+  "claim": "自治体主催の無料・低価格の体験会に参加し、道具は貸し出しを利用するのが最も費用を抑えられる方法です。（FAQ）",
+  "verdict": "ok",
+  "evidence": "多摩市（費用不要・貸出あり）、葛飾区（参加費・用具貸出とも無料の初心者体験コーナー）の実例あり",
+  "source_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003884.html",
+  "suggestion": null
+ },
+ {
+  "slug": "what-to-bring",
+  "claim": "体験教室によってはクラブやボールを貸し出してもらえるため、最初から自分の道具を揃える必要はありません。",
+  "verdict": "ok",
+  "evidence": "多摩市「クラブやボールは貸し出しがあります」。葛飾区の体験コーナーも用具貸出無料",
+  "source_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003884.html",
+  "suggestion": null
+ },
+ {
+  "slug": "what-to-bring",
+  "claim": "筆記用具｜スコアを記入する際に使うことがあります",
+  "verdict": "ok",
+  "evidence": "JGGAの全国大会要項に「筆記用具…は各自持参」、標準スコアカードの案内あり",
+  "source_url": "https://www.groundgolf.or.jp/fileManager/public/pdf/2026全国.pdf",
+  "suggestion": null
+ },
+ {
+  "slug": "what-to-bring",
+  "claim": "飲み物｜屋外での活動になるため、季節を問わず水分補給用に用意しましょう",
+  "verdict": "unverified",
+  "evidence": "グラウンドゴルフ固有の一次情報はなし。厚生労働省の熱中症資料は未確認（今回は本文を取得できず）",
+  "source_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/nettyuu/index.html",
+  "suggestion": "本文のままでよい（一般的な注意書きで、事実の主張は弱い）。"
+ },
+ {
+  "slug": "what-to-bring",
+  "claim": "上履き・シューズ｜会場によって指定がある場合があります。",
+  "verdict": "unverified",
+  "evidence": "会場ごとの規則を示す一次情報は見つからない。多摩市は「運動靴」とのみ記載",
+  "source_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003884.html",
+  "suggestion": "本文のままでよい（「ある場合があります」という弱い表現）。"
+ },
+ {
+  "slug": "what-to-bring",
+  "claim": "手袋（任意）— クラブを握る際に手が痛くなりやすい方は、薄手の手袋があると快適です",
+  "verdict": "unverified",
+  "evidence": "認定メーカーが手袋を販売しているが、手が痛くなりやすいという記述の一次情報は確認できない",
+  "source_url": "https://store.hatachi.jp/collections/groundgolf",
+  "suggestion": "本文のままでよい（個人の感じ方に関する助言で、事実の主張は含まない）。"
+ },
+ {
+  "slug": "what-to-bring",
+  "claim": "ヒールのある靴やサンダルは避けるのが無難です。会場によって靴の指定がある場合もあります。（FAQ・本文）",
+  "verdict": "unverified",
+  "evidence": "靴の指定についての一次情報は見つからない。助言としての記述",
+  "source_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003884.html",
+  "suggestion": "本文のままでよい。"
+ },
+ {
+  "slug": "what-to-bring",
+  "claim": "体験教室によってはクラブやボールを貸し出してもらえます。（FAQ）",
+  "verdict": "ok",
+  "evidence": "多摩市・葛飾区の実例",
+  "source_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003884.html",
+  "suggestion": null
+ },
+ {
+  "slug": "find-a-class",
+  "claim": "公益社団法人日本グラウンド・ゴルフ協会の都道府県支部が、講習会や体験会の情報を発信しています。",
+  "verdict": "fix",
+  "evidence": "JGGAの正会員は「各都道府県においてグラウンド・ゴルフを統括…する団体の代表者」。都道府県協会は支部ではなく会員団体。発信内容は確認できず",
+  "source_url": "https://www.groundgolf.or.jp/organization/organization-articles/",
+  "suggestion": "都道府県のグラウンド・ゴルフ協会（公益社団法人日本グラウンド・ゴルフ協会の正会員）が、講習会や体験会を行う場合があります。"
+ },
+ {
+  "slug": "find-a-class",
+  "claim": "公益社団法人日本グラウンド・ゴルフ協会",
+  "verdict": "ok",
+  "evidence": "定款：「公益社団法人日本グラウンド・ゴルフ協会と称する」",
+  "source_url": "https://www.groundgolf.or.jp/organization/organization-articles/",
+  "suggestion": null
+ },
+ {
+  "slug": "find-a-class",
+  "claim": "お住まいの市区町村のスポーツ振興課・生涯学習課 — 広報誌やウェブサイトで案内されていることが多く、費用も比較的安価な傾向があります",
+  "verdict": "overclaim",
+  "evidence": "多摩市・葛飾区は自治体サイトで案内、無料の例あり。「多く」「安価な傾向」の統計は見つからない",
+  "source_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003884.html",
+  "suggestion": "お住まいの市区町村のスポーツ振興課・生涯学習課 — 広報誌やウェブサイトで案内されている場合があり、無料や低額の体験会の例もあります"
+ },
+ {
+  "slug": "find-a-class",
+  "claim": "グラウンドゴルフ用のコースを常設している公園では、施設独自の体験会を行っていることがあります。",
+  "verdict": "unverified",
+  "evidence": "個別施設の事例は未確認。「ことがあります」の弱い表現",
+  "source_url": "https://www.groundgolf.or.jp/certified-courses/",
+  "suggestion": "本文のままでよい。"
+ },
+ {
+  "slug": "find-a-class",
+  "claim": "自治体や公民館の案内では「グランドゴルフ」と書かれていることもある",
+  "verdict": "ok",
+  "evidence": "自治体ページでも「グランドゴルフ」「グラウンドゴルフ」の両表記が見られる。JGGAの表記は「グラウンド・ゴルフ」（「・」入り）",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": null
+ },
+ {
+  "slug": "find-a-class",
+  "claim": "初めての参加では、クラブやボールを持っていないことがほとんどです。多くの体験教室では無料または少額でレンタルを行っているので",
+  "verdict": "overclaim",
+  "evidence": "貸出の実例（多摩市は無料、葛飾区は無料）はあるが、「多くの教室」「ほとんど」の根拠となる調査は見つからない",
+  "source_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003884.html",
+  "suggestion": "初めての参加では、クラブやボールを持っていない方もいます。無料または少額でレンタルを行っている体験教室もあるので"
+ },
+ {
+  "slug": "find-a-class",
+  "claim": "動きやすい服装であれば参加できることがほとんどです",
+  "verdict": "unverified",
+  "evidence": "多摩市の持ち物欄は動きやすい服装・運動靴。「ほとんど」の統計は見つからない",
+  "source_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003884.html",
+  "suggestion": "動きやすい服装であれば参加できる体験教室もあります"
+ },
+ {
+  "slug": "find-a-class",
+  "claim": "自治体主催の体験会は無料〜数百円程度のことが多い一方、施設によっては別途利用料がかかる場合があります。",
+  "verdict": "overclaim",
+  "evidence": "多摩市は費用不要。数百円の例の一次情報（柏崎市の大会は200円）はあるが「ことが多い」は確認できない",
+  "source_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003884.html",
+  "suggestion": "自治体主催の体験会は無料〜数百円程度の例があり、施設によっては別途利用料がかかる場合があります。"
+ },
+ {
+  "slug": "find-a-class",
+  "claim": "体験教室の多くは初心者を対象にしており、道具の持ち方から説明してもらえます。（FAQ）",
+  "verdict": "unverified",
+  "evidence": "多摩市は「どなたでも」、柏崎市は「初めての方でも楽しめる」と案内。「多く」「道具の持ち方から」の根拠は確認できない",
+  "source_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003884.html",
+  "suggestion": "初心者を対象にした体験教室もあります。内容は教室によって異なるため、申し込み時に確認しましょう。"
+ },
+ {
+  "slug": "find-a-class",
+  "claim": "運動が苦手な方でも安心して参加できます。（FAQ）",
+  "verdict": "unverified",
+  "evidence": "JGGA「高度な技術がなくてもできる」。個別の教室の安心感は断定できない",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "運動が苦手な方も参加しやすいスポーツとされています。"
+ },
+ {
+  "slug": "find-a-class",
+  "claim": "多くの体験教室は個人参加者を想定して運営されており、その場で他の参加者と一緒にプレーする形になることがほとんどです。（FAQ）",
+  "verdict": "overclaim",
+  "evidence": "多摩市は申込不要で当日直接参加の例。「多く」「ほとんど」の根拠は確認できない",
+  "source_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003884.html",
+  "suggestion": "個人で参加できる体験教室もあり、その場で他の参加者と一緒にプレーする形になることがあります。"
+ },
+ {
+  "slug": "find-a-class",
+  "claim": "都道府県のグラウンド・ゴルフ協会の県ごとのページに…（全国をそろえたものではありません）",
+  "verdict": "ok",
+  "evidence": "自サイトの掲載範囲に関する記述で、外部事実ではない",
+  "source_url": "https://www.groundgolf.or.jp/",
+  "suggestion": null
+ },
+ {
+  "slug": "find-a-club-near-you",
+  "claim": "公益社団法人日本グラウンド・ゴルフ協会（JGGA）は、47都道府県のグラウンド・ゴルフ協会によって構成されています。（本文・FAQ）",
+  "verdict": "ok",
+  "evidence": "定款第5条：正会員は各都道府県の統括団体の代表者。正会員名簿は北海道〜沖縄の47県が掲載",
+  "source_url": "https://www.groundgolf.or.jp/organization/directories/regular-members/",
+  "suggestion": null
+ },
+ {
+  "slug": "find-a-club-near-you",
+  "claim": "お住まいの都道府県協会に問い合わせると、地域のクラブや認定コースの情報を紹介してもらえることがあります。",
+  "verdict": "ok",
+  "evidence": "JGGA FAQ：場所を知りたい場合は認定コースのページか「各都道府県協会へお問い合わせください」",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": null
+ },
+ {
+  "slug": "find-a-club-near-you",
+  "claim": "引っ越し先の都道府県協会や自治体の窓口に問い合わせれば、地域のクラブ情報を紹介してもらえることが多いです。（FAQ）",
+  "verdict": "overclaim",
+  "evidence": "JGGAは都道府県協会への問い合わせを案内するが、「多い」の根拠はなし",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": "引っ越し先の都道府県協会や自治体の窓口に問い合わせれば、地域のクラブ情報を紹介してもらえる場合があります。"
+ },
+ {
+  "slug": "find-a-club-near-you",
+  "claim": "自治体が主催するグラウンドゴルフ教室やクラブ活動の情報は、広報誌や自治体の公式サイトで公開されていることが多くあります。",
+  "verdict": "unverified",
+  "evidence": "多摩市・葛飾区・鹿屋市の実例はあるが、割合の根拠は確認できない",
+  "source_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003884.html",
+  "suggestion": "自治体が主催するグラウンドゴルフ教室やクラブ活動の情報は、広報誌や自治体のサイトで公開されている場合があります。"
+ },
+ {
+  "slug": "find-a-club-near-you",
+  "claim": "専用コース — グラウンドゴルフ専用に整備された施設。JGGAの認定コースとして登録されている場所もあります",
+  "verdict": "ok",
+  "evidence": "JGGAに「認定コース一覧」（8ブロック別）と認定コース規程がある",
+  "source_url": "https://www.groundgolf.or.jp/certified-courses/",
+  "suggestion": null
+ },
+ {
+  "slug": "find-a-club-near-you",
+  "claim": "公園・広場の一角 — 常設ではなく、活動日にホールポストを設置して利用するケースも多くあります",
+  "verdict": "unverified",
+  "evidence": "JGGA：「運動場、河川敷、公園、庭などどこでも」コース設定可。「多く」の割合は確認できない",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "公園・広場の一角 — 常設ではなく、活動日にホールポストを設置して利用するケースもあります"
+ },
+ {
+  "slug": "find-a-club-near-you",
+  "claim": "学校の校庭・体育館 — 地域開放事業の一環として利用できる自治体もあります",
+  "verdict": "unverified",
+  "evidence": "学校開放自体は広く行われているがグラウンドゴルフ利用の一次情報は未確認。「自治体もあります」の弱い表現",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": "本文のままでよい。"
+ },
+ {
+  "slug": "find-a-club-near-you",
+  "claim": "多くのクラブは新しい参加者を歓迎しています。",
+  "verdict": "overclaim",
+  "evidence": "根拠となる調査・一次情報は見つからない",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": "新しい参加者を歓迎するクラブもあります。"
+ },
+ {
+  "slug": "find-a-club-near-you",
+  "claim": "続けてみたいけれど…グラウンドゴルフを始めた後、多くの方が次に気になるのがこのポイントです。",
+  "verdict": "overclaim",
+  "evidence": "アンケート等の根拠なし",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": "グラウンドゴルフを始めた後、気になる方もいるポイントです。"
+ },
+ {
+  "slug": "find-a-club-near-you",
+  "claim": "公共のコースや公園であれば、クラブに所属していなくても利用できる場合があります。（FAQ）",
+  "verdict": "ok",
+  "evidence": "JGGA FAQ：「用具があればどこででもプレーすることができます」。施設ごとの利用条件は各窓口で確認",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": null
+ },
+ {
+  "slug": "entering-a-tournament",
+  "claim": "JGGAが主催する大会は、JGGA公式サイトの「今年度の大会」ページと「今後の大会予定」ページに掲載されています",
+  "verdict": "ok",
+  "evidence": "「今年度の大会」に「日本グラウンド・ゴルフ協会 主催大会」、「今後の大会予定」に全国交歓大会等の開催地一覧。URLも有効",
+  "source_url": "https://www.groundgolf.or.jp/tournaments/thisyear-tournaments/",
+  "suggestion": null
+ },
+ {
+  "slug": "entering-a-tournament",
+  "claim": "都道府県・市区町村のグラウンド・ゴルフ協会 — 地域の大会の情報を確認できる場合があります。",
+  "verdict": "ok",
+  "evidence": "会員規程第8条に「市町村、都道府県の各協会の実施する事業」。全国大会要項も都道府県協会が窓口",
+  "source_url": "https://www.groundgolf.or.jp/organization/membership-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "entering-a-tournament",
+  "claim": "協会への登録が必要な大会もあります",
+  "verdict": "ok",
+  "evidence": "全国交歓大会の要項「参加資格：…協会登録会員とする」。関東ブロック大会も同旨",
+  "source_url": "https://www.groundgolf.or.jp/fileManager/public/pdf/2026全国.pdf",
+  "suggestion": null
+ },
+ {
+  "slug": "entering-a-tournament",
+  "claim": "期日までに申込書を提出する（クラブ経由での申し込みが必要な大会もあります）",
+  "verdict": "unverified",
+  "evidence": "JGGA大会は「各都道府県協会でとりまとめの上…申込」で、クラブ経由とは書かれていない（都道府県協会経由は確認）",
+  "source_url": "https://www.groundgolf.or.jp/fileManager/public/pdf/2026全国.pdf",
+  "suggestion": "期日までに申込書を提出する（都道府県協会やクラブを通じての申し込みが必要な大会もあります）"
+ },
+ {
+  "slug": "entering-a-tournament",
+  "claim": "参加費を支払う",
+  "verdict": "ok",
+  "evidence": "全国大会は「参加費 1人3,000円」、申込時に参加費を添えて申込",
+  "source_url": "https://www.groundgolf.or.jp/fileManager/public/pdf/2026全国.pdf",
+  "suggestion": null
+ },
+ {
+  "slug": "entering-a-tournament",
+  "claim": "協会の大会では、クラブとボールをJGGA認定品とする条件が書かれている例があります。",
+  "verdict": "ok",
+  "evidence": "要項「クラブ・ボールは…日本グラウンド・ゴルフ協会の認定用具とし」（全国・関東ブロック）",
+  "source_url": "https://www.groundgolf.or.jp/fileManager/public/pdf/2026全国.pdf",
+  "suggestion": null
+ },
+ {
+  "slug": "entering-a-tournament",
+  "claim": "自治体の大会には、用具を貸し出す例や、主催者が用意する例もあります。（本文・FAQ）",
+  "verdict": "ok",
+  "evidence": "柏崎市の大会「用具は主催者で用意しますが、持ち込んでもかまいません」。多摩市の教室は貸出あり",
+  "source_url": "https://www.city.kashiwazaki.lg.jp/soshikiichiran/kyoikuiinkai/sportsshinkoka/6/7/48352.html",
+  "suggestion": null
+ },
+ {
+  "slug": "entering-a-tournament",
+  "claim": "一部の自治体の市民大会の要項には、初心者向けのチーム編成が書かれている例があります。（FAQ）",
+  "verdict": "unverified",
+  "evidence": "柏崎市の大会はペア戦で「初めての方でも楽しめる」とあるが、初心者向けチーム編成の記述は未確認",
+  "source_url": "https://www.city.kashiwazaki.lg.jp/soshikiichiran/kyoikuiinkai/sportsshinkoka/6/7/48352.html",
+  "suggestion": "一部の自治体の市民大会の要項には、用具の貸出・主催者による用具の用意が書かれている例があります。"
+ },
+ {
+  "slug": "entering-a-tournament",
+  "claim": "協会の大会では登録会員が参加資格になっている場合があります。（FAQ）",
+  "verdict": "ok",
+  "evidence": "全国交歓大会要項「協会登録会員とする」",
+  "source_url": "https://www.groundgolf.or.jp/fileManager/public/pdf/2026全国.pdf",
+  "suggestion": null
+ },
+ {
+  "slug": "entering-a-tournament",
+  "claim": "個人エントリーを受け付ける大会もあります。ただし団体戦形式の大会もあります。（FAQ）",
+  "verdict": "unverified",
+  "evidence": "JGGAの全国・ブロック大会は都道府県協会が取りまとめて申込（個人直接申込ではない）。個人受付の大会の一次情報は今回確認できず",
+  "source_url": "https://www.groundgolf.or.jp/fileManager/public/pdf/2026全国.pdf",
+  "suggestion": "個人エントリーを受け付けるかどうかは大会によって異なります。募集要項でエントリー形式を確認しておくと安心です。"
+ },
+ {
+  "slug": "entering-a-tournament",
+  "claim": "道具（クラブ・ボール）とスコアカード記入用の筆記用具を忘れずに持参する",
+  "verdict": "ok",
+  "evidence": "要項「筆記用具・マーカー・雨具等は各自持参」",
+  "source_url": "https://www.groundgolf.or.jp/fileManager/public/pdf/2026全国.pdf",
+  "suggestion": null
+ },
+ {
+  "slug": "entering-a-tournament",
+  "claim": "当サイトの地域別の大会予定表（一部地域）…",
+  "verdict": "ok",
+  "evidence": "自サイトの掲載範囲に関する記述で、外部事実ではない",
+  "source_url": "https://www.groundgolf.or.jp/",
+  "suggestion": null
+ }
+]
