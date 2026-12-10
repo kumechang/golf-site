@@ -49,6 +49,10 @@ for (const [muni, name, field] of BLANK) {
   const d = details.details.find((x) => x.municipality === muni && x.name === name);
   if (d && d[field]) { d[field] = null; if (field === 'phone') d.phone_is_contact = false; blanked++; }
 }
+// 住所も電話番号も無くなった詳細は、載せる情報が無いので消す（places.ts が、空の詳細ではビルドを止める）
+const beforeD = details.details.length;
+details.details = details.details.filter((d) => d.address || d.phone);
+console.log('空になった詳細を消した:', beforeD - details.details.length);
 w('data/places/places.json', places); w('data/places/details.json', details); w('data/events/municipal.json', events);
 w('data/events/municipal-overrides.json', eventOv); w('data/places/groups.json', groups);
 console.log({ 載せなくしたイベント: dropE, イベント数: `${beforeE}→${events.events.length}`, 団体: `${beforeG}→${groups.groups.length}`, URL差し替え: moved, 載せなくした項目: blanked });
