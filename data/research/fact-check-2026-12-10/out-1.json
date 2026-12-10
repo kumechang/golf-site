@@ -1,0 +1,538 @@
+[
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "「グラウンドゴルフ」（「グランドゴルフ」と書かれることもあります）という名前を聞いたことはあっても、実際にどんなスポーツなのか、詳しくは知らないという方も多いのではないでしょうか。",
+  "verdict": "unverified",
+  "evidence": "「詳しく知らない方も多い」を裏づける一次情報は見つからない。",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "「グラウンドゴルフ」という名前を聞いたことはあっても、実際にどんなスポーツなのか、詳しくは知らないという方に向けて書いています。"
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "なお、日本グラウンド・ゴルフ協会は競技名を「グラウンド・ゴルフ」と中黒を入れて表記しています。",
+  "verdict": "ok",
+  "evidence": "協会サイトの題名・見出しとも「グラウンド・ゴルフ」。",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": null
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "グラウンドゴルフは、専用のクラブでボールを打ち、決められた「ホールポスト」に何打で入れられるかを競う、ゴルフに似たルールのスポーツです。",
+  "verdict": "ok",
+  "evidence": "「ボールをクラブで打ち、ホールポストにホールインするまでの打数を数えます」",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": null
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "ホールポストとは、ゴルフのカップにあたる的のことで、地面に置く低い輪（ホール）と、番号の旗を付けたポールでできています。",
+  "verdict": "ok",
+  "evidence": "協会: 「この輪の中にボールを入れます」。メーカー商品: ポール・旗(No.1等)付きのホールポストセットを確認。",
+  "source_url": "https://store.hatachi.jp/search?q=ホールポスト",
+  "suggestion": null
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "ボールがこの輪の中に入って静止した状態になると、ホールイン（公式には「トマリ」と呼ばれます）です。",
+  "verdict": "ok",
+  "evidence": "ルール第4条「ホールポスト内に静止した状態「トマリ」」",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "公益社団法人日本グラウンド・ゴルフ協会（JGGA）によれば、1982年に鳥取県泊村（現・湯梨浜町）の教育委員会が中心となって考案されたスポーツで、特別な運動能力がなくても年齢を問わず楽しめるように工夫されています。",
+  "verdict": "ok",
+  "evidence": "「昭和57年に…泊村教育委員会が中心になり考案」「泊村（現在は湯梨浜町）」「子供から高齢者まですべての人が」。昭和57年=1982年。",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": null
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "広い運動場だけでなく、公園や河川敷など身近な場所でもコースを設置しやすいのが特徴です。",
+  "verdict": "ok",
+  "evidence": "「運動場、河川敷、公園、庭などどこでも、自由にコースを設定」",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": null
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "ルールもシンプルなので、初めての方でも数分説明を聞けばすぐにプレーを始められます。",
+  "verdict": "unverified",
+  "evidence": "協会は「一度プレーすれば覚えられます」と説明。「数分」の説明で足りるとの根拠は見つからない。",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "ルールもシンプルなので、初めての方でも取り組みやすいスポーツです。"
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "スタート地点からクラブでボールを打ちます",
+  "verdict": "ok",
+  "evidence": "ルール第4条「スタートマットから打ち始め」",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "ボールが止まった場所から、次の一打を打ちます",
+  "verdict": "ok",
+  "evidence": "ルール第12・13条「ボールの止まった位置からプレーを続ける」",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "ホールポストにボールが入るまでの打数を数えます",
+  "verdict": "ok",
+  "evidence": "ルール第4条「トマリまでの打数を数える」",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "あらかじめ決められたホール数（8ホールが一般的）を回り、合計打数の少なさを競います",
+  "verdict": "ok",
+  "evidence": "第16条「標準コースは…合計8ホール」。順位は「合計打数の少ないプレーヤーを上位」(FAQ)",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "野球やテニスのように相手と直接ボールを取り合う場面がないため、自分のペースでじっくり取り組めることも、幅広い世代に親しまれている理由の一つです。",
+  "verdict": "unverified",
+  "evidence": "協会は「時間の制限がない」と説明するが、幅広い世代に親しまれている理由が「相手とボールを取り合わないこと」とする根拠は見つからない。",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "野球やテニスのように相手と直接ボールを取り合う場面がなく、ゲームの時間に決まりがないため、自分のペースで取り組めます。"
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "日本グラウンド・ゴルフ協会（JGGA）は、普及活動の中で全国に多くの愛好者がいることを紹介しています（協会公表資料より。年や算出方法により数字には幅があります）。",
+  "verdict": "overclaim",
+  "evidence": "協会は会員数の推移グラフを公表。2025年度は約10万人弱で、2010年度ごろの約19万人台から減少傾向（グラフの読み取り）。「多くの愛好者がいることを紹介」とは言い難い。",
+  "source_url": "https://www.groundgolf.or.jp/about/membership-stats/",
+  "suggestion": "日本グラウンド・ゴルフ協会（JGGA）は、登録会員数の推移を公表しています（2025年度は約10万人弱で、2010年度ごろの約19万人台から減っています。協会のグラフからの読み取りで、概数です）。"
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "実際にプレーしている方の多くはシニア世代ですが、それは「体への負担が少なく、長く続けられるスポーツ」として選ばれている結果でもあります。",
+  "verdict": "unverified",
+  "evidence": "会員の年齢別構成は70代・80代が大半（男女とも合計9割前後、2026年3月末）で「多くはシニア世代」は確認。「体への負担が少ないから選ばれた結果」とする根拠は見つからない。",
+  "source_url": "https://www.groundgolf.or.jp/about/membership-stats/",
+  "suggestion": "実際にプレーしている方の多くはシニア世代です（協会の会員の年齢別構成では70代・80代が大半を占めます）。"
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "ルールがシンプルで覚えやすい",
+  "verdict": "ok",
+  "evidence": "「わずか16条の簡単なルール」「一度プレーすれば覚えられます」",
+  "source_url": "https://www.groundgolf.or.jp/about/philosophy/",
+  "suggestion": null
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "激しい運動が少なく、体への負担が小さい",
+  "verdict": "unverified",
+  "evidence": "協会は「全力を出す場面と、集中力や調整力を発揮する場面がうまく組み合わされ」と説明。負担が小さいとの一次情報は見つからない。",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "高度な技術を必要とせず、子供から高齢者まで楽しめるよう工夫されている"
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "道具一式さえあれば身近な場所で楽しめる",
+  "verdict": "ok",
+  "evidence": "「準備が簡単…スタートマットとホールポストを設置するだけ」",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": null
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "世代を問わず一緒にプレーしやすい",
+  "verdict": "ok",
+  "evidence": "「年齢、性別、障害の有無に関わらず、すべての人が…楽しみながら」",
+  "source_url": "https://www.groundgolf.or.jp/about/philosophy/",
+  "suggestion": null
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "こうした特徴から、「自分もいずれ始めたい」「親の趣味として応援したい」と考える40〜50代の方からの関心も高まっています。",
+  "verdict": "overclaim",
+  "evidence": "会員の年齢別構成で40代・50代は各1%未満(男0.28%/0.51%、女0.12%/0.36%)。関心が高まっているとの根拠は見つからない。",
+  "source_url": "https://www.groundgolf.or.jp/about/membership-stats/",
+  "suggestion": "こうした特徴から、「自分もいずれ始めたい」「親の趣味として応援したい」と考える40〜50代の方にも向けて、この記事を書いています。"
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "基本的に必要なのは、専用の「クラブ」と「ボール」、そしてホールポストです。",
+  "verdict": "fix",
+  "evidence": "協会は使用する道具を「クラブ、ボール、ホールポスト、スタートマット」と説明。スタートマットが抜けている。",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "基本的に必要なのは、専用の「クラブ」と「ボール」、そしてホールポストとスタートマットです。"
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "クラブとボールは日本グラウンド・ゴルフ協会が定める用具標準規則があり、素材やサイズが決められています",
+  "verdict": "unverified",
+  "evidence": "ルール第5条「クラブ、ボール、ホールポスト、スタートマットは定められたものを使用」。「用具標準規則」の名称と素材・サイズの内容は協会サイトで確認できない。",
+  "source_url": "https://www.groundgolf.or.jp/about/ground-golf-rules/",
+  "suggestion": "クラブ、ボール、ホールポスト、スタートマットは、ルールで定められたものを使用します"
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "体験教室に参加する場合は、多くの教室でクラブやボールの貸し出しを行っているため、最初から道具を揃える必要はありません。",
+  "verdict": "overclaim",
+  "evidence": "貸し出しの実施状況について「多くの教室」とする一次情報は見つからない。協会FAQは「用具があればどこででも」「用具は認定メーカーに」とのみ。",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": "体験教室では、教室によってクラブやボールの貸し出しを行っていることがあるため、参加前に案内で確認してください。"
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "確認できた範囲では、「グランドゴルフ」と「グラウンドゴルフ」は、同じ競技を指して使われている例が多く見られます。",
+  "verdict": "unverified",
+  "evidence": "協会は競技名を「グラウンド・ゴルフ」と表記。「グランドゴルフ」が同じ競技を指す例が多いことを示す一次情報は見つからない。",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": "日本グラウンド・ゴルフ協会は競技名を「グラウンド・ゴルフ」と表記しています。地域の案内では表記が異なるものもあります。"
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "日本グラウンド・ゴルフ協会（JGGA）は、公式サイトで競技名を「グラウンド・ゴルフ」と表記しています。",
+  "verdict": "ok",
+  "evidence": "協会サイトの題名「グラウンド・ゴルフとは？」",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": null
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "JGGAのよくある質問では、1982年（昭和57年）の命名時は「グラウンドゴルフ」で、のちに読みやすさのために中黒（・）が入れられた、と説明されています。",
+  "verdict": "ok",
+  "evidence": "FAQ「「・」が入れられました」「昭和57年に…「グラウンドゴルフ」と名づけられました」",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": null
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "ただし、表記が同じ、あるいは似ていても、ルールや用具まで同じとは限りません。主催者や施設ごとに独自の決まりを設けている場合もあるため、参加する前に案内や問い合わせ先で確認すると安心です。",
+  "verdict": "unverified",
+  "evidence": "協会FAQに「講習会や大会…主催者が決めた方法で」(打順)の記述はあるが、独自ルールの有無を一般化する根拠は見つからない。",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": "ただし、大会や講習会では主催者が決めた方法で進める部分もあるため、参加する前に案内や問い合わせ先で確認すると安心です。"
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "グラウンドゴルフは、ルールがシンプルで体への負担が少なく、世代を問わず楽しめるスポーツです。",
+  "verdict": "unverified",
+  "evidence": "「ルールが簡単」「世代を問わず」は協会の説明どおり。「体への負担が少ない」は一次情報で確認できない。",
+  "source_url": "https://www.groundgolf.or.jp/about/philosophy/",
+  "suggestion": "グラウンドゴルフは、ルールがシンプルで、世代を問わず楽しめるスポーツです。"
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "はい。走ったり跳んだりする場面がほとんどなく、自分のペースで歩きながら打つスポーツなので、体力に自信がない方でも無理なく楽しめます。",
+  "verdict": "unverified",
+  "evidence": "協会は「全力を出す場面と…集中力や調整力を発揮する場面」の組み合わせと説明。「走ったり跳んだりがほとんどない」「無理なく」は一次情報なし。",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "はい。高度な技術を必要とせず、時間の制限もないため、自分のペースで楽しめます。"
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "練習は1人でも可能ですが、実際のプレーは複数人で行うのが一般的です。まずは体験教室に参加すると、道具を借りながら仲間と一緒に始められます。",
+  "verdict": "unverified",
+  "evidence": "協会は「1人でも…プレーを楽しむことができる」と説明。「複数人が一般的」「体験教室で道具を借りられる」は一次情報なし。",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "1人でも始められます。協会は、1人でも、場所があれば一度に何百人でもプレーできると説明しています。"
+ },
+ {
+  "slug": "what-is-ground-golf",
+  "claim": "確認できた範囲では、同じ競技を指して使われている例が多く見られます。日本グラウンド・ゴルフ協会は競技名を「グラウンド・ゴルフ」と表記していますが、地域の施設や大会の案内では「グランドゴルフ」と書かれていることもあります。ただし、主催者によってルールが異なる場合もあるため、参加前に案内を確認してください。",
+  "verdict": "unverified",
+  "evidence": "協会表記は確認済み。「同じ競技を指す例が多い」「主催者によりルールが異なる」は一次情報なし。",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": "日本グラウンド・ゴルフ協会は競技名を「グラウンド・ゴルフ」と表記していますが、地域の施設や大会の案内では表記が異なることもあります。参加前に案内を確認してください。"
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "いずれもシニア世代を中心に親しまれているニュースポーツですが、ルールや道具には違いがあります。",
+  "verdict": "unverified",
+  "evidence": "GG会員は70・80代が大半、ゲートボールは「高齢者向きのスポーツとして…脚光」(JGU)。パークゴルフ協会は「子供からお年寄りまで」「三世代」と説明し、シニア中心とする一次情報は未確認。",
+  "source_url": "https://gateball.or.jp/play/play_04.html",
+  "suggestion": "いずれも、シニア世代を含む幅広い世代に親しまれているスポーツですが、ルールや道具には違いがあります。"
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "ホールポストにボールを入れる打数を競う",
+  "verdict": "ok",
+  "evidence": "「ホールポストにホールインするまでの打数を数えます」",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": null
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "決められたゲートを通過させ、最後にゴールポールに当てる",
+  "verdict": "ok",
+  "evidence": "JGU資料「第1・第2・第3ゲートを順に通過し…ゴールボールに当てると「上がり」」",
+  "source_url": "https://gateball.or.jp/play/pdf/play01_01.pdf",
+  "suggestion": null
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "ホール（穴）にボールを入れる打数を競う",
+  "verdict": "ok",
+  "evidence": "パークゴルフ協会「カップインするまでの打数を競い合い」",
+  "source_url": "https://www.parkgolf.or.jp/about/what/index.html",
+  "suggestion": null
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "個人戦が中心",
+  "verdict": "unverified",
+  "evidence": "協会FAQには「個人ゲーム」と「団体ゲーム」の両方の順位決めがあり、「中心」とする記述は見つからない。パークゴルフは1人でも何人でも可、1組3〜4人で回る。",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": "個人戦のほか団体戦もある"
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "5人1チームでの団体戦",
+  "verdict": "ok",
+  "evidence": "JGU資料「5人対5人のチーム対抗によるゲーム」",
+  "source_url": "https://gateball.or.jp/play/pdf/play01_01.pdf",
+  "suggestion": null
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "クラブ1本＋ボール",
+  "verdict": "fix",
+  "evidence": "協会は使用する道具を「クラブ、ボール、ホールポスト、スタートマット」と説明。1本かどうかは確認できない。",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "クラブ＋ボール＋ホールポスト＋スタートマット"
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "ゲートボール専用スティック＋ボール",
+  "verdict": "ok",
+  "evidence": "JGU用具紹介にスティックとボール(赤・白各5個、計10個)の公式規格あり",
+  "source_url": "https://gateball.or.jp/play/play_02.html",
+  "suggestion": null
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "パークゴルフ専用クラブ＋ボール",
+  "verdict": "fix",
+  "evidence": "パークゴルフ協会「パークゴルフ専用のクラブ、ボール、ティーを使います」。ティーが抜けている。",
+  "source_url": "https://www.parkgolf.or.jp/about/what/index.html",
+  "suggestion": "パークゴルフ専用クラブ＋ボール＋ティー"
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "公園・広場・専用コースなど",
+  "verdict": "ok",
+  "evidence": "「運動場、河川敷、公園、庭などどこでも」。認定コースは「グラウンド・ゴルフの専用コース」",
+  "source_url": "https://www.groundgolf.or.jp/certified-courses/course-rules/",
+  "suggestion": null
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "専用コート",
+  "verdict": "unverified",
+  "evidence": "JGU資料は、ラインテープで区画したコートとゲート・ゴールポールの設置図を示す。固定施設に限るとの記述は見つからない。",
+  "source_url": "https://gateball.or.jp/play/play_02.html",
+  "suggestion": "ラインテープなどで区画した決まりの寸法のコート"
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "専用のパークゴルフ場",
+  "verdict": "ok",
+  "evidence": "「コース設置基準に沿ったものでなければ…「パークゴルフ・コース」として設置することができません」",
+  "source_url": "https://www.parkgolf.or.jp/course/make.html",
+  "suggestion": null
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "グラウンドゴルフは基本的に個人でスコアを競う形式です。1人でもプレーの練習ができ、チームワークよりも自分のペースでプレーしたい方に向いています。",
+  "verdict": "unverified",
+  "evidence": "協会は個人ゲームの順位決めを示すが団体ゲームもある。「1人でもプレーを楽しめる」は確認済み。「向いている」は意見。",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": "グラウンドゴルフは個人でスコアを競う形式が基本で、団体ゲームもあります。1人でもプレーできます。"
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "道具も比較的シンプルで、クラブ1本とボールがあれば始められます。",
+  "verdict": "fix",
+  "evidence": "協会は使用する道具を「クラブ、ボール、ホールポスト、スタートマット」と説明。クラブとボールだけでは始められない。",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "道具も比較的シンプルで、クラブとボールのほか、ホールポストとスタートマットがあれば始められます。"
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "ゲートボールは5人1組のチーム戦が基本で、味方との連携や戦略性が求められる点が大きな特徴です。",
+  "verdict": "ok",
+  "evidence": "JGU「5人対5人」「チームスポーツ！」「戦略型スポーツ！」",
+  "source_url": "https://gateball.or.jp/play/play_01.html",
+  "suggestion": null
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "パークゴルフはゴルフに最も近い形式で、専用のパークゴルフ場でホールを回りながらプレーします。",
+  "verdict": "overclaim",
+  "evidence": "パークゴルフ協会はティーグラウンド・標準打数(パー)を設けると説明するが、「最も近い」とする比較の根拠は見つからない。",
+  "source_url": "https://www.parkgolf.or.jp/about/what/index.html",
+  "suggestion": "パークゴルフはティーグラウンドから打ち始め、ホールごとに標準打数（パー）が決まっている形式で、専用のパークゴルフ場でホールを回りながらプレーします。"
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "グラウンドゴルフよりもコースが広く、より本格的なゴルフの雰囲気を味わいたい方に向いています。",
+  "verdict": "unverified",
+  "evidence": "広さ: GG標準コースは15〜50mの8ホール、パークゴルフは1ホール100m以下・18ホールで1.2万㎡以上が望ましい、と各協会が規定。「本格的な雰囲気」は意見で確認不可。",
+  "source_url": "https://www.parkgolf.or.jp/course/standard.html",
+  "suggestion": "グラウンドゴルフより広いコースで行います（パークゴルフ協会の設置基準では18ホールで1.2万㎡以上が望ましいとされています）。"
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "ただし、専用コース利用のための費用や移動が必要になる場合があります。",
+  "verdict": "unverified",
+  "evidence": "利用料の有無や額を示す協会の一次情報は見つからない。「場合があります」と断定は避けている。",
+  "source_url": "https://www.parkgolf.or.jp/about/faq.html",
+  "suggestion": "ただし、パークゴルフ場まで移動する必要があります。"
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "**自分のペースでじっくり楽しみたい方** → グラウンドゴルフ",
+  "verdict": "unverified",
+  "evidence": "協会は「時間の制限がない」と説明。ほかの競技と比べてペースを選びやすいとする根拠は見つからない。意見の面が強い。",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "自分のペースで楽しみたい方 → グラウンドゴルフ（時間の制限がありません）"
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "いずれも大きな体力を必要とせず、シニア世代に親しまれているスポーツです。",
+  "verdict": "unverified",
+  "evidence": "ゲートボールは「手軽で体力的な負担も少ない」(JGU)。GG・パークゴルフについて「大きな体力を必要としない」との一次情報は見つからない。",
+  "source_url": "https://gateball.or.jp/play/play_04.html",
+  "suggestion": "いずれも、シニア世代を含む幅広い世代に親しまれているスポーツです。"
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "体験教室やお試し会が開かれている地域も多いので、体験してから選ぶ方法もあります。",
+  "verdict": "unverified",
+  "evidence": "開催地域の多寡を示す一次情報は見つからない。",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": "体験教室やお試し会が開かれている地域もあるので、体験してから選ぶ方法もあります。"
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "ゲートボールは5人1チームの団体戦が基本で、味方との連携や戦略性が求められます。グラウンドゴルフは個人戦が中心です。",
+  "verdict": "unverified",
+  "evidence": "ゲートボールは確認済み。グラウンドゴルフには団体ゲームもあり、「個人戦が中心」は確認できない。",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": "ゲートボールは5人1チームの団体戦が基本で、味方との連携や戦略性が求められます。グラウンドゴルフは個人でスコアを競う形式が基本で、団体ゲームもあります。"
+ },
+ {
+  "slug": "vs-gateball-parkgolf",
+  "claim": "パークゴルフは、ホール（穴）にボールを入れる打数を競い、専用のパークゴルフ場で行います。グラウンドゴルフは、ホールポストにボールを入れる打数を競い、公園や広場などでも行えます。",
+  "verdict": "ok",
+  "evidence": "パークゴルフ協会「カップインするまでの打数」「コース設置基準に沿ったものでなければ…」／GG協会「運動場、河川敷、公園」",
+  "source_url": "https://www.parkgolf.or.jp/course/make.html",
+  "suggestion": null
+ },
+ {
+  "slug": "who-is-it-for",
+  "claim": "「今度の休みに一緒にどう？」と誘われて、これから体験する予定がある方にも向いています。特別な運動経験がなくても、その場で道具を借りて気軽に参加できる体験教室が多く、身構えずに一歩を踏み出せます。",
+  "verdict": "overclaim",
+  "evidence": "「その場で道具を借りられる体験教室が多い」とする一次情報は見つからない。「高度な技術がなくてもできる」は協会説明どおり。",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "特別な運動経験がなくても、高度な技術を必要としないスポーツなので、身構えずに一歩を踏み出せます。道具の貸し出しの有無は教室ごとに異なります。"
+ },
+ {
+  "slug": "who-is-it-for",
+  "claim": "体への負担が少なく、長く続けられる趣味を探している方にも選ばれています。",
+  "verdict": "unverified",
+  "evidence": "協会は「生涯を通じて行うことのできるスポーツ」と説明。「体への負担が少ない」「選ばれています」の根拠は見つからない。",
+  "source_url": "https://www.groundgolf.or.jp/about/philosophy/",
+  "suggestion": "長く続けられる趣味を探している方にも向いています（協会は「生涯を通じて行うことのできるスポーツ」と説明しています）。"
+ },
+ {
+  "slug": "who-is-it-for",
+  "claim": "年齢を問わず一緒にプレーしやすいため、新しい人間関係を築くきっかけにもなります。",
+  "verdict": "ok",
+  "evidence": "「年齢、性別、障害の有無に関わらず」「プレーヤー同士の交流や触れ合いがとても重視」",
+  "source_url": "https://www.groundgolf.or.jp/about/philosophy/",
+  "suggestion": null
+ },
+ {
+  "slug": "who-is-it-for",
+  "claim": "ご家族や身近な方が始めて、「何を贈ればいいか分からない」と感じる方は少なくありません。",
+  "verdict": "unverified",
+  "evidence": "「少なくない」とする調査等の一次情報は見つからない。",
+  "source_url": "https://www.groundgolf.or.jp/about/faq/",
+  "suggestion": "ご家族や身近な方が始めて、「何を贈ればいいか分からない」と感じる方もいます。"
+ },
+ {
+  "slug": "who-is-it-for",
+  "claim": "走ったり跳んだりする場面がほとんどなく、自分のペースで歩きながらプレーできます",
+  "verdict": "unverified",
+  "evidence": "協会は「全力を出す場面と…集中力や調整力を発揮する場面」の組み合わせと説明。「ほとんどない」とする根拠は見つからない。「時間の制限がない」は確認済み。",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "高度な技術を必要とせず、時間の制限もないため、自分のペースでプレーできます"
+ },
+ {
+  "slug": "who-is-it-for",
+  "claim": "覚えることが少なく、体験教室に参加したその日から楽しめます",
+  "verdict": "ok",
+  "evidence": "「ルールがきわめて簡単で、一度プレーすれば覚えられます」",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": null
+ },
+ {
+  "slug": "who-is-it-for",
+  "claim": "クラブ1本とボールがあれば始められ、持ち運びもしやすい道具です",
+  "verdict": "fix",
+  "evidence": "協会は使用する道具を「クラブ、ボール、ホールポスト、スタートマット」と説明。クラブとボールだけでは始められない。",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "クラブとボールのほか、ホールポストとスタートマットを使います"
+ },
+ {
+  "slug": "who-is-it-for",
+  "claim": "個人戦が中心のため、体力差があっても同じ場で楽しめます",
+  "verdict": "unverified",
+  "evidence": "協会FAQには団体ゲームもある。「年齢、性別、障害の有無に関わらず」楽しめる点は確認済み。",
+  "source_url": "https://www.groundgolf.or.jp/about/philosophy/",
+  "suggestion": "年齢、性別、障害の有無に関わらず、同じ場で楽しめます"
+ },
+ {
+  "slug": "who-is-it-for",
+  "claim": "公園や広場など、専用施設でなくてもコースを設置しやすいスポーツです",
+  "verdict": "ok",
+  "evidence": "「運動場、河川敷、公園、庭などどこでも、自由にコースを設定」",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": null
+ },
+ {
+  "slug": "who-is-it-for",
+  "claim": "グラウンドゴルフは激しい運動ではありませんが、屋外での活動が中心になるため",
+  "verdict": "unverified",
+  "evidence": "「激しい運動ではない」を直接示す一次情報は見つからない。屋外(運動場、河川敷、公園)でのプレーは確認済み。",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "グラウンドゴルフは屋外での活動が中心になるため"
+ },
+ {
+  "slug": "who-is-it-for",
+  "claim": "体力や経験を問わず、自分のペースで楽しめる点が長く親しまれている理由です。",
+  "verdict": "unverified",
+  "evidence": "「時間の制限がない」「高度な技術がなくてもできる」は確認済み。それが長く親しまれている理由だとする根拠は見つからない。",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "体力や経験を問わず、自分のペースで楽しめる点が特徴です。"
+ },
+ {
+  "slug": "who-is-it-for",
+  "claim": "はい。走ったり跳んだりする場面がほとんどなく、自分のペースで歩きながらプレーできるスポーツなので、体力に自信がない方でも無理なく始められます。",
+  "verdict": "unverified",
+  "evidence": "協会は「全力を出す場面と…集中力や調整力を発揮する場面」の組み合わせと説明。「ほとんどない」「無理なく」の根拠は見つからない。",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "はい。高度な技術を必要とせず、時間の制限もないため、自分のペースで始められます。"
+ },
+ {
+  "slug": "who-is-it-for",
+  "claim": "問題ありません。ルールがシンプルで、体験教室では道具の持ち方から丁寧に教えてもらえることがほとんどです。運動経験の有無に関わらず、その日のうちにプレーを楽しめます。",
+  "verdict": "overclaim",
+  "evidence": "「ルールがきわめて簡単」「一度プレーすれば覚えられます」は確認済み。「教えてもらえることがほとんど」は一次情報なし。",
+  "source_url": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+  "suggestion": "問題ありません。ルールがシンプルで、一度プレーすれば覚えられると協会は説明しています。運動経験の有無に関わらず、その日のうちにプレーを楽しめます。"
+ }
+]
