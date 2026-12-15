@@ -37,6 +37,16 @@
     },
     {
       "kind": "facility",
+      "name": "南部山公園多目的広場",
+      "prefecture": "青森県",
+      "municipality": "八戸市",
+      "municipality_code": "02203",
+      "source_url": "https://www.city.hachinohe.aomori.jp/material/files/group/9/20190925-142012.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "屋内運動場（グリーンドーム）",
       "prefecture": "青森県",
       "municipality": "八戸市",
@@ -63,6 +73,26 @@
       "municipality_code": "02206",
       "source_url": "https://www.city.towada.lg.jp/shisei/shisetsu/okunai.html",
       "surveyed_at": "2026-10-18T00:05:49Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "ウェルネスはらっぱる",
+      "prefecture": "青森県",
+      "municipality": "むつ市",
+      "municipality_code": "02208",
+      "source_url": "https://www.city.mutsu.lg.jp/bunka/sports/event/sportscalender/files/ka.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "しもきた克雪ドーム",
+      "prefecture": "青森県",
+      "municipality": "むつ市",
+      "municipality_code": "02208",
+      "source_url": "https://www.city.mutsu.lg.jp/bunka/sports/event/sportscalender/files/ka.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -93,6 +123,16 @@
       "municipality_code": "02387",
       "source_url": "https://www.town.nakadomari.lg.jp/kanko_bunka_sports/sports/taiikushisetsu/1/1939.html",
       "surveyed_at": "2026-10-18T00:08:35Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "大高山総合公園(多目的広場・芝生広場)",
+      "prefecture": "青森県",
+      "municipality": "中泊町",
+      "municipality_code": "02387",
+      "source_url": "https://www.town.nakadomari.lg.jp/material/files/group/14/20201224-164932.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -185,6 +225,16 @@
       "municipality_code": "03209",
       "source_url": "https://www.city.ichinoseki.iwate.jp/archive/contents-101645",
       "surveyed_at": "2026-10-17T23:57:56Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "釜石市球技場",
+      "prefecture": "岩手県",
+      "municipality": "釜石市",
+      "municipality_code": "03211",
+      "source_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/2026122.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -380,6 +430,16 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "蔵王町総合運動公園 ゲートボール・グラウンドゴルフ場",
+      "prefecture": "宮城県",
+      "municipality": "蔵王町",
+      "municipality_code": "04301",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/koukyoushisetsu/taiikushisetsu/sogokoen.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "宮城県",
@@ -533,6 +593,16 @@
     },
     {
       "kind": "facility",
+      "name": "スポパークかわべ",
+      "prefecture": "秋田県",
+      "municipality": "秋田市",
+      "municipality_code": "05201",
+      "source_url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/002/202/kawabe.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "スミケンアリーナ(茨島体育館)",
       "prefecture": "秋田県",
       "municipality": "秋田市",
@@ -599,6 +669,16 @@
       "municipality_code": "05201",
       "source_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006419.html",
       "surveyed_at": "2026-10-17T23:54:55Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "秋田太平山公園グラウンド・ゴルフ場グリーンパル",
+      "prefecture": "秋田県",
+      "municipality": "秋田市",
+      "municipality_code": "05201",
+      "source_url": "https://www.city.akita.lg.jp/kurashi/sports/1032222/1002403.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -1073,6 +1153,26 @@
     },
     {
       "kind": "facility",
+      "name": "天王多目的健康広場 グランパスくらかけグラウンドゴルフ場",
+      "prefecture": "秋田県",
+      "municipality": "潟上市",
+      "municipality_code": "05211",
+      "source_url": "https://www.city.katagami.lg.jp/material/files/group/17/2026sisetuitiran.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "天王多目的健康広場(グランパス グラウンド・ゴルフ場)",
+      "prefecture": "秋田県",
+      "municipality": "潟上市",
+      "municipality_code": "05211",
+      "source_url": "https://www.katagamipark.jp/facility",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "昭和グラウンドゴルフ場",
       "prefecture": "秋田県",
       "municipality": "潟上市",
@@ -1109,6 +1209,16 @@
       "municipality_code": "05212",
       "source_url": "https://www.city.daisen.lg.jp/archive/contents-14287",
       "surveyed_at": "2026-10-17T23:54:19Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "中川原運動公園",
+      "prefecture": "秋田県",
+      "municipality": "大仙市",
+      "municipality_code": "05212",
+      "source_url": "https://www.city.daisen.lg.jp/genre/facilities",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -1152,6 +1262,16 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "西仙北緑地運動広場",
+      "prefecture": "秋田県",
+      "municipality": "大仙市",
+      "municipality_code": "05212",
+      "source_url": "https://www.city.daisen.lg.jp/genre/facilities",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "秋田県",
@@ -1169,6 +1289,16 @@
       "municipality_code": "05212",
       "source_url": "https://www.city.daisen.lg.jp/archive/contents-746",
       "surveyed_at": "2026-10-17T23:54:19Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "にかほ市多目的屋内運動場(メインアリーナ)",
+      "prefecture": "秋田県",
+      "municipality": "にかほ市",
+      "municipality_code": "05214",
+      "source_url": "https://www.city.nikaho.akita.jp/material/files/group/12/R3tamokutekiriyoujoukyou.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -1249,6 +1379,16 @@
       "municipality_code": "05434",
       "source_url": "https://www.town.misato.akita.jp/archive/contents-1307",
       "surveyed_at": "2026-11-05T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "五輪坂スポーツガーデン",
+      "prefecture": "秋田県",
+      "municipality": "羽後町",
+      "municipality_code": "05463",
+      "source_url": "https://www.town.ugo.lg.jp/life/detail.html?id=375&category_id=106",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -1383,6 +1523,16 @@
     },
     {
       "kind": "facility",
+      "name": "ふれあいと躍動の広場 グラウンドゴルフ場",
+      "prefecture": "山形県",
+      "municipality": "鶴岡市",
+      "municipality_code": "06203",
+      "source_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sports-shisetsu/admin20190123.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "櫛引スポーツセンター",
       "prefecture": "山形県",
       "municipality": "鶴岡市",
@@ -1413,12 +1563,32 @@
     },
     {
       "kind": "facility",
+      "name": "藤島体育館 屋内運動場(クレーコート)",
+      "prefecture": "山形県",
+      "municipality": "鶴岡市",
+      "municipality_code": "06203",
+      "source_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sports-shisetsu/admin20190123.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "藤島体育館・ふれあいと躍動の広場",
       "prefecture": "山形県",
       "municipality": "鶴岡市",
       "municipality_code": "06203",
       "source_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sports-shisetsu/admin20190123.html",
       "surveyed_at": "2026-10-18T00:06:09Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "赤川河川緑地 グラウンドゴルフ場",
+      "prefecture": "山形県",
+      "municipality": "鶴岡市",
+      "municipality_code": "06203",
+      "source_url": "https://tsuruoka-taikyo.jp/shisetsu/index.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -1482,6 +1652,66 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "九木原公園",
+      "prefecture": "山形県",
+      "municipality": "酒田市",
+      "municipality_code": "06204",
+      "source_url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/kouengaido.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "亀ケ崎公園",
+      "prefecture": "山形県",
+      "municipality": "酒田市",
+      "municipality_code": "06204",
+      "source_url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/dokusen.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "最上川下流緑地(河川公園)",
+      "prefecture": "山形県",
+      "municipality": "酒田市",
+      "municipality_code": "06204",
+      "source_url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/kouengaido.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "北部公園",
+      "prefecture": "山形県",
+      "municipality": "酒田市",
+      "municipality_code": "06204",
+      "source_url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/dokusen.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "松山河川運動公園",
+      "prefecture": "山形県",
+      "municipality": "酒田市",
+      "municipality_code": "06204",
+      "source_url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/dokusen.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "酒田北港緑地多目的広場",
+      "prefecture": "山形県",
+      "municipality": "酒田市",
+      "municipality_code": "06204",
+      "source_url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/dokusen.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "山形県",
@@ -1523,6 +1753,16 @@
     },
     {
       "kind": "facility",
+      "name": "金谷運動広場",
+      "prefecture": "山形県",
+      "municipality": "村山市",
+      "municipality_code": "06208",
+      "source_url": "https://murayama-sports.com/",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "金谷運動施設 グラウンドゴルフ場",
       "prefecture": "山形県",
       "municipality": "村山市",
@@ -1559,6 +1799,16 @@
       "municipality_code": "06210",
       "source_url": "https://www.city.tendo.yamagata.jp/lifeinfo/sports/sports_shisetsu.html",
       "surveyed_at": "2026-10-18T00:04:05Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "老野森運動広場",
+      "prefecture": "山形県",
+      "municipality": "天童市",
+      "municipality_code": "06210",
+      "source_url": "https://www.tendocity-sports.or.jp/introduction/",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -1692,6 +1942,16 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "かっぱつ広場",
+      "prefecture": "山形県",
+      "municipality": "三川町",
+      "municipality_code": "06426",
+      "source_url": "https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2026.7.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "山形県",
@@ -1782,6 +2042,16 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "鳥海パノラマパーク多目的運動広場(芝生)",
+      "prefecture": "山形県",
+      "municipality": "遊佐町",
+      "municipality_code": "06461",
+      "source_url": "https://www.town.yuza.yamagata.jp/archive/contents-284",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "山形県",
@@ -1809,6 +2079,36 @@
       "municipality_code": "07201",
       "source_url": "https://www.sportspc.jp/?page_id=63",
       "surveyed_at": "2026-11-14T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "荒川運動公園",
+      "prefecture": "福島県",
+      "municipality": "福島市",
+      "municipality_code": "07201",
+      "source_url": "https://www.sportspc.jp/",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "蓬莱中央公園",
+      "prefecture": "福島県",
+      "municipality": "福島市",
+      "municipality_code": "07201",
+      "source_url": "https://www.sportspc.jp/",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "須川運動公園",
+      "prefecture": "福島県",
+      "municipality": "福島市",
+      "municipality_code": "07201",
+      "source_url": "https://www.sportspc.jp/",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -1953,6 +2253,16 @@
     },
     {
       "kind": "facility",
+      "name": "須賀川市民スポーツ広場",
+      "prefecture": "福島県",
+      "municipality": "須賀川市",
+      "municipality_code": "07207",
+      "source_url": "https://www.city.sukagawa.fukushima.jp/bunka_sports/sports/1014939/1016460.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "田村市運動公園",
       "prefecture": "福島県",
       "municipality": "田村市",
@@ -2019,6 +2329,16 @@
       "municipality_code": "07214",
       "source_url": "https://www.city.motomiya.lg.jp/soshiki/51/golfopen.html",
       "surveyed_at": "2026-11-05T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "農村広場",
+      "prefecture": "福島県",
+      "municipality": "川俣町",
+      "municipality_code": "07308",
+      "source_url": "https://www.town.kawamata.lg.jp/uploaded/attachment/13401.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -2103,6 +2423,16 @@
     },
     {
       "kind": "facility",
+      "name": "南部田中冷設スポーツフィールド(南部地区運動広場)",
+      "prefecture": "茨城県",
+      "municipality": "土浦市",
+      "municipality_code": "08203",
+      "source_url": "https://www.city.tsuchiura.lg.jp/data/doc/1792980868_doc_47_0.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "霞ヶ浦総合公園",
       "prefecture": "茨城県",
       "municipality": "土浦市",
@@ -2129,6 +2459,16 @@
       "municipality_code": "08205",
       "source_url": "https://www.city.ishioka.lg.jp/kenko_fukushi/kenko_iryo/fureainosato/page000500.html",
       "surveyed_at": "2026-11-05T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "ニュースポーツ広場(鹿窪総合運動公園)",
+      "prefecture": "茨城県",
+      "municipality": "結城市",
+      "municipality_code": "08207",
+      "source_url": "https://www.city.yuki.lg.jp/data/doc/1718351003_doc_114_0.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -2462,6 +2802,16 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "神之池グラウンド・ゴルフ場",
+      "prefecture": "茨城県",
+      "municipality": "神栖市",
+      "municipality_code": "08232",
+      "source_url": "https://k-bssk-budoukan.sakura.ne.jp/event.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "茨城県",
@@ -2489,6 +2839,36 @@
       "municipality_code": "08233",
       "source_url": "https://www.city.namegata.ibaraki.jp/sports/sports-asoundou/page008580.html",
       "surveyed_at": "2026-10-18T00:05:10Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "大洋運動場",
+      "prefecture": "茨城県",
+      "municipality": "鉾田市",
+      "municipality_code": "08234",
+      "source_url": "https://www.city.hokota.lg.jp/page/page000819.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "旭スポーツセンター 多目的グラウンド",
+      "prefecture": "茨城県",
+      "municipality": "鉾田市",
+      "municipality_code": "08234",
+      "source_url": "https://www.city.hokota.lg.jp/page/page000819.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "鉾田総合公園(陸上競技場・多目的グラウンド・野球場)",
+      "prefecture": "茨城県",
+      "municipality": "鉾田市",
+      "municipality_code": "08234",
+      "source_url": "https://www.city.hokota.lg.jp/page/page000819.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -2559,6 +2939,16 @@
       "municipality_code": "08542",
       "source_url": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/gokanabi/sports/kaiyou/page002594.html",
       "surveyed_at": "2026-10-18T00:20:16Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "下荒針運動場",
+      "prefecture": "栃木県",
+      "municipality": "宇都宮市",
+      "municipality_code": "09201",
+      "source_url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/015/893/hokuseibukihonhousin2.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -2813,6 +3203,26 @@
     },
     {
       "kind": "facility",
+      "name": "愛宕台運動場",
+      "prefecture": "栃木県",
+      "municipality": "那須烏山市",
+      "municipality_code": "09215",
+      "source_url": "https://www.city.nasukarasuyama.lg.jp/data/doc/1777368023_doc_134_0.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "烏山運動公園",
+      "prefecture": "栃木県",
+      "municipality": "那須烏山市",
+      "municipality_code": "09215",
+      "source_url": "https://www.city.nasukarasuyama.lg.jp/data/doc/1786672998_doc_134_0.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "蓼沼親水公園",
       "prefecture": "栃木県",
       "municipality": "上三川町",
@@ -2859,6 +3269,16 @@
       "municipality_code": "09364",
       "source_url": "https://www.town.nogi.lg.jp/kosodate_kyouiku/syougaigakusyu/page000466.html",
       "surveyed_at": "2026-10-17T22:18:49Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "町民広場陸上競技場",
+      "prefecture": "栃木県",
+      "municipality": "高根沢町",
+      "municipality_code": "09386",
+      "source_url": "https://www.town.takanezawa.tochigi.jp/learning/shisetsu/documents/zyunsyuzikou_honbun.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -2925,6 +3345,16 @@
     },
     {
       "kind": "facility",
+      "name": "城東グラウンドゴルフ場",
+      "prefecture": "群馬県",
+      "municipality": "高崎市",
+      "municipality_code": "10202",
+      "source_url": "https://www.city.takasaki.gunma.jp/page/1592.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "川浦グラウンドゴルフ場",
       "prefecture": "群馬県",
       "municipality": "高崎市",
@@ -2981,6 +3411,16 @@
       "municipality_code": "10202",
       "source_url": "https://www.city.takasaki.gunma.jp/page/4962.html",
       "surveyed_at": "2026-10-17T22:15:24Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "グラウンド・ゴルフ場(新里温水プール管理)",
+      "prefecture": "群馬県",
+      "municipality": "桐生市",
+      "municipality_code": "10203",
+      "source_url": "https://www.city.kiryu.lg.jp/shisetsu/sports/taiiku/index.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -3404,6 +3844,16 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "運動公園サッカー・ラグビー場",
+      "prefecture": "群馬県",
+      "municipality": "太田市",
+      "municipality_code": "10205",
+      "source_url": "https://www.city.ota.gunma.jp/uploaded/attachment/40965.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "群馬県",
@@ -3421,6 +3871,16 @@
       "municipality_code": "10205",
       "source_url": "https://www.city.ota.gunma.jp/page/1050984.html",
       "surveyed_at": "2026-10-17T22:16:14Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "ニュースポーツ広場",
+      "prefecture": "群馬県",
+      "municipality": "沼田市",
+      "municipality_code": "10206",
+      "source_url": "https://www.city.numata.gunma.jp/shisetsu/taiiku/1001645.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -3653,6 +4113,56 @@
       "municipality_code": "10208",
       "source_url": "https://www.city.shibukawa.lg.jp/kyouiku/000144/000148/index2.html",
       "surveyed_at": "2026-11-14T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "保美憩いの広場",
+      "prefecture": "群馬県",
+      "municipality": "藤岡市",
+      "municipality_code": "10209",
+      "source_url": "https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/9474.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "藤岡市中央公園",
+      "prefecture": "群馬県",
+      "municipality": "藤岡市",
+      "municipality_code": "10209",
+      "source_url": "https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/3/10219.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "ひさよし緑地グラウンド",
+      "prefecture": "群馬県",
+      "municipality": "安中市",
+      "municipality_code": "10211",
+      "source_url": "https://www.city.annaka.lg.jp/page/2390.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "多目的グラウンド",
+      "prefecture": "群馬県",
+      "municipality": "安中市",
+      "municipality_code": "10211",
+      "source_url": "https://www.city.annaka.lg.jp/page/2390.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "東横野グラウンド",
+      "prefecture": "群馬県",
+      "municipality": "安中市",
+      "municipality_code": "10211",
+      "source_url": "https://www.city.annaka.lg.jp/page/2390.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -3956,6 +4466,16 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "ふるさとの広場",
+      "prefecture": "群馬県",
+      "municipality": "明和町",
+      "municipality_code": "10522",
+      "source_url": "https://www.town.meiwa.gunma.jp/material/files/group/13/HP_R8taiikugyouji.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "群馬県",
@@ -4117,6 +4637,16 @@
     },
     {
       "kind": "facility",
+      "name": "江川グラウンドゴルフ場",
+      "prefecture": "埼玉県",
+      "municipality": "さいたま市",
+      "municipality_code": "11100",
+      "source_url": "https://www.city.saitama.lg.jp/004/006/005/p018852.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "砂中央公園",
       "prefecture": "埼玉県",
       "municipality": "さいたま市",
@@ -4217,6 +4747,16 @@
     },
     {
       "kind": "facility",
+      "name": "ヘリテイジリゾート グラウンド・ゴルフ場",
+      "prefecture": "埼玉県",
+      "municipality": "熊谷市",
+      "municipality_code": "11202",
+      "source_url": "https://www.city.kumagaya.lg.jp/kumagaya/1005730.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "利根川総合運動公園",
       "prefecture": "埼玉県",
       "municipality": "熊谷市",
@@ -4233,6 +4773,16 @@
       "municipality_code": "11202",
       "source_url": "https://www.city.kumagaya.lg.jp/shisei/shisetsu/1003437/1008956/1003457.html",
       "surveyed_at": "2026-10-18T00:11:41Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "熊谷スポーツ文化公園 グラウンド・ゴルフ場",
+      "prefecture": "埼玉県",
+      "municipality": "熊谷市",
+      "municipality_code": "11202",
+      "source_url": "https://www.city.kumagaya.lg.jp/kumagaya/1005730.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -4386,6 +4936,16 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "都幾川リバーサイドパーク",
+      "prefecture": "埼玉県",
+      "municipality": "東松山市",
+      "municipality_code": "11212",
+      "source_url": "https://www.city.higashimatsuyama.lg.jp/soshiki/56/53432.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "埼玉県",
@@ -4463,6 +5023,16 @@
       "municipality_code": "11214",
       "source_url": "https://www.city.kasukabe.lg.jp/soshikikarasagasu/sportssuishinka/gyomuannai/5/1/1/3400.html",
       "surveyed_at": "2026-10-18T00:08:55Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "禿地グラウンド",
+      "prefecture": "埼玉県",
+      "municipality": "春日部市",
+      "municipality_code": "11214",
+      "source_url": "https://www.city.kasukabe.lg.jp/material/files/group/67/supokasusaisinn1.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -4603,6 +5173,16 @@
       "municipality_code": "11218",
       "source_url": "https://www.city.fukaya.saitama.jp/soshiki/kyoiku/shogaigakushu/tanto/supotu/supotushisetu/index.html",
       "surveyed_at": "2026-11-05T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "中分スポーツ公園",
+      "prefecture": "埼玉県",
+      "municipality": "上尾市",
+      "municipality_code": "11219",
+      "source_url": "https://www.city.ageo.lg.jp/uploaded/life/417435_1191438_misc.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -4898,6 +5478,46 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "中丸スポーツ広場",
+      "prefecture": "埼玉県",
+      "municipality": "北本市",
+      "municipality_code": "11233",
+      "source_url": "https://www.city.kitamoto.lg.jp/material/files/group/25/R6groundgolf.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "北本宿緑地公園",
+      "prefecture": "埼玉県",
+      "municipality": "北本市",
+      "municipality_code": "11233",
+      "source_url": "https://www.city.kitamoto.lg.jp/material/files/group/25/R6groundgolf.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "深井スポーツ広場",
+      "prefecture": "埼玉県",
+      "municipality": "北本市",
+      "municipality_code": "11233",
+      "source_url": "https://www.city.kitamoto.lg.jp/material/files/group/25/R6groundgolf.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "鶴ケ曽根運動広場",
+      "prefecture": "埼玉県",
+      "municipality": "八潮市",
+      "municipality_code": "11234",
+      "source_url": "https://yashio-groundgolf.jimdofree.com/",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "埼玉県",
@@ -4951,12 +5571,52 @@
     },
     {
       "kind": "facility",
+      "name": "栗の木公園",
+      "prefecture": "埼玉県",
+      "municipality": "坂戸市",
+      "municipality_code": "11239",
+      "source_url": "https://www.city.sakado.lg.jp/soshiki/54/498.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "浅羽野地域交流センター",
       "prefecture": "埼玉県",
       "municipality": "坂戸市",
       "municipality_code": "11239",
       "source_url": "https://www.city.sakado.lg.jp/soshiki/56/",
       "surveyed_at": "2026-11-11T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "溝端公園",
+      "prefecture": "埼玉県",
+      "municipality": "坂戸市",
+      "municipality_code": "11239",
+      "source_url": "https://www.city.sakado.lg.jp/soshiki/54/498.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "芦山公園",
+      "prefecture": "埼玉県",
+      "municipality": "坂戸市",
+      "municipality_code": "11239",
+      "source_url": "https://www.city.sakado.lg.jp/soshiki/54/498.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "高麗川ふるさと広場",
+      "prefecture": "埼玉県",
+      "municipality": "坂戸市",
+      "municipality_code": "11239",
+      "source_url": "https://www.city.sakado.lg.jp/uploaded/attachment/35194.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -5031,6 +5691,26 @@
     },
     {
       "kind": "facility",
+      "name": "北平沢運動場",
+      "prefecture": "埼玉県",
+      "municipality": "日高市",
+      "municipality_code": "11242",
+      "source_url": "https://www.city.hidaka.lg.jp/culture_sports/1/3591.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "巾着田多目的広場",
+      "prefecture": "埼玉県",
+      "municipality": "日高市",
+      "municipality_code": "11242",
+      "source_url": "https://www.city.hidaka.lg.jp/culture_sports/1/3591.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "総合福祉センター「高麗の郷」利用",
       "prefecture": "埼玉県",
       "municipality": "日高市",
@@ -5057,6 +5737,16 @@
       "municipality_code": "11242",
       "source_url": "https://www.city.hidaka.lg.jp/soshiki/kyoiku/shogaigakushu/shiminsupotsu/supotsu/1098.html",
       "surveyed_at": "2026-11-05T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "吉川運動公園",
+      "prefecture": "埼玉県",
+      "municipality": "吉川市",
+      "municipality_code": "11243",
+      "source_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,120614,c,html/120614/20261117-165930.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -5140,6 +5830,16 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "嵐山町総合運動公園グラウンド",
+      "prefecture": "埼玉県",
+      "municipality": "嵐山町",
+      "municipality_code": "11342",
+      "source_url": "https://www.town.ranzan.saitama.jp/0000007571.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "埼玉県",
@@ -5157,6 +5857,36 @@
       "municipality_code": "11346",
       "source_url": "https://www.town.kawajima.saitama.jp/2118.htm",
       "surveyed_at": "2026-10-18T00:18:35Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "ふれあい広場",
+      "prefecture": "埼玉県",
+      "municipality": "東秩父村",
+      "municipality_code": "11369",
+      "source_url": "https://www.vill.higashichichibu.saitama.jp/soshiki/09/taiikushisetsu.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "坂本グラウンド",
+      "prefecture": "埼玉県",
+      "municipality": "東秩父村",
+      "municipality_code": "11369",
+      "source_url": "https://www.vill.higashichichibu.saitama.jp/soshiki/09/taiikushisetsu.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "安戸グラウンド",
+      "prefecture": "埼玉県",
+      "municipality": "東秩父村",
+      "municipality_code": "11369",
+      "source_url": "https://www.vill.higashichichibu.saitama.jp/soshiki/09/taiikushisetsu.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -5383,6 +6113,16 @@
     },
     {
       "kind": "facility",
+      "name": "大神保町まちかどスポーツ広場",
+      "prefecture": "千葉県",
+      "municipality": "船橋市",
+      "municipality_code": "12204",
+      "source_url": "https://www.city.funabashi.lg.jp/shisetsu/sportsshisetu/0003/0019/0001/p084404_d/fil/henkoushousai.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "大穴まちかどスポーツ広場",
       "prefecture": "千葉県",
       "municipality": "船橋市",
@@ -5473,12 +6213,42 @@
     },
     {
       "kind": "facility",
+      "name": "六実スポーツ広場",
+      "prefecture": "千葉県",
+      "municipality": "松戸市",
+      "municipality_code": "12207",
+      "source_url": "https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/culturesports/sportsseibihousin.files/sportssisetuseibihousinngaiyoubann.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "六高台スポーツ広場",
+      "prefecture": "千葉県",
+      "municipality": "松戸市",
+      "municipality_code": "12207",
+      "source_url": "https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/culturesports/sportsseibihousin.files/sportssisetuseibihousinngaiyoubann.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "千駄堀多目的スポーツ広場",
       "prefecture": "千葉県",
       "municipality": "松戸市",
       "municipality_code": "12207",
       "source_url": "https://www.city.matsudo.chiba.jp/shisetsu-guide/sports/sendabori_sports.html",
       "surveyed_at": "2026-10-18T00:03:49Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "古ヶ崎スポーツ広場",
+      "prefecture": "千葉県",
+      "municipality": "松戸市",
+      "municipality_code": "12207",
+      "source_url": "https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/culturesports/sportsseibihousin.files/sportssisetuseibihousinngaiyoubann.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -5663,6 +6433,16 @@
     },
     {
       "kind": "facility",
+      "name": "スポーツの杜公園",
+      "prefecture": "千葉県",
+      "municipality": "八千代市",
+      "municipality_code": "12221",
+      "source_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "上高野多目的グラウンド",
       "prefecture": "千葉県",
       "municipality": "八千代市",
@@ -5673,12 +6453,32 @@
     },
     {
       "kind": "facility",
+      "name": "佐山児童公園",
+      "prefecture": "千葉県",
+      "municipality": "八千代市",
+      "municipality_code": "12221",
+      "source_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "保品近隣公園",
       "prefecture": "千葉県",
       "municipality": "八千代市",
       "municipality_code": "12221",
       "source_url": "https://www.city.yachiyo.lg.jp/soshiki/46/4057.html",
       "surveyed_at": "2026-10-18T00:09:50Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "八千代台第1公園",
+      "prefecture": "千葉県",
+      "municipality": "八千代市",
+      "municipality_code": "12221",
+      "source_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -5699,6 +6499,106 @@
       "municipality_code": "12221",
       "source_url": "https://www.city.yachiyo.lg.jp/soshiki/46/4051.html",
       "surveyed_at": "2026-10-18T00:09:50Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "勝田台中央公園",
+      "prefecture": "千葉県",
+      "municipality": "八千代市",
+      "municipality_code": "12221",
+      "source_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "北東部近隣公園",
+      "prefecture": "千葉県",
+      "municipality": "八千代市",
+      "municipality_code": "12221",
+      "source_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "台町公園",
+      "prefecture": "千葉県",
+      "municipality": "八千代市",
+      "municipality_code": "12221",
+      "source_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "大和田児童公園",
+      "prefecture": "千葉県",
+      "municipality": "八千代市",
+      "municipality_code": "12221",
+      "source_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "大和田南第1公園",
+      "prefecture": "千葉県",
+      "municipality": "八千代市",
+      "municipality_code": "12221",
+      "source_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "村上グランド",
+      "prefecture": "千葉県",
+      "municipality": "八千代市",
+      "municipality_code": "12221",
+      "source_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "栄町公園",
+      "prefecture": "千葉県",
+      "municipality": "八千代市",
+      "municipality_code": "12221",
+      "source_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "桑納川公園",
+      "prefecture": "千葉県",
+      "municipality": "八千代市",
+      "municipality_code": "12221",
+      "source_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "萱田第3緑地",
+      "prefecture": "千葉県",
+      "municipality": "八千代市",
+      "municipality_code": "12221",
+      "source_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "高津東第1公園",
+      "prefecture": "千葉県",
+      "municipality": "八千代市",
+      "municipality_code": "12221",
+      "source_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -5723,6 +6623,26 @@
     },
     {
       "kind": "facility",
+      "name": "つくし野多目的運動広場",
+      "prefecture": "千葉県",
+      "municipality": "我孫子市",
+      "municipality_code": "12222",
+      "source_url": "https://www.city.abiko.chiba.jp/event/sports/org/sougougata.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "五本松運動広場",
+      "prefecture": "千葉県",
+      "municipality": "我孫子市",
+      "municipality_code": "12222",
+      "source_url": "https://www.city.abiko.chiba.jp/shisei/keikauhoushin/shogaigakushu/gohonmatukeikaku.files/0402gohonmatukeikakuzentai.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "布佐下多目的広場",
       "prefecture": "千葉県",
       "municipality": "我孫子市",
@@ -5739,6 +6659,16 @@
       "municipality_code": "12222",
       "source_url": "https://www.city.abiko.chiba.jp/kenko/koureishafukushi/shisetsu/tsutsujisou.html",
       "surveyed_at": "2026-11-05T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "鴨川市大川面運動広場",
+      "prefecture": "千葉県",
+      "municipality": "鴨川市",
+      "municipality_code": "12223",
+      "source_url": "https://www.city.kamogawa.lg.jp/site/mayor/16340.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -5809,6 +6739,16 @@
       "municipality_code": "12225",
       "source_url": "https://www.city.kimitsu.lg.jp/soshiki/2/43462.html",
       "surveyed_at": "2026-11-14T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "市民ふれあい公園 多目的広場",
+      "prefecture": "千葉県",
+      "municipality": "富津市",
+      "municipality_code": "12226",
+      "source_url": "https://www.city.futtsu.lg.jp/cmsfiles/contents/0000006/6336/sinshunggyoukou.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -6005,6 +6945,16 @@
     },
     {
       "kind": "facility",
+      "name": "芝山町スポーツ広場",
+      "prefecture": "千葉県",
+      "municipality": "芝山町",
+      "municipality_code": "12409",
+      "source_url": "https://www.town.shibayama.lg.jp/0000006678.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "ふれあい坂田池公園",
       "prefecture": "千葉県",
       "municipality": "横芝光町",
@@ -6071,6 +7021,26 @@
       "municipality_code": "13109",
       "source_url": "https://www.city.shinagawa.tokyo.jp/PC/shisetsu/shisetsu-bunka/shisetsu-bunka-sprots/kouenhiroba/hpg000006487.html",
       "surveyed_at": "2026-10-17T22:35:27Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "しながわ区民公園 こども野球場・こどもサッカー場",
+      "prefecture": "東京都",
+      "municipality": "品川区",
+      "municipality_code": "13109",
+      "source_url": "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/008/254/hpg000006486_5.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "子供の森公園 こども野球場",
+      "prefecture": "東京都",
+      "municipality": "品川区",
+      "municipality_code": "13109",
+      "source_url": "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/008/254/hpg000006486_5.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -6217,6 +7187,16 @@
     },
     {
       "kind": "facility",
+      "name": "大泉学園町希望が丘公園 多目的運動場(人工芝グラウンド)",
+      "prefecture": "東京都",
+      "municipality": "練馬区",
+      "municipality_code": "13120",
+      "source_url": "https://www.city.nerima.tokyo.jp/shisetsu/koen/undo/kibougaoka_sisetu.files/kibou_undoujou_riyou.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "大泉運動場",
       "prefecture": "東京都",
       "municipality": "練馬区",
@@ -6247,12 +7227,32 @@
     },
     {
       "kind": "facility",
+      "name": "奥戸総合スポーツセンター 少年野球場",
+      "prefecture": "東京都",
+      "municipality": "葛飾区",
+      "municipality_code": "13122",
+      "source_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030212/1038952.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "東金町運動場多目的広場",
       "prefecture": "東京都",
       "municipality": "葛飾区",
       "municipality_code": "13122",
       "source_url": "https://www.city.katsushika.lg.jp/institution/1030225/1000098/1006942/1006974.html",
       "surveyed_at": "2026-10-17T22:24:37Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "柴又少年野球場B・C面 球技場",
+      "prefecture": "東京都",
+      "municipality": "葛飾区",
+      "municipality_code": "13122",
+      "source_url": "https://www.city.katsushika.lg.jp/_res/projects/default_project/_page_/001/038/810/gg2026_autumn_result.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -6303,6 +7303,16 @@
       "municipality_code": "13201",
       "source_url": "https://www.city.hachioji.tokyo.jp/shisetsu/109/p011897.html",
       "surveyed_at": "2026-11-14T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "東京フットボールセンター八王子富士森競技場(富士森公園陸上競技場)",
+      "prefecture": "東京都",
+      "municipality": "八王子市",
+      "municipality_code": "13201",
+      "source_url": "https://www.city.hachioji.tokyo.jp/shisetsu/004/p012078_d/fil/fujimoririkujyou.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -6537,6 +7547,26 @@
     },
     {
       "kind": "facility",
+      "name": "陸上競技場",
+      "prefecture": "東京都",
+      "municipality": "昭島市",
+      "municipality_code": "13207",
+      "source_url": "https://www.city.akishima.lg.jp/_res/projects/default_project/_page_/001/004/557/r8rikujyou.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "市民大町スポーツ施設 大運動場",
+      "prefecture": "東京都",
+      "municipality": "調布市",
+      "municipality_code": "13208",
+      "source_url": "https://www.city.chofu.lg.jp/documents/2479/guidebook.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "調布基地跡地運動広場",
       "prefecture": "東京都",
       "municipality": "調布市",
@@ -6729,6 +7759,26 @@
     },
     {
       "kind": "facility",
+      "name": "ネッツ多摩S&Dフィールド(市営競技場)",
+      "prefecture": "東京都",
+      "municipality": "福生市",
+      "municipality_code": "13218",
+      "source_url": "https://www.city.fussa.tokyo.jp/_res/projects/default_project/_page_/001/014/758/2syou.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "福東グランド",
+      "prefecture": "東京都",
+      "municipality": "福生市",
+      "municipality_code": "13218",
+      "source_url": "https://www.city.fussa.tokyo.jp/_res/projects/default_project/_page_/001/014/758/2syou.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "福東総合グランド グランド",
       "prefecture": "東京都",
       "municipality": "福生市",
@@ -6778,6 +7828,16 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "旧豊ヶ丘中学校跡地",
+      "prefecture": "東京都",
+      "municipality": "多摩市",
+      "municipality_code": "13224",
+      "source_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003884.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "東京都",
@@ -6815,6 +7875,16 @@
       "municipality_code": "13225",
       "source_url": "https://www.city.inagi.tokyo.jp/shisetsu/sports/1004857/1004883/1004884.html",
       "surveyed_at": "2026-11-05T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "稲城長峰ヴェルディフィールド",
+      "prefecture": "東京都",
+      "municipality": "稲城市",
+      "municipality_code": "13225",
+      "source_url": "https://www.city.inagi.tokyo.jp/_res/projects/default_project/_page_/001/010/846/58ichiran.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -6899,12 +7969,32 @@
     },
     {
       "kind": "facility",
+      "name": "青葉スポーツプラザ",
+      "prefecture": "神奈川県",
+      "municipality": "横浜市",
+      "municipality_code": "14100",
+      "source_url": "https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/community_sports.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "城山湖野球場",
       "prefecture": "神奈川県",
       "municipality": "相模原市",
       "municipality_code": "14150",
       "source_url": "https://www.city.sagamihara.kanagawa.jp/kurashi/shisetsu/sports/baseball/1003189.html",
       "surveyed_at": "2026-10-17T22:17:20Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "相模原ギオンフィールド",
+      "prefecture": "神奈川県",
+      "municipality": "相模原市",
+      "municipality_code": "14150",
+      "source_url": "https://sagamihara-sport.or.jp/tournament",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -6951,6 +8041,16 @@
     },
     {
       "kind": "facility",
+      "name": "酒匂川スポーツ広場",
+      "prefecture": "神奈川県",
+      "municipality": "小田原市",
+      "municipality_code": "14206",
+      "source_url": "https://www.city.odawara.kanagawa.jp/global-image/units/593240/1-20230810100835_b64d43893ace69.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "鴨宮運動広場",
       "prefecture": "神奈川県",
       "municipality": "小田原市",
@@ -6977,6 +8077,16 @@
       "municipality_code": "14207",
       "source_url": "https://www.ys-park.jp/act-school/",
       "surveyed_at": "2026-11-14T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "茅ヶ崎市浜見平多目的広場",
+      "prefecture": "神奈川県",
+      "municipality": "茅ヶ崎市",
+      "municipality_code": "14207",
+      "source_url": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/053/426/riyouannai.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -7029,6 +8139,16 @@
       "municipality_code": "14212",
       "source_url": "https://www.city.atsugi.kanagawa.jp/soshiki/sportssuishinka/3/1/index.html",
       "surveyed_at": "2026-11-05T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "ツユキ及川球技場",
+      "prefecture": "神奈川県",
+      "municipality": "厚木市",
+      "municipality_code": "14212",
+      "source_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/4/36268.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -7103,6 +8223,16 @@
       "municipality_code": "14212",
       "source_url": "https://www.city.atsugi.kanagawa.jp/shinseisho/kanko/44067.html",
       "surveyed_at": "2026-11-14T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "ゆとりの森大規模多目的スポーツ広場",
+      "prefecture": "神奈川県",
+      "municipality": "大和市",
+      "municipality_code": "14213",
+      "source_url": "https://www.city.yamato.lg.jp/gyosei/soshik/10/sports/sportsshisetsu/6178.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -7411,6 +8541,16 @@
     },
     {
       "kind": "facility",
+      "name": "運動広場",
+      "prefecture": "富山県",
+      "municipality": "魚津市",
+      "municipality_code": "16204",
+      "source_url": "https://www.city.uozu.toyama.jp/attach/EDIT/076/076707.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "こなん水辺グラウンドゴルフ場",
       "prefecture": "石川県",
       "municipality": "金沢市",
@@ -7447,6 +8587,16 @@
       "municipality_code": "17202",
       "source_url": "https://www.city.nanao.lg.jp/sportsbunka/kanko/shisetsu/sports/index.html",
       "surveyed_at": "2026-10-17T22:12:18Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "スカイパークこまつ翼",
+      "prefecture": "石川県",
+      "municipality": "小松市",
+      "municipality_code": "17203",
+      "source_url": "https://www.city.komatsu.lg.jp/material/files/group/56/skypark.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -7711,6 +8861,16 @@
     },
     {
       "kind": "facility",
+      "name": "野々市中央公園運動広場",
+      "prefecture": "石川県",
+      "municipality": "野々市市",
+      "municipality_code": "17212",
+      "source_url": "https://www.city.nonoichi.lg.jp/uploaded/attachment/27035.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "大根布公民館(地域防災センター)",
       "prefecture": "石川県",
       "municipality": "内灘町",
@@ -7727,6 +8887,16 @@
       "municipality_code": "17384",
       "source_url": "https://www.town.shika.lg.jp/page/2486.html",
       "surveyed_at": "2026-10-17T22:14:30Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "グラウンドゴルフ場",
+      "prefecture": "石川県",
+      "municipality": "宝達志水町",
+      "municipality_code": "17386",
+      "source_url": "https://www.hodatsushimizu.jp/material/files/group/15/0000021364.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -7797,6 +8967,16 @@
       "municipality_code": "18201",
       "source_url": "https://www.city.fukui.lg.jp/kyoiku/sports/sisetu/p004558.html",
       "surveyed_at": "2026-11-14T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "敦賀市グラウンド・ゴルフ場(リラ・グリーン)",
+      "prefecture": "福井県",
+      "municipality": "敦賀市",
+      "municipality_code": "18202",
+      "source_url": "https://www.city.tsuruga.lg.jp/page/28508.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -8154,6 +9334,16 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "南信州うるぎグラウンド・ゴルフ場",
+      "prefecture": "長野県",
+      "municipality": "売木村",
+      "municipality_code": "20412",
+      "source_url": "https://www.urugi.jp/top/introduction_sightseeing/sports/",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "長野県",
@@ -8254,6 +9444,16 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "水と木の広場(ひだ朝日村)グランドゴルフ場",
+      "prefecture": "岐阜県",
+      "municipality": "高山市",
+      "municipality_code": "21203",
+      "source_url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/008/053/r6sangyousyoukoushinkou.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "岐阜県",
@@ -8261,6 +9461,16 @@
       "municipality_code": "21204",
       "source_url": "https://www.city.tajimi.lg.jp/kanko_bunka_sports/sports/1006736/1010517.html",
       "surveyed_at": "2026-10-17T22:17:42Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "中池かわせみスタジアム(中池公園陸上競技場)",
+      "prefecture": "岐阜県",
+      "municipality": "関市",
+      "municipality_code": "21205",
+      "source_url": "https://www.city.seki.lg.jp/cmsfiles/contents/0000018/18641/r8dai1kaishingikaibesshi.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -8275,12 +9485,52 @@
     },
     {
       "kind": "facility",
+      "name": "中池公園中池東グラウンド",
+      "prefecture": "岐阜県",
+      "municipality": "関市",
+      "municipality_code": "21205",
+      "source_url": "https://www.city.seki.lg.jp/cmsfiles/contents/0000018/18641/r8dai1kaishingikaibesshi.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "中池公園多目的広場",
+      "prefecture": "岐阜県",
+      "municipality": "関市",
+      "municipality_code": "21205",
+      "source_url": "https://www.city.seki.lg.jp/cmsfiles/contents/0000018/18641/r8dai1kaishingikaibesshi.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "津保川台第1公園",
       "prefecture": "岐阜県",
       "municipality": "関市",
       "municipality_code": "21205",
       "source_url": "https://www.city.seki.lg.jp/0000009585.html",
       "surveyed_at": "2026-11-05T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "関市富之保グラウンド",
+      "prefecture": "岐阜県",
+      "municipality": "関市",
+      "municipality_code": "21205",
+      "source_url": "https://www.city.seki.lg.jp/cmsfiles/contents/0000018/18641/r8dai1kaishingikaibesshi.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "関市片倉グラウンド",
+      "prefecture": "岐阜県",
+      "municipality": "関市",
+      "municipality_code": "21205",
+      "source_url": "https://www.city.seki.lg.jp/cmsfiles/contents/0000018/18641/r8dai1kaishingikaibesshi.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -8301,6 +9551,36 @@
       "municipality_code": "21206",
       "source_url": "https://www.city.nakatsugawa.lg.jp/tcs/facility/1/4350.html",
       "surveyed_at": "2026-10-17T22:16:05Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "リバーウォッチングゾーン(ふれあいの里みどりの広場)",
+      "prefecture": "岐阜県",
+      "municipality": "羽島市",
+      "municipality_code": "21209",
+      "source_url": "https://www.city.hashima.lg.jp/1685.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "羽島市木曽川堤外正木運動場",
+      "prefecture": "岐阜県",
+      "municipality": "羽島市",
+      "municipality_code": "21209",
+      "source_url": "https://www.city.hashima.lg.jp/1685.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "長良川南部多目的広場",
+      "prefecture": "岐阜県",
+      "municipality": "羽島市",
+      "municipality_code": "21209",
+      "source_url": "https://www.city.hashima.lg.jp/1685.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -8354,6 +9634,16 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "飛驒市サン・スポーツランドふるかわ",
+      "prefecture": "岐阜県",
+      "municipality": "飛騨市",
+      "municipality_code": "21217",
+      "source_url": "https://hida-sunsportsland.jp/",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "岐阜県",
@@ -8385,12 +9675,132 @@
     },
     {
       "kind": "facility",
+      "name": "上原グラウンド",
+      "prefecture": "岐阜県",
+      "municipality": "下呂市",
+      "municipality_code": "21220",
+      "source_url": "https://www.city.gero.lg.jp/uploaded/attachment/18204.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "下原グラウンド",
+      "prefecture": "岐阜県",
+      "municipality": "下呂市",
+      "municipality_code": "21220",
+      "source_url": "https://www.city.gero.lg.jp/uploaded/attachment/16574.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "和佐グラウンド",
+      "prefecture": "岐阜県",
+      "municipality": "下呂市",
+      "municipality_code": "21220",
+      "source_url": "https://www.city.gero.lg.jp/uploaded/attachment/22956.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "小坂ふれあいグラウンド",
+      "prefecture": "岐阜県",
+      "municipality": "下呂市",
+      "municipality_code": "21220",
+      "source_url": "https://www.city.gero.lg.jp/uploaded/attachment/16566.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "東第一グラウンド",
+      "prefecture": "岐阜県",
+      "municipality": "下呂市",
+      "municipality_code": "21220",
+      "source_url": "https://www.city.gero.lg.jp/uploaded/attachment/16575.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "湯之島グラウンド",
+      "prefecture": "岐阜県",
+      "municipality": "下呂市",
+      "municipality_code": "21220",
+      "source_url": "https://www.city.gero.lg.jp/uploaded/attachment/18203.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "菅田グラウンド",
+      "prefecture": "岐阜県",
+      "municipality": "下呂市",
+      "municipality_code": "21220",
+      "source_url": "https://www.city.gero.lg.jp/uploaded/attachment/16576.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "萩原北部憩いの広場",
+      "prefecture": "岐阜県",
+      "municipality": "下呂市",
+      "municipality_code": "21220",
+      "source_url": "https://www.city.gero.lg.jp/uploaded/attachment/16564.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "萩原南部体育広場",
+      "prefecture": "岐阜県",
+      "municipality": "下呂市",
+      "municipality_code": "21220",
+      "source_url": "https://www.city.gero.lg.jp/uploaded/attachment/16565.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "金山グラウンド",
+      "prefecture": "岐阜県",
+      "municipality": "下呂市",
+      "municipality_code": "21220",
+      "source_url": "https://www.city.gero.lg.jp/uploaded/attachment/16573.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "飛騨川公園",
       "prefecture": "岐阜県",
       "municipality": "下呂市",
       "municipality_code": "21220",
       "source_url": "https://www.city.gero.lg.jp/soshiki/59/1606.html",
       "surveyed_at": "2026-10-17T22:11:42Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "馬瀬グラウンド",
+      "prefecture": "岐阜県",
+      "municipality": "下呂市",
+      "municipality_code": "21220",
+      "source_url": "https://www.city.gero.lg.jp/uploaded/attachment/16581.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "馬瀬憩いの広場",
+      "prefecture": "岐阜県",
+      "municipality": "下呂市",
+      "municipality_code": "21220",
+      "source_url": "https://www.city.gero.lg.jp/uploaded/attachment/16578.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -9127,6 +10537,16 @@
     },
     {
       "kind": "facility",
+      "name": "仲島広場",
+      "prefecture": "静岡県",
+      "municipality": "菊川市",
+      "municipality_code": "22224",
+      "source_url": "https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/kouen.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "和田公園",
       "prefecture": "静岡県",
       "municipality": "菊川市",
@@ -9143,6 +10563,16 @@
       "municipality_code": "22224",
       "source_url": "https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/ogasa_groundgolf_ba.html",
       "surveyed_at": "2026-10-17T22:15:28Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "河川防災ステーション多目的広場",
+      "prefecture": "静岡県",
+      "municipality": "菊川市",
+      "municipality_code": "22224",
+      "source_url": "https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/kouen.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -9339,6 +10769,16 @@
     },
     {
       "kind": "facility",
+      "name": "大野極楽寺公園 風のゾーン芝生広場(グラウンドゴルフ公認コース)",
+      "prefecture": "愛知県",
+      "municipality": "一宮市",
+      "municipality_code": "23203",
+      "source_url": "https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/035/780/4siyousho.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "大野極楽寺公園野球場",
       "prefecture": "愛知県",
       "municipality": "一宮市",
@@ -9439,6 +10879,26 @@
     },
     {
       "kind": "facility",
+      "name": "みなと公園グラウンド",
+      "prefecture": "愛知県",
+      "municipality": "半田市",
+      "municipality_code": "23205",
+      "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/003/356/r8nenkan.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "乙川公園グラウンド",
+      "prefecture": "愛知県",
+      "municipality": "半田市",
+      "municipality_code": "23205",
+      "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/003/356/r8nenkan.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "半田児童センター",
       "prefecture": "愛知県",
       "municipality": "半田市",
@@ -9468,6 +10928,36 @@
       "flags": [
         "名前が一般的（市区町村名と合わせて表示する）"
       ]
+    },
+    {
+      "kind": "facility",
+      "name": "桐ヶ丘公園グラウンド",
+      "prefecture": "愛知県",
+      "municipality": "半田市",
+      "municipality_code": "23205",
+      "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/003/356/r8nenkan.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "横川公園グラウンド",
+      "prefecture": "愛知県",
+      "municipality": "半田市",
+      "municipality_code": "23205",
+      "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/003/356/r8nenkan.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "潮風の丘緑地(風の広場)",
+      "prefecture": "愛知県",
+      "municipality": "半田市",
+      "municipality_code": "23205",
+      "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/003/356/r8nenkan.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
     },
     {
       "kind": "listing",
@@ -9680,6 +11170,16 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "野球場",
+      "prefecture": "愛知県",
+      "municipality": "安城市",
+      "municipality_code": "23212",
+      "source_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/12gatsugyojiyotei.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "愛知県",
@@ -9821,12 +11321,52 @@
     },
     {
       "kind": "facility",
+      "name": "三谷グラウンド",
+      "prefecture": "愛知県",
+      "municipality": "蒲郡市",
+      "municipality_code": "23214",
+      "source_url": "https://www.city.gamagori.lg.jp/site/yakyuujou/",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "明柄グラウンド",
+      "prefecture": "愛知県",
+      "municipality": "蒲郡市",
+      "municipality_code": "23214",
+      "source_url": "https://www.city.gamagori.lg.jp/site/yakyuujou/",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "海陽多目的広場",
       "prefecture": "愛知県",
       "municipality": "蒲郡市",
       "municipality_code": "23214",
       "source_url": "https://www.city.gamagori.lg.jp/site/kaiyou/",
       "surveyed_at": "2026-11-14T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "犬口グラウンド",
+      "prefecture": "愛知県",
+      "municipality": "蒲郡市",
+      "municipality_code": "23214",
+      "source_url": "https://www.city.gamagori.lg.jp/site/yakyuujou/",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "西浦グラウンド",
+      "prefecture": "愛知県",
+      "municipality": "蒲郡市",
+      "municipality_code": "23214",
+      "source_url": "https://www.city.gamagori.lg.jp/site/yakyuujou/",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -9857,6 +11397,16 @@
       "municipality_code": "23214",
       "source_url": "https://www.city.gamagori.lg.jp/site/tamokutekihirobatou",
       "surveyed_at": "2026-10-17T11:35:51Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "TOYOBOわん丸パーク(木曽川犬山緑地) 野球場・多目的グラウンド",
+      "prefecture": "愛知県",
+      "municipality": "犬山市",
+      "municipality_code": "23215",
+      "source_url": "https://www.city.inuyama.aichi.jp/shisetsu/koukyoshisetsu/1001550/1001560.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -10509,6 +12059,56 @@
     },
     {
       "kind": "facility",
+      "name": "上野間小学校グランド",
+      "prefecture": "愛知県",
+      "municipality": "美浜町",
+      "municipality_code": "23446",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "南部グランド",
+      "prefecture": "愛知県",
+      "municipality": "美浜町",
+      "municipality_code": "23446",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "奥田小学校グランド",
+      "prefecture": "愛知県",
+      "municipality": "美浜町",
+      "municipality_code": "23446",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "布土グランド",
+      "prefecture": "愛知県",
+      "municipality": "美浜町",
+      "municipality_code": "23446",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "総合公園グランド",
+      "prefecture": "愛知県",
+      "municipality": "美浜町",
+      "municipality_code": "23446",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "幸田町大日蔭グラウンド・ゴルフ場",
       "prefecture": "愛知県",
       "municipality": "幸田町",
@@ -10791,12 +12391,62 @@
     },
     {
       "kind": "facility",
+      "name": "宮リバー度会パーク 芝生公園",
+      "prefecture": "三重県",
+      "municipality": "度会町",
+      "municipality_code": "24470",
+      "source_url": "https://www.town.watarai.lg.jp/contents_detail.php?co=kak&frmId=1956",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "始神さくら広場",
       "prefecture": "三重県",
       "municipality": "紀北町",
       "municipality_code": "24543",
       "source_url": "https://www.town.mie-kihoku.lg.jp/assets25/pdf/05hajikamisakura.pdf",
       "surveyed_at": "2026-11-25T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "島勝浦自然体験型イベント交流施設「けいちゅう」",
+      "prefecture": "三重県",
+      "municipality": "紀北町",
+      "municipality_code": "24543",
+      "source_url": "https://www.town.mie-kihoku.lg.jp/2022/08/19/1034/",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "海山グラウンド",
+      "prefecture": "三重県",
+      "municipality": "紀北町",
+      "municipality_code": "24543",
+      "source_url": "https://www.town.mie-kihoku.lg.jp/2022/08/19/1034/",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "熊野灘臨海公園「大白公園」",
+      "prefecture": "三重県",
+      "municipality": "紀北町",
+      "municipality_code": "24543",
+      "source_url": "https://www.town.mie-kihoku.lg.jp/2022/08/19/1034/",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "赤羽公園",
+      "prefecture": "三重県",
+      "municipality": "紀北町",
+      "municipality_code": "24543",
+      "source_url": "https://www.town.mie-kihoku.lg.jp/2022/08/19/1034/",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -11055,12 +12705,42 @@
     },
     {
       "kind": "facility",
+      "name": "健康ふれあい公園 グラウンド・ゴルフ場",
+      "prefecture": "滋賀県",
+      "municipality": "近江八幡市",
+      "municipality_code": "25204",
+      "source_url": "https://www.city.omihachiman.lg.jp/kanko/sports/shisetsu/15138.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "日野川グラウンド・ゴルフ場",
       "prefecture": "滋賀県",
       "municipality": "近江八幡市",
       "municipality_code": "25204",
       "source_url": "https://www.city.omihachiman.lg.jp/material/files/group/132/honpenR6.pdf",
       "surveyed_at": "2026-11-25T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "日野川多目的広場グラウンドゴルフ場",
+      "prefecture": "滋賀県",
+      "municipality": "近江八幡市",
+      "municipality_code": "25204",
+      "source_url": "https://www.city.omihachiman.lg.jp/kanko/sports/shisetsu/15138.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "運動公園 グラウンドゴルフ場",
+      "prefecture": "滋賀県",
+      "municipality": "近江八幡市",
+      "municipality_code": "25204",
+      "source_url": "https://www.city.omihachiman.lg.jp/kanko/sports/shisetsu/15138.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -11297,6 +12977,16 @@
     },
     {
       "kind": "facility",
+      "name": "布引グラウンドゴルフ場",
+      "prefecture": "滋賀県",
+      "municipality": "東近江市",
+      "municipality_code": "25213",
+      "source_url": "https://www.city.higashiomi.shiga.jp/bunka_sports_shougaigakushu/sports/1003322/1003331.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "愛知川河川敷広場",
       "prefecture": "滋賀県",
       "municipality": "東近江市",
@@ -11347,12 +13037,32 @@
     },
     {
       "kind": "facility",
+      "name": "原グラウンドゴルフ場",
+      "prefecture": "滋賀県",
+      "municipality": "日野町",
+      "municipality_code": "25383",
+      "source_url": "https://www.town.shiga-hino.lg.jp/0000009046.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "大谷公園グラウンドゴルフ場",
       "prefecture": "滋賀県",
       "municipality": "日野町",
       "municipality_code": "25383",
       "source_url": "https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000004/4873/shiori.pdf",
       "surveyed_at": "2026-11-25T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "日野川ダムグラウンド",
+      "prefecture": "滋賀県",
+      "municipality": "日野町",
+      "municipality_code": "25383",
+      "source_url": "https://www.town.shiga-hino.lg.jp/0000009046.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -11376,6 +13086,16 @@
       "flags": [
         "使えない趣旨の記載の可能性"
       ]
+    },
+    {
+      "kind": "facility",
+      "name": "豊郷スポーツ公園",
+      "prefecture": "滋賀県",
+      "municipality": "豊郷町",
+      "municipality_code": "25441",
+      "source_url": "https://www.town.toyosato.shiga.jp/cmsfiles/contents/0000002/2280/keikaku.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
     },
     {
       "kind": "listing",
@@ -11509,6 +13229,16 @@
     },
     {
       "kind": "facility",
+      "name": "アクトパル宇治 グラウンド・ゴルフ場",
+      "prefecture": "京都府",
+      "municipality": "宇治市",
+      "municipality_code": "26204",
+      "source_url": "https://www.city.uji.kyoto.jp/soshiki/91/58591.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "長岡公園",
       "prefecture": "京都府",
       "municipality": "長岡京市",
@@ -11561,12 +13291,52 @@
     },
     {
       "kind": "facility",
+      "name": "久御山中央公園 グラウンドゴルフ場",
+      "prefecture": "京都府",
+      "municipality": "久御山町",
+      "municipality_code": "26322",
+      "source_url": "https://www.town.kumiyama.lg.jp/cmsfiles/contents/0000004/4120/youryou2.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "住民グラウンド",
       "prefecture": "京都府",
       "municipality": "宇治田原町",
       "municipality_code": "26344",
       "source_url": "https://www.town.ujitawara.kyoto.jp/kanko_bunka_sports/bunka_sports/sports/1/1321.html",
       "surveyed_at": "2026-11-05T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "グリーンランドみずほ グラウンド・ゴルフ場",
+      "prefecture": "京都府",
+      "municipality": "京丹波町",
+      "municipality_code": "26407",
+      "source_url": "https://www.town.kyotamba.kyoto.jp/material/files/group/16/2021.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "わちグラウンド",
+      "prefecture": "京都府",
+      "municipality": "京丹波町",
+      "municipality_code": "26407",
+      "source_url": "https://www.town.kyotamba.kyoto.jp/material/files/group/16/2021.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "三ノ宮農村公園グラウンド",
+      "prefecture": "京都府",
+      "municipality": "京丹波町",
+      "municipality_code": "26407",
+      "source_url": "https://www.town.kyotamba.kyoto.jp/material/files/group/16/2021.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -11819,6 +13589,26 @@
       "municipality_code": "27207",
       "source_url": "https://www.city.takatsuki.osaka.jp/soshiki/61/4487.html",
       "surveyed_at": "2026-10-17T22:22:20Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "南大樋運動広場",
+      "prefecture": "大阪府",
+      "municipality": "高槻市",
+      "municipality_code": "27207",
+      "source_url": "https://www.city.takatsuki.osaka.jp/soshiki/61/4487.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "牧田運動広場",
+      "prefecture": "大阪府",
+      "municipality": "高槻市",
+      "municipality_code": "27207",
+      "source_url": "https://www.city.takatsuki.osaka.jp/soshiki/61/4487.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -12218,6 +14008,16 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "太子町立グラウンドゴルフ等多目的交流広場",
+      "prefecture": "大阪府",
+      "municipality": "太子町",
+      "municipality_code": "27381",
+      "source_url": "https://www.town.taishi.osaka.jp/material/files/group/17/ggshinnsei_55194466.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "大阪府",
@@ -12295,6 +14095,16 @@
       "municipality_code": "28201",
       "source_url": "https://www.city.himeji.lg.jp/sangyo/category/4-1-7-0-0-0-0-0-0-0.html",
       "surveyed_at": "2026-11-05T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "浜田公園(大庄)",
+      "prefecture": "兵庫県",
+      "municipality": "尼崎市",
+      "municipality_code": "28202",
+      "source_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/1029729/107sawayaka.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -12549,6 +14359,16 @@
       "municipality_code": "28205",
       "source_url": "https://www.city.sumoto.lg.jp/soshiki/16/8982.html",
       "surveyed_at": "2026-10-17T22:17:04Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "相生スポーツセンター",
+      "prefecture": "兵庫県",
+      "municipality": "相生市",
+      "municipality_code": "28208",
+      "source_url": "https://www.city.aioi.lg.jp/soshiki/taiikushinko/nennkan2026.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -12927,6 +14747,16 @@
     },
     {
       "kind": "facility",
+      "name": "サン・スポーツランドいなみ",
+      "prefecture": "兵庫県",
+      "municipality": "稲美町",
+      "municipality_code": "28381",
+      "source_url": "https://www.town.hyogo-inami.lg.jp/cmsfiles/contents/0000001/1635/3.siyouryoR8.6.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "万葉森林浴グラウンドゴルフ場(稲美中央公園内)",
       "prefecture": "兵庫県",
       "municipality": "稲美町",
@@ -13059,6 +14889,16 @@
     },
     {
       "kind": "facility",
+      "name": "太子町総合公園陸上競技場インフィールド",
+      "prefecture": "兵庫県",
+      "municipality": "太子町",
+      "municipality_code": "28464",
+      "source_url": "https://www.town.hyogo-taishi.lg.jp/material/files/group/32/59370025.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "南光スポーツ公園 (若あゆランド)",
       "prefecture": "兵庫県",
       "municipality": "佐用町",
@@ -13108,6 +14948,16 @@
       "flags": [
         "ゴルフ場の名前（グラウンドゴルフ用かを確認）"
       ]
+    },
+    {
+      "kind": "facility",
+      "name": "多目的グラウンド(カップイングラウンドゴルフ)",
+      "prefecture": "兵庫県",
+      "municipality": "新温泉町",
+      "municipality_code": "28586",
+      "source_url": "https://www.town.shinonsen.hyogo.jp/page/?mode=detail&page_id=2ef4646e2d1aa880e3e55718ed822663",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
     },
     {
       "kind": "facility",
@@ -13167,6 +15017,16 @@
       "municipality_code": "29203",
       "source_url": "https://www.city.yamatokoriyama.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/9397.html",
       "surveyed_at": "2026-10-17T22:12:43Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "グラウンド・ゴルフ場",
+      "prefecture": "奈良県",
+      "municipality": "天理市",
+      "municipality_code": "29204",
+      "source_url": "https://www.city.tenri.nara.jp/material/files/group/72/4894685.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -13444,6 +15304,16 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "神島台運動場",
+      "prefecture": "和歌山県",
+      "municipality": "田辺市",
+      "municipality_code": "30206",
+      "source_url": "https://www.city.tanabe.lg.jp/kanko_bunka_sports/sports/4/5527.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "和歌山県",
@@ -13565,12 +15435,32 @@
     },
     {
       "kind": "facility",
+      "name": "串本町総合運動公園 サン・ナンタンランド イベント広場",
+      "prefecture": "和歌山県",
+      "municipality": "串本町",
+      "municipality_code": "30428",
+      "source_url": "https://www.town.kushimoto.wakayama.jp/kosodate/sports/files/youkinR70401.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "田原若者広場",
       "prefecture": "和歌山県",
       "municipality": "串本町",
       "municipality_code": "30428",
       "source_url": "https://www.town.kushimoto.wakayama.jp/kosodate/sports/wakamono-hiroba.html",
       "surveyed_at": "2026-10-17T22:14:05Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "市民スポーツ広場グラウンドゴルフ場",
+      "prefecture": "鳥取県",
+      "municipality": "鳥取市",
+      "municipality_code": "31201",
+      "source_url": "https://www.city.tottori.lg.jp/page/6155.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -13585,12 +15475,32 @@
     },
     {
       "kind": "facility",
+      "name": "白兎グラウンドゴルフ場",
+      "prefecture": "鳥取県",
+      "municipality": "鳥取市",
+      "municipality_code": "31201",
+      "source_url": "https://www.city.tottori.lg.jp/page/6155.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "金沢ふれあい公園 多目的広場",
       "prefecture": "鳥取県",
       "municipality": "鳥取市",
       "municipality_code": "31201",
       "source_url": "https://www.city.tottori.lg.jp/site/kasenkouen-kouenn/5786.html",
       "surveyed_at": "2026-11-26T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "青谷町グラウンドゴルフ場",
+      "prefecture": "鳥取県",
+      "municipality": "鳥取市",
+      "municipality_code": "31201",
+      "source_url": "https://www.city.tottori.lg.jp/page/6155.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -13645,6 +15555,26 @@
     },
     {
       "kind": "facility",
+      "name": "オールガイナーレ YAJINフィールド",
+      "prefecture": "鳥取県",
+      "municipality": "米子市",
+      "municipality_code": "31202",
+      "source_url": "https://www.city.yonago.lg.jp/secure/62482/13gyoujiyoteimatome.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "どらドラパーク米子 スポーツ広場",
+      "prefecture": "鳥取県",
+      "municipality": "米子市",
+      "municipality_code": "31202",
+      "source_url": "https://www.city.yonago.lg.jp/secure/62482/13gyoujiyoteimatome.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "岩井グラウンドゴルフ場",
       "prefecture": "鳥取県",
       "municipality": "岩美町",
@@ -13671,6 +15601,16 @@
       "municipality_code": "31302",
       "source_url": "https://www.iwami.gr.jp/3254.htm",
       "surveyed_at": "2026-11-14T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "八幡広場(八幡グラウンド・ゴルフコース)",
+      "prefecture": "鳥取県",
+      "municipality": "若桜町",
+      "municipality_code": "31325",
+      "source_url": "https://www.town.wakasa.tottori.jp/kanko_bunka_sports/machishuhen_shisetsu/575.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -13811,6 +15751,26 @@
       "municipality_code": "31384",
       "source_url": "https://www.hiezu.jp/%e8%8a%9d%e7%94%9f%e5%ba%83%e5%a0%b4%e3%80%80%e6%9c%89%e6%96%99/",
       "surveyed_at": "2026-10-18T00:02:25Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "夕陽の丘 神田 山香荘グラウンド・ゴルフ場",
+      "prefecture": "鳥取県",
+      "municipality": "大山町",
+      "municipality_code": "31386",
+      "source_url": "https://www.daisen.jp/kurashi/9/2/",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "夕陽の丘神田グラウンド・ゴルフ場",
+      "prefecture": "鳥取県",
+      "municipality": "大山町",
+      "municipality_code": "31386",
+      "source_url": "https://www.daisen.jp/user/filer_public/b6/2d/b62d6114-a63b-4601-b6f6-f32a4fec2a13/ooyamatyou-supootu-suisin-keikaku-20252034.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -14088,6 +16048,16 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "浜田市東公園 ふれあい広場",
+      "prefecture": "島根県",
+      "municipality": "浜田市",
+      "municipality_code": "32202",
+      "source_url": "https://www.city.hamada.shimane.jp/www/contents/1610955203431/index.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "島根県",
@@ -14215,6 +16185,16 @@
       "municipality_code": "32206",
       "source_url": "https://www.city.yasugi.shimane.jp/kurashi/bunka/sports/sports-event/2026year.data/R8yotei_chiku-sports-kyokai.pdf",
       "surveyed_at": "2026-11-25T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "安来運動公園陸上競技場",
+      "prefecture": "島根県",
+      "municipality": "安来市",
+      "municipality_code": "32206",
+      "source_url": "https://www.city.yasugi.shimane.jp/kurashi/bunka/sports/sports-event/2026year.data/R8yotei_4.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -14497,6 +16477,16 @@
       "municipality_code": "33202",
       "source_url": "https://k-sports.or.jp/facilities/",
       "surveyed_at": "2026-11-14T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "玉原総合運動公園 芝生運動場",
+      "prefecture": "岡山県",
+      "municipality": "玉野市",
+      "municipality_code": "33204",
+      "source_url": "https://www.city.tamano.lg.jp/uploaded/attachment/37054.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -14793,12 +16783,52 @@
     },
     {
       "kind": "facility",
+      "name": "南グランド",
+      "prefecture": "岡山県",
+      "municipality": "早島町",
+      "municipality_code": "33423",
+      "source_url": "https://www.town.hayashima.lg.jp/kanko_bunka_sports/sports/2997.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "宮山グランド",
+      "prefecture": "岡山県",
+      "municipality": "早島町",
+      "municipality_code": "33423",
+      "source_url": "https://www.town.hayashima.lg.jp/kanko_bunka_sports/sports/2997.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "深砂グランド",
+      "prefecture": "岡山県",
+      "municipality": "早島町",
+      "municipality_code": "33423",
+      "source_url": "https://www.town.hayashima.lg.jp/kanko_bunka_sports/shisetsu/2/3488.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "矢尾グラウンド・ゴルフ場",
       "prefecture": "岡山県",
       "municipality": "早島町",
       "municipality_code": "33423",
       "source_url": "https://www.town.hayashima.lg.jp/kanko_bunka_sports/shisetsu/2/3566.html",
       "surveyed_at": "2026-10-17T23:56:04Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "若宮グランド",
+      "prefecture": "岡山県",
+      "municipality": "早島町",
+      "municipality_code": "33423",
+      "source_url": "https://www.town.hayashima.lg.jp/kanko_bunka_sports/sports/2997.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -14873,6 +16903,16 @@
     },
     {
       "kind": "facility",
+      "name": "グラウンド・ゴルフ場",
+      "prefecture": "岡山県",
+      "municipality": "奈義町",
+      "municipality_code": "33623",
+      "source_url": "https://www.town.nagi.okayama.jp/gyousei/koukyou_shisetsu/documents/bgyoushiki.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "奈義町総合運動公園",
       "prefecture": "岡山県",
       "municipality": "奈義町",
@@ -14933,6 +16973,16 @@
     },
     {
       "kind": "facility",
+      "name": "呉昭和高校跡地グラウンド",
+      "prefecture": "広島県",
+      "municipality": "呉市",
+      "municipality_code": "34202",
+      "source_url": "https://www.city.kure.lg.jp/uploaded/attachment/113341.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "三原市本郷人権文化センター",
       "prefecture": "広島県",
       "municipality": "三原市",
@@ -14985,12 +17035,42 @@
     },
     {
       "kind": "facility",
+      "name": "向島運動公園 グラウンド・ゴルフ場",
+      "prefecture": "広島県",
+      "municipality": "尾道市",
+      "municipality_code": "34205",
+      "source_url": "https://www.city.onomichi.hiroshima.jp/site/kyoiku/3090.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "因島運動公園(天然芝グラウンド)",
+      "prefecture": "広島県",
+      "municipality": "尾道市",
+      "municipality_code": "34205",
+      "source_url": "https://www.city.onomichi.hiroshima.jp/site/kyoiku/36633.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "御調グラウンド・ゴルフ場",
       "prefecture": "広島県",
       "municipality": "尾道市",
       "municipality_code": "34205",
       "source_url": "https://www.city.onomichi.hiroshima.jp/map/m281.html",
       "surveyed_at": "2026-11-05T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "東尾道多目的競技場",
+      "prefecture": "広島県",
+      "municipality": "尾道市",
+      "municipality_code": "34205",
+      "source_url": "https://www.city.onomichi.hiroshima.jp/site/kyoiku/36633.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -15135,12 +17215,32 @@
     },
     {
       "kind": "facility",
+      "name": "庄原市東城ふれあいスポーツ広場",
+      "prefecture": "広島県",
+      "municipality": "庄原市",
+      "municipality_code": "34210",
+      "source_url": "https://www.city.shobara.hiroshima.jp/main/2025/02/b6e705053a9906f387a69cf3770034fd.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "戸宇スポーツ広場",
       "prefecture": "広島県",
       "municipality": "庄原市",
       "municipality_code": "34210",
       "source_url": "https://www.city.shobara.hiroshima.jp/main/%E2%91%A1%E5%B1%8B%E5%A4%96%E4%BD%93%E8%82%B2%E6%96%BD%E8%A8%AD%E3%80%90344KB%E3%80%91.pdf",
       "surveyed_at": "2026-11-25T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "グラウンドゴルフ場(東広島運動公園)",
+      "prefecture": "広島県",
+      "municipality": "東広島市",
+      "municipality_code": "34212",
+      "source_url": "https://higashihiroshima-sp.com/intro",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -15324,6 +17424,36 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "牧農村公園 グランドゴルフ場",
+      "prefecture": "広島県",
+      "municipality": "神石高原町",
+      "municipality_code": "34545",
+      "source_url": "https://www.jinsekigun.jp/town/gyousei/public/sport/",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "笹尾ふれあいプラザ グラウンドゴルフ場",
+      "prefecture": "広島県",
+      "municipality": "神石高原町",
+      "municipality_code": "34545",
+      "source_url": "https://www.jinsekigun.jp/town/gyousei/public/sport/",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "豊松山村広場 グラウンドゴルフ場",
+      "prefecture": "広島県",
+      "municipality": "神石高原町",
+      "municipality_code": "34545",
+      "source_url": "https://www.jinsekigun.jp/town/gyousei/public/sport/",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "広島県",
@@ -15431,6 +17561,46 @@
       "municipality_code": "35206",
       "source_url": "https://hofu-spc.com/institution/",
       "surveyed_at": "2026-11-14T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "下松スポーツ公園総合グラウンド",
+      "prefecture": "山口県",
+      "municipality": "下松市",
+      "municipality_code": "35207",
+      "source_url": "https://www.city.kudamatsu.lg.jp/chiiki/documents/kihonkeikaku.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "新港運動公園運動広場",
+      "prefecture": "山口県",
+      "municipality": "岩国市",
+      "municipality_code": "35208",
+      "source_url": "https://www.city.iwakuni.lg.jp/soshiki/19/2729.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "本郷グラウンド",
+      "prefecture": "山口県",
+      "municipality": "岩国市",
+      "municipality_code": "35208",
+      "source_url": "https://www.city.iwakuni.lg.jp/soshiki/19/2729.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "横山河川敷運動広場",
+      "prefecture": "山口県",
+      "municipality": "岩国市",
+      "municipality_code": "35208",
+      "source_url": "https://www.city.iwakuni.lg.jp/soshiki/19/2729.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -15875,12 +18045,112 @@
     },
     {
       "kind": "facility",
+      "name": "みどりが丘公園",
+      "prefecture": "福岡県",
+      "municipality": "福岡市",
+      "municipality_code": "40130",
+      "source_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "久山グラウンドゴルフ場",
       "prefecture": "福岡県",
       "municipality": "福岡市",
       "municipality_code": "40130",
       "source_url": "https://www.city.fukuoka.lg.jp/kankyo/cleanpark-e/hp/hisayamaguraundogoruhuzyou.html",
       "surveyed_at": "2026-10-17T23:55:21Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "内野中央公園",
+      "prefecture": "福岡県",
+      "municipality": "福岡市",
+      "municipality_code": "40130",
+      "source_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "冷泉公園",
+      "prefecture": "福岡県",
+      "municipality": "福岡市",
+      "municipality_code": "40130",
+      "source_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "城原南公園",
+      "prefecture": "福岡県",
+      "municipality": "福岡市",
+      "municipality_code": "40130",
+      "source_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "女牛池公園",
+      "prefecture": "福岡県",
+      "municipality": "福岡市",
+      "municipality_code": "40130",
+      "source_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "西戸崎近隣公園",
+      "prefecture": "福岡県",
+      "municipality": "福岡市",
+      "municipality_code": "40130",
+      "source_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "豊浜団地の中にある中央公園",
+      "prefecture": "福岡県",
+      "municipality": "福岡市",
+      "municipality_code": "40130",
+      "source_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "長丘中公園",
+      "prefecture": "福岡県",
+      "municipality": "福岡市",
+      "municipality_code": "40130",
+      "source_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "高木東公園",
+      "prefecture": "福岡県",
+      "municipality": "福岡市",
+      "municipality_code": "40130",
+      "source_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "鹿助公園",
+      "prefecture": "福岡県",
+      "municipality": "福岡市",
+      "municipality_code": "40130",
+      "source_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -15901,6 +18171,16 @@
       "municipality_code": "40130",
       "source_url": "https://www.city.fukuoka.lg.jp/jutaku-toshi/koenkensetsu/midori/inclusive/inclusive_park_in_FukuokaCity.html",
       "surveyed_at": "2026-11-05T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "緑地(運動広場)",
+      "prefecture": "福岡県",
+      "municipality": "大牟田市",
+      "municipality_code": "40202",
+      "source_url": "https://www.city.omuta.lg.jp/kiji00320319/3_20319_123503_up_dge86dzw.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -16167,12 +18447,42 @@
     },
     {
       "kind": "facility",
+      "name": "引津運動公園グラウンド",
+      "prefecture": "福岡県",
+      "municipality": "糸島市",
+      "municipality_code": "40230",
+      "source_url": "https://www.city.itoshima.lg.jp/s032/020/010/20230206171156.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "曽根運動場",
+      "prefecture": "福岡県",
+      "municipality": "糸島市",
+      "municipality_code": "40230",
+      "source_url": "https://www.city.itoshima.lg.jp/s032/020/010/20230206171156.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "福吉コミュニティセンター福よし絆館",
       "prefecture": "福岡県",
       "municipality": "糸島市",
       "municipality_code": "40230",
       "source_url": "https://www.city.itoshima.lg.jp/c012/index.html",
       "surveyed_at": "2026-10-17T23:54:24Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "福吉しおさい運動場",
+      "prefecture": "福岡県",
+      "municipality": "糸島市",
+      "municipality_code": "40230",
+      "source_url": "https://www.city.itoshima.lg.jp/s032/020/010/20230206171156.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -16356,6 +18666,26 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "そえだサン・スポーツランド グラウンドゴルフ場",
+      "prefecture": "福岡県",
+      "municipality": "添田町",
+      "municipality_code": "40602",
+      "source_url": "https://www.town.soeda.fukuoka.jp/page/3426.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "そえだドーム 屋内ゲートボール場",
+      "prefecture": "福岡県",
+      "municipality": "添田町",
+      "municipality_code": "40602",
+      "source_url": "https://www.town.soeda.fukuoka.jp/page/3426.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "福岡県",
@@ -16407,6 +18737,16 @@
         "名前が一般的（市区町村名と合わせて表示する）",
         "使えない趣旨の記載の可能性"
       ]
+    },
+    {
+      "kind": "facility",
+      "name": "ふれあいスポーツ公園多目的広場",
+      "prefecture": "福岡県",
+      "municipality": "福智町",
+      "municipality_code": "40610",
+      "source_url": "https://www.town.fukuchi.lg.jp/soshiki/gakushu/syakaitaiiku/shisetsu/166.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
     },
     {
       "kind": "facility",
@@ -16692,6 +19032,26 @@
     },
     {
       "kind": "facility",
+      "name": "多久市グリーンパーク",
+      "prefecture": "佐賀県",
+      "municipality": "多久市",
+      "municipality_code": "41204",
+      "source_url": "https://www.city.taku.lg.jp/soshiki/20/32000.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "大和中央公園自由広場",
+      "prefecture": "佐賀県",
+      "municipality": "多久市",
+      "municipality_code": "41204",
+      "source_url": "https://www.city.taku.lg.jp/uploaded/life/34964_897539_misc.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "東多久運動広場",
       "prefecture": "佐賀県",
       "municipality": "多久市",
@@ -16748,6 +19108,16 @@
       "municipality_code": "41205",
       "source_url": "https://www.city.imari.lg.jp/secure/34336/★使用料一覧（社会体育施設）R6.4.1.pdf",
       "surveyed_at": "2026-11-25T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "国見台陸上競技場",
+      "prefecture": "佐賀県",
+      "municipality": "伊万里市",
+      "municipality_code": "41205",
+      "source_url": "https://www.city.imari.lg.jp/secure/34061/令和8年度社会体育行事予定.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -16832,6 +19202,26 @@
     },
     {
       "kind": "facility",
+      "name": "みゆきグラウンド・ゴルフ場(嬉野総合運動公園内)",
+      "prefecture": "佐賀県",
+      "municipality": "嬉野市",
+      "municipality_code": "41209",
+      "source_url": "https://www.city.ureshino.lg.jp/shisetsu/miyuki.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "全天候型屋内多目的広場(みゆきドーム、現・朝日I&Rドーム)",
+      "prefecture": "佐賀県",
+      "municipality": "嬉野市",
+      "municipality_code": "41209",
+      "source_url": "https://www.city.ureshino.lg.jp/var/rev0/0040/1492/miyuki_pamphlet_201211_a.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "嬉野総合運動公園 グランドゴルフ場",
       "prefecture": "佐賀県",
       "municipality": "嬉野市",
@@ -16848,6 +19238,36 @@
       "municipality_code": "41209",
       "source_url": "https://www.city.ureshino.lg.jp/shisetsu/miyuki.html",
       "surveyed_at": "2026-10-17T23:59:40Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "千代田グラウンド",
+      "prefecture": "佐賀県",
+      "municipality": "神埼市",
+      "municipality_code": "41210",
+      "source_url": "https://www.city.kanzaki.saga.jp/main/457.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "筑後川運動公園グラウンド",
+      "prefecture": "佐賀県",
+      "municipality": "神埼市",
+      "municipality_code": "41210",
+      "source_url": "https://www.city.kanzaki.saga.jp/main/457.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "脊振グラウンド",
+      "prefecture": "佐賀県",
+      "municipality": "神埼市",
+      "municipality_code": "41210",
+      "source_url": "https://www.city.kanzaki.saga.jp/main/457.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -16921,6 +19341,66 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "ふくどみマイランド公園(イベント広場)",
+      "prefecture": "佐賀県",
+      "municipality": "白石町",
+      "municipality_code": "41425",
+      "source_url": "https://www.town.shiroishi.lg.jp/jyuumin/shisetsu/_1743.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "新明グラウンド",
+      "prefecture": "佐賀県",
+      "municipality": "白石町",
+      "municipality_code": "41425",
+      "source_url": "https://www.town.shiroishi.lg.jp/jyuumin/shisetsu/_1743.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "有明ふれあい運動公園",
+      "prefecture": "佐賀県",
+      "municipality": "白石町",
+      "municipality_code": "41425",
+      "source_url": "https://www.town.shiroishi.lg.jp/jyuumin/shisetsu/_1743.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "河口堰運動広場",
+      "prefecture": "佐賀県",
+      "municipality": "白石町",
+      "municipality_code": "41425",
+      "source_url": "https://www.town.shiroishi.lg.jp/jyuumin/shisetsu/_1743.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "白石中央公園多目的運動広場",
+      "prefecture": "佐賀県",
+      "municipality": "白石町",
+      "municipality_code": "41425",
+      "source_url": "https://www.town.shiroishi.lg.jp/jyuumin/shisetsu/_1743.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "稲佐山運動公園",
+      "prefecture": "佐賀県",
+      "municipality": "白石町",
+      "municipality_code": "41425",
+      "source_url": "https://www.town.shiroishi.lg.jp/jyuumin/shisetsu/_1743.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "佐賀県",
@@ -16940,6 +19420,26 @@
       "municipality_code": "42201",
       "source_url": "https://www.city.nagasaki.lg.jp/page/1677.html",
       "surveyed_at": "2026-10-17T23:57:18Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "眼鏡橋前芝生広場",
+      "prefecture": "長崎県",
+      "municipality": "諫早市",
+      "municipality_code": "42204",
+      "source_url": "https://www.city.isahaya.nagasaki.jp/soshiki/24/28107.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "大村市陸上競技場",
+      "prefecture": "長崎県",
+      "municipality": "大村市",
+      "municipality_code": "42205",
+      "source_url": "https://www.city.omura.nagasaki.jp/sportsshisetsu/kyoiku/sport/event/shiminsports/2026shiminsportstaikai.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -16994,6 +19494,16 @@
     },
     {
       "kind": "facility",
+      "name": "雲仙市小浜ふれあいの村グラウンド",
+      "prefecture": "長崎県",
+      "municipality": "雲仙市",
+      "municipality_code": "42213",
+      "source_url": "https://www.city.unzen.nagasaki.jp/kiji0038543/3_8543_23065_up_3mcjor4b.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "口之津運動広場",
       "prefecture": "長崎県",
       "municipality": "南島原市",
@@ -17020,6 +19530,146 @@
       "municipality_code": "42307",
       "source_url": "https://webtown.nagayo.jp/dynamic/info/pub/detail.aspx?c_id=29&id=40",
       "surveyed_at": "2026-11-14T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "今熊グラウンド",
+      "prefecture": "熊本県",
+      "municipality": "熊本市",
+      "municipality_code": "43100",
+      "source_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "北部公園グラウンド",
+      "prefecture": "熊本県",
+      "municipality": "熊本市",
+      "municipality_code": "43100",
+      "source_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "吉松スポーツ公園",
+      "prefecture": "熊本県",
+      "municipality": "熊本市",
+      "municipality_code": "43100",
+      "source_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "城山公園グラウンド",
+      "prefecture": "熊本県",
+      "municipality": "熊本市",
+      "municipality_code": "43100",
+      "source_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "塚原グラウンド",
+      "prefecture": "熊本県",
+      "municipality": "熊本市",
+      "municipality_code": "43100",
+      "source_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "天明グラウンド",
+      "prefecture": "熊本県",
+      "municipality": "熊本市",
+      "municipality_code": "43100",
+      "source_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "富合屋外運動場",
+      "prefecture": "熊本県",
+      "municipality": "熊本市",
+      "municipality_code": "43100",
+      "source_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "明徳グラウンド",
+      "prefecture": "熊本県",
+      "municipality": "熊本市",
+      "municipality_code": "43100",
+      "source_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "植木総合スポーツセンター",
+      "prefecture": "熊本県",
+      "municipality": "熊本市",
+      "municipality_code": "43100",
+      "source_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "河内グラウンド",
+      "prefecture": "熊本県",
+      "municipality": "熊本市",
+      "municipality_code": "43100",
+      "source_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "清水新地野球場",
+      "prefecture": "熊本県",
+      "municipality": "熊本市",
+      "municipality_code": "43100",
+      "source_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "田原スポーツ公園",
+      "prefecture": "熊本県",
+      "municipality": "熊本市",
+      "municipality_code": "43100",
+      "source_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "雁回公園グラウンド",
+      "prefecture": "熊本県",
+      "municipality": "熊本市",
+      "municipality_code": "43100",
+      "source_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "飽田グラウンド",
+      "prefecture": "熊本県",
+      "municipality": "熊本市",
+      "municipality_code": "43100",
+      "source_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -17154,6 +19804,26 @@
     },
     {
       "kind": "facility",
+      "name": "山鹿市城北運動場",
+      "prefecture": "熊本県",
+      "municipality": "山鹿市",
+      "municipality_code": "43208",
+      "source_url": "https://www.city.yamaga.kumamoto.jp/kiji003143/3_143_6426_up_uyeahbyi.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "楢の迫公園",
+      "prefecture": "熊本県",
+      "municipality": "山鹿市",
+      "municipality_code": "43208",
+      "source_url": "https://www.city.yamaga.kumamoto.jp/kiji0032618/3_2618_up_w1qi4z1w.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "湯の瀬川公園（にばんわく広場）グランドゴルフ場",
       "prefecture": "熊本県",
       "municipality": "山鹿市",
@@ -17190,6 +19860,16 @@
       "municipality_code": "43210",
       "source_url": "https://www.city.kikuchi.lg.jp/article/view/1021/16404.html",
       "surveyed_at": "2026-10-17T23:54:23Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "運動公園グラウンド",
+      "prefecture": "熊本県",
+      "municipality": "宇土市",
+      "municipality_code": "43211",
+      "source_url": "https://uto-sc.jp/school.php",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -17367,6 +20047,16 @@
       "flags": []
     },
     {
+      "kind": "facility",
+      "name": "熊本県民総合運動公園 補助競技場",
+      "prefecture": "熊本県",
+      "municipality": "山都町",
+      "municipality_code": "43447",
+      "source_url": "https://www.town.kumamoto-yamato.lg.jp/kiji00310684/3_10684_29479_up_yet5us30.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
       "kind": "listing",
       "name": null,
       "prefecture": "熊本県",
@@ -17504,6 +20194,16 @@
       "municipality_code": "44209",
       "source_url": "https://www.city.bungotakada.oita.jp/soshiki/29/1913.html",
       "surveyed_at": "2026-10-17T23:52:15Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "香々地グラウンドゴルフ場",
+      "prefecture": "大分県",
+      "municipality": "豊後高田市",
+      "municipality_code": "44209",
+      "source_url": "https://www.city.bungotakada.oita.jp/site/dekigoto/41090.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -17730,6 +20430,16 @@
     },
     {
       "kind": "facility",
+      "name": "ハマボウ公園",
+      "prefecture": "宮崎県",
+      "municipality": "日南市",
+      "municipality_code": "45204",
+      "source_url": "https://www.city.nichinan.lg.jp/kurashi_tetsuzuki/shisetsujoho/4/2545.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "北郷多目的運動公園",
       "prefecture": "宮崎県",
       "municipality": "日南市",
@@ -17746,6 +20456,16 @@
       "municipality_code": "45204",
       "source_url": "https://www.city.nichinan.lg.jp/soshikikarasagasu/shogaigakushuka/7/5/2/719.html",
       "surveyed_at": "2026-11-05T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "日南おびすぎドーム",
+      "prefecture": "宮崎県",
+      "municipality": "日南市",
+      "municipality_code": "45204",
+      "source_url": "https://www.city.nichinan.lg.jp/material/files/group/86/35631703.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -18340,6 +21060,16 @@
     },
     {
       "kind": "facility",
+      "name": "吹上浜公園 グラウンドゴルフ",
+      "prefecture": "鹿児島県",
+      "municipality": "日置市",
+      "municipality_code": "46216",
+      "source_url": "https://www.city.hioki.kagoshima.jp/kanko/kankou/sports/gasshukuyuchi.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "小正醸造日吉運動公園グラウンドゴルフ場",
       "prefecture": "鹿児島県",
       "municipality": "日置市",
@@ -18356,6 +21086,16 @@
       "municipality_code": "46216",
       "source_url": "https://www.city.hioki.kagoshima.jp/sposhin/shisetsu/taiku/higashiichikikaiyoucenter.html",
       "surveyed_at": "2026-11-14T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "東市来屋内レクリエーション施設(こけけドーム・グラウンドゴルフ場)",
+      "prefecture": "鹿児島県",
+      "municipality": "日置市",
+      "municipality_code": "46216",
+      "source_url": "https://www.city.hioki.kagoshima.jp/kanko/kankou/sports/gasshukuyuchi.html",
+      "surveyed_at": "2026-12-15T00:00:00Z",
       "flags": []
     },
     {
@@ -18773,6 +21513,16 @@
       "flags": [
         "名前が一般的（市区町村名と合わせて表示する）"
       ]
+    },
+    {
+      "kind": "facility",
+      "name": "大楠運動公園球技場",
+      "prefecture": "鹿児島県",
+      "municipality": "姶良市",
+      "municipality_code": "46225",
+      "source_url": "https://www.city.aira.lg.jp/sports/documents/20230327dai2ki.pdf",
+      "surveyed_at": "2026-12-15T00:00:00Z",
+      "flags": []
     },
     {
       "kind": "facility",
