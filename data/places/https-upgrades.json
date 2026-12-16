@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-16T05:59:01.670Z",
+  "checked_at": "2026-12-16T00:00:00.000Z",
   "upgrades": {
     "http://www.town.mitane.akita.jp/soshikikarasagasu/kyoikuiinkaijimukyoku/3/3377.html": "https://www.town.mitane.akita.jp/soshikikarasagasu/kyoikuiinkaijimukyoku/3/3377.html",
     "http://www.city.sanda.lg.jp/soshiki/14/gyomu/jumin_katsudo/5/12/4985.html": "https://www.city.sanda.lg.jp/soshiki/14/gyomu/jumin_katsudo/5/12/4985.html",
@@ -137,6 +137,11 @@
     "http://www.city.ichikikushikino.lg.jp/sport1/sports_kyoukai.html": "https://www.city.ichikikushikino.lg.jp/sport1/sports_kyoukai.html",
     "http://www.town.kikai.lg.jp/koho/eventcalendar/2026100403.html": "https://www.town.kikai.lg.jp/koho/eventcalendar/2026100403.html",
     "http://www.tokunoshima-town.org/omotenashikanko/2026dondonmaturi.html": "https://www.tokunoshima-town.org/omotenashikanko/2026dondonmaturi.html",
-    "http://www.tokunoshima-town.org/shakaikyoikuka/mylife.html": "https://www.tokunoshima-town.org/shakaikyoikuka/mylife.html"
+    "http://www.tokunoshima-town.org/shakaikyoikuka/mylife.html": "https://www.tokunoshima-town.org/shakaikyoikuka/mylife.html",
+    "http://kyoushin.org/sports/index.php?QBlog&mode=category&catname=%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B": "https://kyoushin.org/sports/index.php?QBlog&mode=category&catname=%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
+    "http://kyoushin.org/sports/index.php?QBlog&mode=category&catname=%E6%95%99%E5%AE%A4": "https://kyoushin.org/sports/index.php?QBlog&mode=category&catname=%E6%95%99%E5%AE%A4",
+    "http://kyoushin.org/sports/index.php?QBlog-20260708-1": "https://kyoushin.org/sports/index.php?QBlog-20260708-1",
+    "http://sports-yonezawa.com/tamoku/price": "https://sports-yonezawa.com/tamoku/price",
+    "http://www.ssksports.com/shisetsu/kawachinagano/about": "https://www.ssksports.com/shisetsu/kawachinagano/about"
   }
 }

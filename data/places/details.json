@@ -11929,6 +11929,126 @@
       "source_kind": "municipal",
       "source_url": "https://www.city.hioki.kagoshima.jp/kanko/kankou/sports/gasshukuyuchi.html",
       "fetched_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "municipality_code": "05202",
+      "municipality": "能代市",
+      "prefecture": "秋田県",
+      "name": "能代市グラウンド・ゴルフ場",
+      "address": "秋田県能代市落合下台3番地",
+      "phone": null,
+      "phone_is_contact": false,
+      "source_kind": "municipal",
+      "source_url": "https://www.noshiro-sports.info/facilities/%e8%83%bd%e4%bb%a3%e5%b8%82%e3%82%b0%e3%83%a9%e3%82%a6%e3%83%b3%e3%83%89%e3%83%bb%e3%82%b4%e3%83%ab%e3%83%95%e5%a0%b4/",
+      "fetched_at": "2026-12-16T00:00:00Z"
+    },
+    {
+      "municipality_code": "05202",
+      "municipality": "能代市",
+      "prefecture": "秋田県",
+      "name": "能代市土床体育館",
+      "address": "秋田県能代市落合字亀谷地1番地65",
+      "phone": "0185-54-4419",
+      "phone_is_contact": false,
+      "source_kind": "municipal",
+      "source_url": "https://www.noshiro-sports.info/facilities/%e8%83%bd%e4%bb%a3%e5%b8%82%e5%9c%9f%e5%ba%8a%e4%bd%93%e8%82%b2%e9%a4%a8/",
+      "fetched_at": "2026-12-16T00:00:00Z"
+    },
+    {
+      "municipality_code": "10201",
+      "municipality": "前橋市",
+      "prefecture": "群馬県",
+      "name": "富士見総合グランド",
+      "address": null,
+      "phone": "027-265-0900",
+      "phone_is_contact": false,
+      "source_kind": "municipal",
+      "source_url": "https://shimintaiiku.maebashi-cc.or.jp/fujimi",
+      "fetched_at": "2026-12-16T00:00:00Z"
+    },
+    {
+      "municipality_code": "11206",
+      "municipality": "行田市",
+      "prefecture": "埼玉県",
+      "name": "行田市下須戸運動場",
+      "address": "埼玉県行田市大字下須戸637および638番地",
+      "phone": "048-553-3377",
+      "phone_is_contact": false,
+      "source_kind": "municipal",
+      "source_url": "https://www.ikiiki-zaidan.or.jp/greenarena/facility/shimosudo/index.html",
+      "fetched_at": "2026-12-16T00:00:00Z"
+    },
+    {
+      "municipality_code": "14213",
+      "municipality": "大和市",
+      "prefecture": "神奈川県",
+      "name": "下福田スポーツ広場",
+      "address": null,
+      "phone": "046-261-6200",
+      "phone_is_contact": false,
+      "source_kind": "municipal",
+      "source_url": "https://www.yamato-zaidan.or.jp/z_new/zaidan_sonota_facility.html",
+      "fetched_at": "2026-12-16T00:00:00Z"
+    },
+    {
+      "municipality_code": "42321",
+      "municipality": "東彼杵町",
+      "prefecture": "長崎県",
+      "name": "新港グラウンド",
+      "address": "長崎県東彼杵郡東彼杵町蔵本郷1708番地9",
+      "phone": null,
+      "phone_is_contact": false,
+      "source_kind": "municipal",
+      "source_url": "https://www.kyoui.higashisonogi.jp/facility/facility-04/index.html",
+      "fetched_at": "2026-12-16T00:00:00Z"
+    },
+    {
+      "municipality_code": "44208",
+      "municipality": "竹田市",
+      "prefecture": "大分県",
+      "name": "竹田市総合運動公園 竹田丸福陸上競技場",
+      "address": "大分県竹田市大字竹田1320番地",
+      "phone": "0974-63-4980",
+      "phone_is_contact": false,
+      "source_kind": "municipal",
+      "source_url": "https://www.taketa-sports.jp/sports?cat=gg",
+      "fetched_at": "2026-12-16T00:00:00Z"
+    },
+    {
+      "municipality_code": "44208",
+      "municipality": "竹田市",
+      "prefecture": "大分県",
+      "name": "竹田市総合運動公園 竹田丸福多目的広場",
+      "address": "大分県竹田市大字竹田1320番地",
+      "phone": "0974-63-4980",
+      "phone_is_contact": false,
+      "source_kind": "municipal",
+      "source_url": "https://www.taketa-sports.jp/sports?cat=gg",
+      "fetched_at": "2026-12-16T00:00:00Z"
+    },
+    {
+      "municipality_code": "44208",
+      "municipality": "竹田市",
+      "prefecture": "大分県",
+      "name": "竹田市久住総合運動公園 陸上競技場",
+      "address": "大分県竹田市久住町大字久住2704番地2",
+      "phone": "0974-76-0717",
+      "phone_is_contact": false,
+      "source_kind": "municipal",
+      "source_url": "https://www.taketa-sports.jp/sports?cat=gg",
+      "fetched_at": "2026-12-16T00:00:00Z"
+    },
+    {
+      "municipality_code": "44208",
+      "municipality": "竹田市",
+      "prefecture": "大分県",
+      "name": "竹田市直入総合運動公園 多目的広場",
+      "address": "大分県竹田市直入町大字長湯8208番地10",
+      "phone": "0974-75-2240",
+      "phone_is_contact": false,
+      "source_kind": "municipal",
+      "source_url": "https://www.taketa-sports.jp/sports?cat=gg",
+      "fetched_at": "2026-12-16T00:00:00Z"
     }
   ]
 }
