@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:00:00Z",
+  "generated_at": "2026-12-16T00:00:00Z",
   "groups": [
     {
       "id": "G-02202-001",
@@ -140,6 +140,20 @@
       "source_year": null,
       "stale": false,
       "surveyed_at": "2026-11-24T00:00:00Z"
+    },
+    {
+      "id": "G-05203-176",
+      "prefecture": "秋田県",
+      "municipality": "横手市",
+      "municipality_code": "05203",
+      "name": "横手市グラウンド・ゴルフ連盟",
+      "kind": "連盟",
+      "place": "赤坂総合公園GG場",
+      "schedule": "月例会(5〜10月の日曜、R6年度)ほか各種大会",
+      "source_url": "https://yokote-taikyo.org/member/",
+      "source_year": "2024年度",
+      "stale": true,
+      "surveyed_at": "2026-12-16T00:00:00Z"
     },
     {
       "id": "G-05214-009",
@@ -996,6 +1010,34 @@
       "surveyed_at": "2026-12-15T00:00:00Z"
     },
     {
+      "id": "G-13209-177",
+      "prefecture": "東京都",
+      "municipality": "町田市",
+      "municipality_code": "13209",
+      "name": "町田市グラウンド・ゴルフ協会",
+      "kind": "協会",
+      "place": null,
+      "schedule": null,
+      "source_url": "https://www.machida-taikyo.com/pages/100/",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "G-13222-178",
+      "prefecture": "東京都",
+      "municipality": "東久留米市",
+      "municipality_code": "13222",
+      "name": "東久留米市グラウンド・ゴルフ協会",
+      "kind": "協会",
+      "place": null,
+      "schedule": "ふれあい大会を年2回(5月・3月)開催。東京都の交歓大会等に参加",
+      "source_url": "https://www.h-kurume-taikyo.org/kameidantai-r8plan/",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-16T00:00:00Z"
+    },
+    {
       "id": "G-13227-088",
       "prefecture": "東京都",
       "municipality": "羽村市",
@@ -1820,6 +1862,20 @@
       "source_year": null,
       "stale": false,
       "surveyed_at": "2026-11-24T00:00:00Z"
+    },
+    {
+      "id": "G-25214-179",
+      "prefecture": "滋賀県",
+      "municipality": "米原市",
+      "municipality_code": "25214",
+      "name": "NPO法人カモンスポーツクラブ",
+      "kind": "クラブ",
+      "place": null,
+      "schedule": null,
+      "source_url": "https://www.kamon310.com/memory",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-16T00:00:00Z"
     },
     {
       "id": "G-25214-136",
