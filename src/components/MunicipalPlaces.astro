@@ -3,7 +3,7 @@ import { jaDate } from '../data/places';
 import { buildPlacesView, type DetailCard } from '../data/places-view';
 import { getPrefMap } from '../data/pref-map';
 import type { OsmCourseExample } from '../data/osm-course-examples';
-import PlaceCard from './PlaceCard.astro';
+import PlaceMunicipality from './PlaceMunicipality.astro';
 import PlainPlaceRow from './PlainPlaceRow.astro';
 import ListingPlaceRow from './ListingPlaceRow.astro';
 import GroupRow from './GroupRow.astro';
@@ -41,6 +41,8 @@ const chipsByRow = (() => {
   }
   return ROW_ORDER.filter((r) => m.has(r)).map((r) => ({ row: r, chips: m.get(r)! }));
 })();
+// 住所・電話番号が載っていた施設は、市区町村ごとにまとめる（並びはこれまでと同じ、市区町村コード順）
+const cardGroups = [...view.cards.reduce((m, c) => m.set(c.code ?? 'other', [...(m.get(c.code ?? 'other') ?? []), c]), new Map<string, DetailCard[]>()).values()];
 // スマホで縦に長くならないよう、先頭だけ見せて、残りは「ほかの◯件を見る」にたたむ。
 const SHOW_CARDS = 12;
 const SHOW_PLAIN = 15;
@@ -53,6 +55,10 @@ const options = [...new Map([...view.chips.map((c) => [c.code, c.name] as const)
 const optionRows = options.length >= GROUP_CHIPS_FROM
   ? ROW_ORDER.map((r) => ({ row: r, items: options.filter((o) => rowLabelOf(readingOf(o.code)) === r) })).filter((g) => g.items.length > 0)
   : null;
+// 最初に見せるのは、合わせて SHOW_CARDS 件に届くまでの市区町村（市区町村の途中では切らない）
+let shownCount = 0;
+let headGroups = 0;
+while (headGroups < cardGroups.length && shownCount < SHOW_CARDS) shownCount += cardGroups[headGroups++].length;
 const moreSummary = 'tap-target cursor-pointer px-4 py-2 text-base font-bold text-green-800 focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-green-700';
 const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
 ---
@@ -100,14 +106,14 @@ const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
       {view.cards.length > 0 && (
         <section data-place-section aria-labelledby="places-detail-h">
           <h3 id="places-detail-h" class={h3}>住所・電話番号が載っていた施設（<span data-place-count>{view.cards.length}</span>件）</h3>
-          <ul role="list" class="mt-3 grid list-none grid-cols-1 gap-3 pl-0 sm:grid-cols-2">
-            {view.cards.slice(0, SHOW_CARDS).map((c) => <PlaceCard c={c} video={videoFor(c)} />)}
+          <ul role="list" class="mt-3 list-none space-y-3 pl-0">
+            {cardGroups.slice(0, headGroups).map((g, i) => <PlaceMunicipality id={`g${i}`} items={g} videoFor={videoFor} />)}
           </ul>
-          {view.cards.length > SHOW_CARDS && (
-            <details class="mt-3 rounded-xl border border-slate-300 bg-white" data-place-more>
-              <summary class={moreSummary}>ほかの{view.cards.length - SHOW_CARDS}件を見る</summary>
-              <ul role="list" class="grid list-none grid-cols-1 gap-3 p-3 sm:grid-cols-2">
-                {view.cards.slice(SHOW_CARDS).map((c) => <PlaceCard c={c} video={videoFor(c)} />)}
+          {cardGroups.length > headGroups && (
+            <details class="mt-3 rounded-xl border border-slate-300 bg-slate-50" data-place-more>
+              <summary class={moreSummary}>ほかの{view.cards.length - shownCount}件を見る</summary>
+              <ul role="list" class="list-none space-y-3 p-3 pl-3">
+                {cardGroups.slice(headGroups).map((g, i) => <PlaceMunicipality id={`g${i + headGroups}`} items={g} videoFor={videoFor} />)}
               </ul>
             </details>
           )}
@@ -273,6 +279,12 @@ const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
         li.hidden = !hit;
         if (hit) { n++; if (li.dataset.code) codes.add(li.dataset.code); }
       }
+      for (const block of root.querySelectorAll<HTMLElement>('[data-place-block]')) {
+        const shown = block.querySelectorAll('[data-place-item]:not([hidden])').length;
+        block.hidden = shown === 0;
+        const count = block.querySelector<HTMLElement>(`[data-block-count="${block.dataset.placeBlock}"]`);
+        if (count) { count.dataset.total ??= count.textContent ?? ''; count.textContent = active ? String(shown) : count.dataset.total; }
+      }
       for (const s of sections) {
         const shown = s.querySelectorAll('[data-place-item]:not([hidden])').length;
         s.hidden = shown === 0;
@@ -325,7 +337,7 @@ const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
     root?.querySelectorAll('.is-target').forEach((x) => x.classList.remove('is-target'));
     el.classList.add('is-target');
     el.setAttribute('tabindex', '-1');
-    el.scrollIntoView();
+    (el.closest<HTMLElement>('[data-place-block]')?.parentElement?.closest<HTMLElement>('[data-place-block]') ?? el).scrollIntoView();
     el.focus({ preventScroll: true });
     return true;
   };
