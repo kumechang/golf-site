@@ -5,6 +5,7 @@ import { jaDate } from '../data/places';
 import { osmCoursesCheckedAt } from '../data/osm-course-examples';
 import type { DetailCard } from '../data/places-view';
 import VideoEmbed, { type VideoItem } from './VideoEmbed.astro';
+import phoneDesks from '../../data/places/phone-desks.json';
 
 interface Props {
   id: string; // ページ内で重ならない番号
@@ -33,6 +34,19 @@ const common = (values: (string | null)[]) => {
 };
 
 const muniName = items[0].municipality ?? 'そのほか';
+// 「どこにかけるか」の表示。元のページに窓口の名前が書かれていればその名前、なければ自治体のページの問い合わせ先は「◯◯市の窓口」
+const desks = phoneDesks.desks as Record<string, string>;
+const deskOf = (c: DetailCard) => (c.url && c.phone ? desks[`${c.url}|${c.phone}`] ?? null : null);
+const isMunicipalPage = (url: string | null) => Boolean(url && /(\.lg\.jp|\/\/(www\.)?(city|town|vill|metro|pref)[.-])/.test(url));
+const placeOfCall = (rows: DetailCard[], contact: boolean): string | null => {
+  const names = [...new Set(rows.map(deskOf).filter((d): d is string => d !== null))];
+  if (names.length === 1) {
+    const d = names[0];
+    // 課・係・教育委員会には市区町村名を付ける。協会や管理事務所は、書かれた名前のまま
+    return /(課|係|教育委員会|教育委員会事務局)$/.test(d) && !d.includes(muniName) && muniName !== 'そのほか' ? `${muniName}${d}` : d;
+  }
+  return contact && rows.some((c) => isMunicipalPage(c.url)) && muniName !== 'そのほか' ? `${muniName}の窓口` : null;
+};
 const sharedUrl = common(items.map((c) => c.url));
 const sharedKind = common(items.map((c) => c.sourceText));
 const sharedSource = sharedKind ? sourceLine(sharedKind, items.filter((c) => c.sourceText === sharedKind)) : null;
@@ -43,8 +57,8 @@ for (const c of items) if (c.phone) byPhone.set(`${c.phone}|${c.phoneIsContact}`
 const shared = [...byPhone.values()].filter((v) => v.length >= 2);
 const others = items.filter((c) => !shared.some((v) => v.includes(c)));
 const blocks = [
-  ...shared.map((list, i) => ({ key: `${id}-${i}`, phone: list[0].phone, contact: list[0].phoneIsContact, list })),
-  ...(others.length > 0 ? [{ key: `${id}-r`, phone: null, contact: false, list: others }] : []),
+  ...shared.map((list, i) => ({ key: `${id}-${i}`, phone: list[0].phone, contact: list[0].phoneIsContact, to: placeOfCall(list, list[0].phoneIsContact), list })),
+  ...(others.length > 0 ? [{ key: `${id}-r`, phone: null, contact: false, to: null, list: others }] : []),
 ];
 ---
 
@@ -59,8 +73,8 @@ const blocks = [
     <div data-place-block={b.key} class="border-t border-slate-200 first-of-type:border-t-0">
       {b.phone && (
         <div class="px-4 pt-3">
-          <a href={telHref(b.phone)} class="flex min-h-[48px] flex-wrap items-center justify-center gap-x-3 rounded-lg bg-green-800 px-3 py-1 text-base font-bold text-white hover:bg-green-900"><span class="whitespace-nowrap">{b.contact ? '問い合わせ先に電話する' : '電話をかける'}</span><span class="whitespace-nowrap">{b.phone}</span></a>
-          <p class="mt-1 text-sm text-slate-700">下の<span data-block-count={b.key}>{b.list.length}</span>件の{b.contact ? '問い合わせ先です。施設の番号とは限りません。' : '番号です。'}</p>
+          <a href={telHref(b.phone)} class="flex min-h-[48px] flex-wrap items-center justify-center gap-x-3 rounded-lg bg-green-800 px-3 py-1 text-base font-bold text-white hover:bg-green-900"><span>{b.to ? `${b.to}に電話する` : b.contact ? '問い合わせ先に電話する' : '電話をかける'}</span><span class="whitespace-nowrap">{b.phone}</span></a>
+          <p class="mt-1 text-sm text-slate-700">下の<span data-block-count={b.key}>{b.list.length}</span>件の{b.contact ? '問い合わせ先です。' : '番号です。'}{b.contact && !b.to && '施設の番号とは限りません。'}</p>
         </div>
       )}
       <ul role="list" class="grid list-none grid-cols-1 gap-x-4 pl-0 sm:grid-cols-2">
@@ -74,10 +88,13 @@ const blocks = [
                 {c.address && <a href={mapUrl(c.address)} rel="nofollow noopener" target="_blank" data-gg-outbound="place-map" class={`tap-target inline-flex items-center whitespace-nowrap ${link}`}>地図で見る<span class="sr-only">：{c.name}</span></a>}
                 {c.url && c.url !== sharedUrl && <a href={c.url} rel="nofollow noopener" target="_blank" data-gg-outbound="place-source" class={`tap-target inline-flex items-center whitespace-nowrap ${link}`}>案内ページ<span class="sr-only">（{c.municipality}・{c.name}）</span></a>}
               </p>
+              {b.phone && <p class="hidden text-base print:block">電話 {b.phone}{b.to && `（${b.to}）`}</p>}
               {!b.phone && c.phone && (
                 <p class="text-base leading-snug text-slate-800">
                   <a href={telHref(c.phone)} class={`tap-target inline-flex items-center whitespace-nowrap text-base ${link}`}>電話 {c.phone}<span class="sr-only">（{c.name}）</span></a>
-                  {c.phoneIsContact && <span class="ml-2 text-sm text-slate-700">問い合わせ先（施設の番号とは限りません）</span>}
+                  {placeOfCall([c], c.phoneIsContact)
+                    ? <span class="ml-2 text-sm text-slate-700">{placeOfCall([c], c.phoneIsContact)}の番号</span>
+                    : c.phoneIsContact && <span class="ml-2 text-sm text-slate-700">問い合わせ先（施設の番号とは限りません）</span>}
                 </p>
               )}
               {c.note && <p class="text-sm text-slate-700">備考：{c.note}</p>}

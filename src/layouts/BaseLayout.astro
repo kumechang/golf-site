@@ -87,5 +87,16 @@ const organizationJsonLd = {
       <slot />
     </main>
     <Footer />
+    <script>
+      // 表が横にはみ出しているときだけ、「横にスクロールできます」の案内を出す
+      const mark = () => {
+        for (const t of document.querySelectorAll('.prose-article table')) {
+          t.classList.remove('can-scroll');
+          if (t.scrollWidth > t.clientWidth + 1) t.classList.add('can-scroll');
+        }
+      };
+      mark();
+      window.addEventListener('resize', mark);
+    </script>
   </body>
 </html>

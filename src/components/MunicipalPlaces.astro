@@ -314,6 +314,8 @@ const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
     // 下のほうで選び直したときは、結果の先頭が見える位置に戻る
     muni.addEventListener('change', () => {
       apply();
+      // 選んだ市区町村をURLに残す（URLを送ると、同じ市区町村が表示される）
+      history.replaceState(null, '', muni.value ? `#m-${muni.value}` : location.pathname + location.search);
       const grid = box.closest<HTMLElement>('[data-place-grid]');
       if (grid && grid.getBoundingClientRect().top < 0) grid.scrollIntoView();
     });
@@ -321,6 +323,7 @@ const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
       input.value = '';
       only.checked = false;
       muni.value = '';
+      history.replaceState(null, '', location.pathname + location.search);
       apply();
       input.focus();
     });
