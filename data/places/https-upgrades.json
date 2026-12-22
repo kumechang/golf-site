@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T00:00:00.000Z",
+  "checked_at": "2026-12-23T00:00:00.000Z",
   "upgrades": {
     "http://www.town.mitane.akita.jp/soshikikarasagasu/kyoikuiinkaijimukyoku/3/3377.html": "https://www.town.mitane.akita.jp/soshikikarasagasu/kyoikuiinkaijimukyoku/3/3377.html",
     "http://www.city.sanda.lg.jp/soshiki/14/gyomu/jumin_katsudo/5/12/4985.html": "https://www.city.sanda.lg.jp/soshiki/14/gyomu/jumin_katsudo/5/12/4985.html",
@@ -147,6 +147,8 @@
     "http://ys-park.jp/act-school/": "https://ys-park.jp/act-school/",
     "http://spowan.com/109-lesson-program-.html": "https://spowan.com/109-lesson-program-.html",
     "http://www.tokunoshima-town.org/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=9": "https://www.tokunoshima-town.org/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=9",
-    "http://www.town.kasamatsu.gifu.jp/docs/2026082800022/": "https://www.town.kasamatsu.gifu.jp/docs/2026082800022/"
+    "http://www.town.kasamatsu.gifu.jp/docs/2026082800022/": "https://www.town.kasamatsu.gifu.jp/docs/2026082800022/",
+    "http://www.town.kinko.lg.jp/syogai-h/sports_festa.html": "https://www.town.kinko.lg.jp/syogai-h/sports_festa.html",
+    "http://www.trymu.com/index.html": "https://www.trymu.com/index.html"
   }
 }
