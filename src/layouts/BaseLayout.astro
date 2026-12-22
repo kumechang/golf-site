@@ -87,6 +87,15 @@ const organizationJsonLd = {
       <slot />
     </main>
     <Footer />
+    <button type="button" data-to-top hidden class="fixed bottom-4 right-4 z-30 min-h-[48px] rounded-full border-2 border-green-800 bg-white px-4 text-base font-bold text-green-900 shadow-lg print:hidden">上へ戻る</button>
+    <script>
+      // 2画面ぶん下へ進んだら「上へ戻る」を出す
+      const up = document.querySelector<HTMLButtonElement>('[data-to-top]')!;
+      const showUp = () => { up.hidden = window.scrollY < window.innerHeight * 2; };
+      window.addEventListener('scroll', showUp, { passive: true });
+      up.addEventListener('click', () => window.scrollTo({ top: 0 }));
+      showUp();
+    </script>
     <script>
       // 表が横にはみ出しているときだけ、「横にスクロールできます」の案内を出す
       const mark = () => {

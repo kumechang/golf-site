@@ -11,7 +11,7 @@ const link = 'font-bold text-green-800 underline underline-offset-2 hover:text-g
   <span class="block text-base font-bold text-slate-900">{r.municipality}の案内ページ（{r.links.length}件）</span>
   <span class="flex flex-wrap items-center gap-x-4">
     {r.links.map((l, i) => (
-      <a href={l.url} rel="nofollow noopener" target="_blank" data-gg-outbound="place-source" class={`tap-target inline-flex items-center text-base ${link}`}>案内ページ{r.links.length > 1 ? i + 1 : ''}を見る<span class="sr-only">：{r.municipality}</span></a>
+      <a href={l.url} rel="nofollow noopener" target="_blank" data-gg-outbound="place-source" class={`tap-target inline-flex items-center text-base ${link}`}>案内ページ{r.links.length > 1 ? i + 1 : ''}を見る<span aria-hidden="true">↗</span><span class="sr-only">：{r.municipality}</span></a>
     ))}
   </span>
 </li>

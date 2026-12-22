@@ -14,7 +14,8 @@ interface Props {
 const { products, count = 3 } = Astro.props as Props;
 const fmt = new Intl.NumberFormat('ja-JP');
 const picks = products
-  .filter((p) => p.rating)
+  // 右用・左用の別が分からない手袋は、贈る品の目安にしない
+  .filter((p) => p.rating && !(p.tags.includes('glove') && p.handedness?.includes('確認できていません')))
   .sort((a, b) => b.rating!.count - a.rating!.count)
   .slice(0, count);
 const SHORT: Record<string, string> = {
@@ -27,7 +28,7 @@ const note = (p: Product) =>
   p.tags.includes('ball') ? 'ボールです。利き手を選びません。' : p.handedness ? '手袋です。右用・左用の別は、商品ページで確認できていません。' : '';
 ---
 
-{picks.length > 0 && (
+{picks.length >= 2 && (
   <section class="not-prose rounded-2xl border-2 border-green-800 bg-green-50 p-4 sm:p-5" aria-labelledby="gift-picks-h" id="gift-picks">
     <h2 id="gift-picks-h" class="text-xl font-bold leading-snug text-green-900">迷ったときの{picks.length}品（Amazonの評価件数が多い小物）</h2>
     <p class="mt-2 text-base leading-relaxed text-slate-800">贈る相手の好みが分からないときの目安です。この記事で紹介している小物のうち、Amazonの評価件数が多い{picks.length}品を並べました。</p>

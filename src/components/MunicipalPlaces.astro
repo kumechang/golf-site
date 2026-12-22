@@ -65,7 +65,7 @@ const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
 
 <section aria-labelledby="municipal-places-h" id="municipal-places" class:list={['mt-2 sm:mt-8', !filterable && 'lg:mx-auto lg:max-w-3xl']}>
   <div class="prose-article">
-    <h2 id="municipal-places-h">{prefName}の市区町村の案内に、グラウンドゴルフの記載がある施設</h2>
+    <h2 id="municipal-places-h" class="max-sm:!text-lg">{prefName}の市区町村の案内に、グラウンドゴルフの記載がある施設</h2>
   </div>
 
   {view.total === 0 ? (
@@ -102,10 +102,16 @@ const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
             <span>住所・電話番号のある施設だけ</span>
           </label>
           <p id="place-filter-status" role="status" class="mt-2 min-h-[1.5rem] text-base text-slate-800"></p>
+          <div class="mt-2 flex flex-wrap gap-2">
+            <button type="button" data-place-share class="tap-target rounded-lg border border-slate-500 bg-white px-2.5 text-sm font-bold text-slate-800 hover:bg-slate-50">このページを送る</button>
+            <button type="button" data-place-print class="tap-target rounded-lg border border-slate-500 bg-white px-2.5 text-sm font-bold text-slate-800 hover:bg-slate-50">このページを印刷する</button>
+          </div>
+          <p data-share-status role="status" class="text-base text-slate-800"></p>
+          <a href="/start/find-a-class/#電話やメールで問い合わせるとき" class={`tap-target mt-1 inline-flex items-center text-base ${link}`}>電話で聞くときの言い方を見る</a>
         </div>
       )}
 
-      <div class="min-w-0 lg:[&>section:first-child>h3]:mt-4">
+      <div data-place-results class="flex min-w-0 flex-col lg:[&>section:first-child>h3]:mt-4">
       {view.cards.length > 0 && (
         <section data-place-section aria-labelledby="places-detail-h">
           <h3 id="places-detail-h" class={h3}>住所・電話番号が載っていた施設（<span data-place-count>{view.cards.length}</span>件）</h3>
@@ -184,6 +190,8 @@ const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
           )}
         </section>
       )}
+      <p class="mt-4 text-base leading-relaxed text-slate-800">{view.total}件の内訳は、住所・電話番号が載っている施設{view.cards.length}件、載っていない施設{view.plain.length}件、案内ページ{view.total - view.cards.length - view.plain.length}件です。↗が付いたリンクは、新しい画面で開きます。</p>
+      <p data-town-help hidden class="mt-4 text-base leading-relaxed text-slate-800">ほかの場所やクラブを知りたいときは、<span data-town-name></span>のスポーツの担当課に尋ねてください。<a href="/start/find-a-class/#電話やメールで問い合わせるとき" class={link}>電話で聞くときの言い方を見る</a></p>
       {view.chips.length > 0 && (
         <details class="mt-8 rounded-lg border border-slate-300 bg-white">
           <summary class={moreSummary}>市区町村の一覧{chipsByRow && '（五十音順）'}</summary>
@@ -304,14 +312,39 @@ const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
       }
       for (const c of chips) c.hidden = active && !codes.has(c.dataset.code ?? '');
       root.querySelectorAll<HTMLElement>('[data-chip-group]').forEach((g) => { g.hidden = !g.querySelector('[data-place-chip]:not([hidden])'); });
+      // 市区町村を選んだときは、団体を先に出し、下に担当課への案内を出す
+      const results = root.querySelector<HTMLElement>('[data-place-results]');
+      results?.querySelector<HTMLElement>('[aria-labelledby="places-groups-h"]')?.classList.toggle('-order-1', muni.value !== '');
+      const help = root.querySelector<HTMLElement>('[data-town-help]');
+      if (help) {
+        help.hidden = muni.value === '';
+        help.querySelector<HTMLElement>('[data-town-name]')!.textContent = muni.selectedOptions[0]?.textContent ?? '';
+      }
       if (!active) { saved = null; status.textContent = ''; return; }
+      // 件数の内訳
+      const count = (sel: string) => root.querySelectorAll(`${sel} [data-place-item]:not([hidden])`).length;
+      const parts = [
+        [count('[aria-labelledby="places-detail-h"]'), '住所・電話番号が載っている施設'],
+        [count('[aria-labelledby="places-plain-h"]'), '載っていない施設'],
+        [count('[aria-labelledby="places-listing-h"]'), '案内ページ'],
+        [count('[aria-labelledby="places-groups-h"]'), '団体'],
+      ].filter(([v]) => (v as number) > 0).map(([v, label]) => `${label}${v}件`).join('、');
       status.textContent = n > 0
-        ? `${n}件（${codes.size}市区町村）が見つかりました。`
+        ? `${n}件${muni.value ? '' : `（${codes.size}市区町村）`}が見つかりました（${parts}）。`
         : `${raw ? `「${raw}」` : 'この条件'}に合う記載は見つかりませんでした。載っていないだけで、ないという意味ではありません。`;
     };
     input.addEventListener('input', apply);
     only.addEventListener('change', apply);
     // 下のほうで選び直したときは、結果の先頭が見える位置に戻る
+    box.querySelector('[data-place-print]')!.addEventListener('click', () => window.print());
+    // 送る: 端末の共有画面を開く。使えない端末では、アドレスをコピーする
+    box.querySelector('[data-place-share]')!.addEventListener('click', async () => {
+      const note = box.querySelector<HTMLElement>('[data-share-status]')!;
+      try {
+        if (navigator.share) await navigator.share({ title: document.title, url: location.href });
+        else { await navigator.clipboard.writeText(location.href); note.textContent = 'このページのアドレスをコピーしました'; }
+      } catch { /* 共有をやめたときは何もしない */ }
+    });
     muni.addEventListener('change', () => {
       apply();
       // 選んだ市区町村をURLに残す（URLを送ると、同じ市区町村が表示される）

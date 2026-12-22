@@ -34,14 +34,14 @@ const prefList = prefectures.map((p) => {
 });
 
 const jump = [
-  ...groups.map((g) => ({ id: g.slug, name: g.name })),
+  ...groups.map((g) => ({ id: g.slug, name: `${g.name}の予定へ` })),
   ...(wide.length ? [{ id: 'national-block', name: '全国・ブロック大会' }] : []),
   { id: 'not-listed', name: 'ここに載っていない地域の方へ' },
 ];
 
 const breadcrumbItems = [
   { name: 'トップ', href: '/' },
-  { name: '大会・地域の集まり情報', href: '/community/' },
+  { name: '大会', href: '/community/' },
   { name: '地域別の大会予定表', href: Astro.url.pathname },
 ];
 
@@ -60,7 +60,7 @@ const link = 'font-bold text-green-800 underline underline-offset-2 hover:text-g
 
   <div id="events-page" class="mx-auto max-w-3xl px-4 pb-20 pt-6" data-confirmed={confirmedAt ?? undefined} data-stale-days={STALE_DAYS}>
     <header>
-      <a href="/community/" class="inline-block rounded-full bg-indigo-50 px-3 py-1 text-sm font-bold text-indigo-700">大会・地域の集まり情報</a>
+      <a href="/community/" class="inline-block rounded-full bg-indigo-50 px-3 py-1 text-sm font-bold text-indigo-700">大会</a>
       <h1 class="mt-3 text-3xl font-bold leading-snug text-slate-900 sm:text-4xl">地域別の大会予定表（掲載は一部の地域）</h1>
       <p class="mt-4 text-base leading-relaxed text-slate-700">
         グラウンドゴルフの今後の大会を、地域ごとに眺められるページです。参加を勧めるものではなく、どんな大会がいつ、どこで開かれるのかを知る手がかりとして使えます。

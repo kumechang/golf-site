@@ -8,6 +8,7 @@ import { getProductsByIds } from '../../data/products';
 import { articleImages } from '../../data/article-images';
 import PrefectureLinks from '../../components/PrefectureLinks.astro';
 import GiftPicks from '../../components/GiftPicks.astro';
+import GiftBudget from '../../components/GiftBudget.astro';
 import { articleGuides } from '../../data/article-guides';
 
 export async function getStaticPaths() {
@@ -62,7 +63,10 @@ const entrances = guide?.entrances
 >
   {article.id === 'gift-guide' && (
     <Fragment slot="lead">
-      <GiftPicks products={relatedProducts} />
+      <div class="space-y-6">
+        <GiftBudget products={relatedProducts} />
+        <GiftPicks products={relatedProducts} />
+      </div>
     </Fragment>
   )}
 
@@ -76,7 +80,7 @@ const entrances = guide?.entrances
     <div class="not-prose mt-10">
       <h2 id="article-products" class="text-2xl font-bold text-slate-900">{article.data.productsHeading ?? '商品の例'}</h2>
       {article.data.articleType === 'comparison' && relatedProducts.length > 2 && (
-        <div class="mt-5">
+        <div class="mt-5 lg:relative lg:left-1/2 lg:w-[60rem] lg:-translate-x-1/2">
           <ProductComparisonTable products={relatedProducts} />
         </div>
       )}
