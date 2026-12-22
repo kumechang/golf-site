@@ -1,0 +1,98 @@
+---
+// 住所・電話番号が載っていた施設を、市区町村ごとにまとめて出す（県ページの「施設を探す」節）。
+// 同じ市区町村で2件以上が同じ電話番号のときは、番号を1回だけ出す。案内ページと出典も、まとまりの中で同じなら1回だけ出す。
+import { jaDate } from '../data/places';
+import { osmCoursesCheckedAt } from '../data/osm-course-examples';
+import type { DetailCard } from '../data/places-view';
+import VideoEmbed, { type VideoItem } from './VideoEmbed.astro';
+
+interface Props {
+  id: string; // ページ内で重ならない番号
+  items: DetailCard[];
+  videoFor: (c: DetailCard) => VideoItem | undefined;
+}
+
+const { id, items, videoFor } = Astro.props as Props;
+const link = 'font-bold text-green-800 underline underline-offset-2 hover:text-green-900';
+const mapUrl = (address: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
+const telHref = (phone: string) => `tel:${phone.replace(/[^0-9+]/g, '')}`;
+// 出典は、種類（市区町村のページ／Web上の公開情報など）が同じものを1つにまとめ、日付は期間で示す
+const sourceLine = (kind: string, rows: DetailCard[]) => {
+  const dates = rows.map((c) => (c.place ? jaDate(c.place.surveyedAt) : null)).filter((d): d is string => d !== null);
+  if (dates.length === 0) return `出典：${kind}（${osmCoursesCheckedAt}確認）`;
+  const sorted = rows.filter((c) => c.place).map((c) => c.place!.surveyedAt).sort();
+  const from = jaDate(sorted[0]), to = jaDate(sorted[sorted.length - 1]);
+  return `出典：${kind}（${from === to ? from : `${from}から${to.replace(/^\d{4}年/, '')}`}${kind.startsWith('Web') ? '確認' : '取得'}）`;
+};
+// まとまりの中で2件以上に共通して、いちばん多い値。違う施設には、その施設の行に個別に出す
+const common = (values: (string | null)[]) => {
+  const n = new Map<string, number>();
+  for (const v of values) if (v) n.set(v, (n.get(v) ?? 0) + 1);
+  const top = [...n].sort((a, b) => b[1] - a[1])[0];
+  return top && top[1] >= 2 ? top[0] : null;
+};
+
+const muniName = items[0].municipality ?? 'そのほか';
+const sharedUrl = common(items.map((c) => c.url));
+const sharedKind = common(items.map((c) => c.sourceText));
+const sharedSource = sharedKind ? sourceLine(sharedKind, items.filter((c) => c.sourceText === sharedKind)) : null;
+const otherSource = sharedKind !== null && items.some((c) => c.sourceText !== sharedKind);
+// 電話番号ごとにまとめる。2件以上が同じ番号のものが先、ほかは後ろにまとめる
+const byPhone = new Map<string, DetailCard[]>();
+for (const c of items) if (c.phone) byPhone.set(`${c.phone}|${c.phoneIsContact}`, [...(byPhone.get(`${c.phone}|${c.phoneIsContact}`) ?? []), c]);
+const shared = [...byPhone.values()].filter((v) => v.length >= 2);
+const others = items.filter((c) => !shared.some((v) => v.includes(c)));
+const blocks = [
+  ...shared.map((list, i) => ({ key: `${id}-${i}`, phone: list[0].phone, contact: list[0].phoneIsContact, list })),
+  ...(others.length > 0 ? [{ key: `${id}-r`, phone: null, contact: false, list: others }] : []),
+];
+---
+
+<li class="list-none rounded-xl border border-slate-300 bg-white shadow-sm" data-place-block={id}>
+  <div class="border-b border-slate-200 px-4 py-2">
+    <h4 class="text-lg font-bold leading-snug text-slate-900">{muniName}<span class="ml-1 text-base font-normal text-slate-700">（<span data-block-count={id}>{items.length}</span>件）</span></h4>
+    {sharedUrl && (
+      <a href={sharedUrl} rel="nofollow noopener" target="_blank" data-gg-outbound="place-source" class={`tap-target inline-flex items-center text-base ${link}`}>{muniName}の案内ページを見る</a>
+    )}
+  </div>
+  {blocks.map((b) => (
+    <div data-place-block={b.key} class="border-t border-slate-200 first-of-type:border-t-0">
+      {b.phone && (
+        <div class="px-4 pt-3">
+          <a href={telHref(b.phone)} class="flex min-h-[48px] flex-wrap items-center justify-center gap-x-3 rounded-lg bg-green-800 px-3 py-1 text-base font-bold text-white hover:bg-green-900"><span class="whitespace-nowrap">{b.contact ? '問い合わせ先に電話する' : '電話をかける'}</span><span class="whitespace-nowrap">{b.phone}</span></a>
+          <p class="mt-1 text-sm text-slate-700">下の<span data-block-count={b.key}>{b.list.length}</span>件の{b.contact ? '問い合わせ先です。施設の番号とは限りません。' : '番号です。'}</p>
+        </div>
+      )}
+      <ul role="list" class="grid list-none grid-cols-1 gap-x-4 pl-0 sm:grid-cols-2">
+        {b.list.map((c) => {
+          const video = videoFor(c);
+          return (
+            <li id={c.anchor} class="list-none px-4 py-2" data-place-item data-detail="1" data-code={c.code ?? undefined} data-search={c.search}>
+              <span class="block min-w-0 break-words text-base font-bold leading-snug text-slate-900">{c.name}</span>
+              {c.address && <p class="text-base leading-snug text-slate-800">{c.address}</p>}
+              <p class="flex flex-wrap items-center gap-x-6 text-base">
+                {c.address && <a href={mapUrl(c.address)} rel="nofollow noopener" target="_blank" data-gg-outbound="place-map" class={`tap-target inline-flex items-center whitespace-nowrap ${link}`}>地図で見る<span class="sr-only">：{c.name}</span></a>}
+                {c.url && c.url !== sharedUrl && <a href={c.url} rel="nofollow noopener" target="_blank" data-gg-outbound="place-source" class={`tap-target inline-flex items-center whitespace-nowrap ${link}`}>案内ページ<span class="sr-only">（{c.municipality}・{c.name}）</span></a>}
+              </p>
+              {!b.phone && c.phone && (
+                <p class="text-base leading-snug text-slate-800">
+                  <a href={telHref(c.phone)} class={`tap-target inline-flex items-center whitespace-nowrap text-base ${link}`}>電話 {c.phone}<span class="sr-only">（{c.name}）</span></a>
+                  {c.phoneIsContact && <span class="ml-2 text-sm text-slate-700">問い合わせ先（施設の番号とは限りません）</span>}
+                </p>
+              )}
+              {c.note && <p class="text-sm text-slate-700">備考：{c.note}</p>}
+              {c.alsoNames.length > 0 && <p class="text-sm text-slate-700">同じ所在地・電話番号の施設：{c.alsoNames.join('、')}</p>}
+              {c.sourceText !== sharedKind && <p class="text-sm text-slate-700">{sourceLine(c.sourceText, [c])}</p>}
+              {video && (
+                <div class="mt-2 border-t border-slate-100 pt-3">
+                  <VideoEmbed video={video} noticeId={`video-${video.id}-notice`} showNotice />
+                </div>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  ))}
+  {sharedSource && <p class="border-t border-slate-200 px-4 py-2 text-sm text-slate-700">{otherSource && '個別に書いていない施設の'}{sharedSource}</p>}
+</li>
