@@ -28,7 +28,7 @@ const sourceLine = c.place
     </p>
   )}
   {c.phone && (
-    <a href={telHref(c.phone)} class="mt-2 flex min-h-[48px] items-center justify-center whitespace-nowrap rounded-lg bg-green-800 px-4 text-base font-bold text-white hover:bg-green-900">{c.phoneIsContact ? '問い合わせ先に電話する' : '電話をかける'}　{c.phone}<span class="sr-only">（{c.name}）</span></a>
+    <a href={telHref(c.phone)} class="mt-2 flex min-h-[48px] flex-wrap items-center justify-center gap-x-3 rounded-lg bg-green-800 px-3 py-1 text-base font-bold text-white hover:bg-green-900"><span class="whitespace-nowrap">{c.phoneIsContact ? '問い合わせ先に電話する' : '電話をかける'}</span><span class="whitespace-nowrap">{c.phone}</span><span class="sr-only">（{c.name}）</span></a>
   )}
   {c.phone && c.phoneIsContact && <p class="mt-1 text-sm text-slate-700">施設の番号とは限りません。</p>}
   {c.note && <p class="mt-2 text-sm text-slate-700">備考：{c.note}</p>}

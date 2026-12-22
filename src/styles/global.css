@@ -38,9 +38,9 @@ body {
   }
 }
 
-/* 固定ヘッダーにジャンプ先の見出しが隠れないようにする（モバイルはヘッダーが2段で高い） */
+/* 固定ヘッダーにジャンプ先の見出しが隠れないようにする（スマホはヘッダーを固定しないので、少しの余白だけ） */
 html {
-  scroll-padding-top: 11rem;
+  scroll-padding-top: 1rem;
 }
 @media (min-width: 48rem) {
   html {

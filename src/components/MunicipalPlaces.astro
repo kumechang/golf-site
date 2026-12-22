@@ -46,11 +46,18 @@ const SHOW_CARDS = 12;
 const SHOW_PLAIN = 15;
 const SHOW_LISTINGS = 12;
 const SHOW_GROUPS = 12;
+// 市区町村の選択欄。施設か団体が載っている市区町村を、読みの順に並べる（多い県は五十音の行で区切る）
+const options = [...new Map([...view.chips.map((c) => [c.code, c.name] as const), ...groups.map((g) => [g.code, g.municipality] as const)])]
+  .map(([code, name]) => ({ code, name, reading: readingOf(code) ?? 'ん' + name }))
+  .sort((a, b) => a.reading.localeCompare(b.reading, 'ja'));
+const optionRows = options.length >= GROUP_CHIPS_FROM
+  ? ROW_ORDER.map((r) => ({ row: r, items: options.filter((o) => rowLabelOf(readingOf(o.code)) === r) })).filter((g) => g.items.length > 0)
+  : null;
 const moreSummary = 'tap-target cursor-pointer px-4 py-2 text-base font-bold text-green-800 focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-green-700';
 const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
 ---
 
-<section aria-labelledby="municipal-places-h" id="municipal-places" class="mt-12">
+<section aria-labelledby="municipal-places-h" id="municipal-places" class="mt-2 sm:mt-8">
   <div class="prose-article">
     <h2 id="municipal-places-h">{prefName}の市区町村の案内に、グラウンドゴルフの記載がある施設</h2>
   </div>
@@ -61,12 +68,117 @@ const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
     </p>
   ) : (
     <>
-      <p class="mt-4 text-base leading-relaxed text-slate-800">
-        {prefName}内の市区町村の案内ページのうち、グラウンドゴルフの記載があったものへのリンクをまとめました。調べた範囲の例で、すべてではありません。{view.municipalityCount}市区町村・{view.total}件です。{surveyed && <><time datetime={view.from!}>{surveyed}</time>に、</>}各市区町村のページで調べたもので、その後に変わっていることがあります。
-      </p>
+      <p class="mt-3 text-base leading-relaxed text-slate-800">{view.municipalityCount}市区町村・{view.total}件を載せています。</p>
+      {filterable && (
+        <div class="mt-4 rounded-xl border border-slate-300 bg-slate-50 p-4" data-place-filter hidden>
+          <label for="place-muni" class="block text-base font-bold text-slate-900">市区町村から探す</label>
+          <select id="place-muni" data-place-muni class="mt-2 min-h-[48px] w-full rounded-lg border border-slate-500 bg-white px-3 text-base text-slate-900">
+            <option value="">すべての市区町村</option>
+            {optionRows
+              ? optionRows.map((r) => <optgroup label={r.row}>{r.items.map((o) => <option value={o.code}>{o.name}</option>)}</optgroup>)
+              : options.map((o) => <option value={o.code}>{o.name}</option>)}
+          </select>
+          <label for="place-filter" class="mt-3 block text-base font-bold text-slate-900">市区町村名・施設名・団体名で絞り込む</label>
+          <div class="mt-2 flex gap-2">
+            <input
+              id="place-filter"
+              type="search"
+              autocomplete="off"
+              placeholder="例：運動公園"
+              class="min-h-[44px] w-full min-w-0 rounded-lg border border-slate-500 bg-white px-3 text-base text-slate-900 placeholder:text-slate-600"
+            />
+            <button type="button" data-place-clear hidden class="tap-target shrink-0 rounded-lg border border-slate-500 bg-white px-4 text-base font-bold text-slate-800 hover:bg-slate-50">クリア</button>
+          </div>
+          <label class="tap-target mt-2 flex cursor-pointer items-center gap-3 text-base text-slate-900">
+            <input type="checkbox" data-place-detail-only class="h-6 w-6 shrink-0 accent-green-800" />
+            <span>住所・電話番号のある施設だけ</span>
+          </label>
+          <p id="place-filter-status" role="status" class="mt-2 min-h-[1.5rem] text-base text-slate-800"></p>
+        </div>
+      )}
+
+      {view.cards.length > 0 && (
+        <section data-place-section aria-labelledby="places-detail-h">
+          <h3 id="places-detail-h" class={h3}>住所・電話番号が載っていた施設（<span data-place-count>{view.cards.length}</span>件）</h3>
+          <ul role="list" class="mt-3 grid list-none grid-cols-1 gap-3 pl-0 sm:grid-cols-2">
+            {view.cards.slice(0, SHOW_CARDS).map((c) => <PlaceCard c={c} video={videoFor(c)} />)}
+          </ul>
+          {view.cards.length > SHOW_CARDS && (
+            <details class="mt-3 rounded-xl border border-slate-300 bg-white" data-place-more>
+              <summary class={moreSummary}>ほかの{view.cards.length - SHOW_CARDS}件を見る</summary>
+              <ul role="list" class="grid list-none grid-cols-1 gap-3 p-3 sm:grid-cols-2">
+                {view.cards.slice(SHOW_CARDS).map((c) => <PlaceCard c={c} video={videoFor(c)} />)}
+              </ul>
+            </details>
+          )}
+          <p class="mt-3 text-base leading-relaxed text-slate-800">
+            市区町村のページに載っていた住所・電話番号、または個別に調べたものです。各カードの出典をご覧ください。{view.hasOsm && '一部の施設は、地図の共同編集プロジェクト OpenStreetMap の情報を手がかりにしています。'}営業状況や利用条件は変わることがあるため、訪問前に各施設へご確認ください。
+          </p>
+          {view.hasOsm && (
+            <p class="mt-3 text-sm text-slate-700">
+              地図データ出典：<a href="https://www.openstreetmap.org/copyright" rel="nofollow noopener" target="_blank" class={link}>© OpenStreetMap contributors</a>（ODbLライセンス）。
+            </p>
+          )}
+        </section>
+      )}
+
+      {view.plain.length > 0 && (
+        <section data-place-section aria-labelledby="places-plain-h">
+          <h3 id="places-plain-h" class={h3}>住所・電話番号が載っていない施設（<span data-place-count>{view.plain.length}</span>件）</h3>
+          <p class="mt-2 text-base leading-relaxed text-slate-800">市区町村の案内に施設名とグラウンドゴルフの記載があったものです。住所・電話番号は、案内ページでご確認ください。</p>
+          <ul role="list" class="mt-3 list-none divide-y divide-slate-200 rounded-xl border border-slate-300 bg-white pl-0">
+            {view.plain.slice(0, SHOW_PLAIN).map((r) => <PlainPlaceRow r={r} />)}
+          </ul>
+          {view.plain.length > SHOW_PLAIN && (
+            <details class="mt-3 rounded-xl border border-slate-300 bg-white" data-place-more>
+              <summary class={moreSummary}>ほかの{view.plain.length - SHOW_PLAIN}件を見る</summary>
+              <ul role="list" class="list-none divide-y divide-slate-200 border-t border-slate-200 pl-0">
+                {view.plain.slice(SHOW_PLAIN).map((r) => <PlainPlaceRow r={r} />)}
+              </ul>
+            </details>
+          )}
+        </section>
+      )}
+
+      {view.listings.length > 0 && (
+        <section data-place-section data-listing-section aria-labelledby="places-listing-h">
+          <h3 id="places-listing-h" class={h3}>施設名が載っていない案内ページ（<span data-place-count>{view.listings.length}</span>市区町村）</h3>
+          <p class="mt-2 text-base leading-relaxed text-slate-800">市区町村の施設の案内ページのうち、グラウンドゴルフの記載があったものです。どの施設に記載があるかは、リンク先でご覧いただけます。1つの市区町村につき、3件までを載せています。</p>
+          <ul role="list" class="mt-3 list-none divide-y divide-slate-200 rounded-xl border border-slate-300 bg-white pl-0">
+            {view.listings.slice(0, SHOW_LISTINGS).map((r) => <ListingPlaceRow r={r} />)}
+          </ul>
+          {view.listings.length > SHOW_LISTINGS && (
+            <details class="mt-3 rounded-xl border border-slate-300 bg-white" data-place-more>
+              <summary class={moreSummary}>ほかの{view.listings.length - SHOW_LISTINGS}市区町村を見る</summary>
+              <ul role="list" class="list-none divide-y divide-slate-200 border-t border-slate-200 pl-0">
+                {view.listings.slice(SHOW_LISTINGS).map((r) => <ListingPlaceRow r={r} />)}
+              </ul>
+            </details>
+          )}
+        </section>
+      )}
+
+      {groups.length > 0 && (
+        <section data-place-section aria-labelledby="places-groups-h">
+          <h3 id="places-groups-h" class={h3}>市区町村の資料に載っていた団体（<span data-place-count>{groups.length}</span>件）</h3>
+          <p class="mt-2 text-base leading-relaxed text-slate-800">市区町村の資料（案内ページやPDF）に載っていた、グラウンドゴルフの団体です。調べた範囲の例で、すべてではありません。入会や見学は、元のページか、市区町村の窓口に尋ねてください。</p>
+          <ul role="list" class="mt-3 list-none divide-y divide-slate-200 rounded-xl border border-slate-300 bg-white pl-0">
+            {groups.slice(0, SHOW_GROUPS).map((g) => <GroupRow g={g} />)}
+          </ul>
+          {groups.length > SHOW_GROUPS && (
+            <details class="mt-3 rounded-xl border border-slate-300 bg-white" data-place-more>
+              <summary class={moreSummary}>ほかの{groups.length - SHOW_GROUPS}件を見る</summary>
+              <ul role="list" class="list-none divide-y divide-slate-200 border-t border-slate-200 pl-0">
+                {groups.slice(SHOW_GROUPS).map((g) => <GroupRow g={g} />)}
+              </ul>
+            </details>
+          )}
+        </section>
+      )}
       {view.chips.length > 0 && (
-        <nav aria-label="市区町村から探す" class="mt-6">
-          <p class="text-base font-bold text-slate-900">市区町村から探す{chipsByRow && '（五十音順）'}</p>
+        <details class="mt-8 rounded-lg border border-slate-300 bg-white">
+          <summary class={moreSummary}>市区町村の一覧{chipsByRow && '（五十音順）'}</summary>
+          <nav aria-label="市区町村の一覧" class="px-4 pb-4">
           {chipsByRow ? (
             chipsByRow.map((g) => (
               <div class="mt-3" data-chip-group>
@@ -89,30 +201,15 @@ const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
               ))}
             </ul>
           )}
-        </nav>
+          </nav>
+        </details>
       )}
 
-      {filterable && (
-        <div class="mt-6 rounded-xl border border-slate-300 bg-slate-50 p-4" data-place-filter hidden>
-          <label for="place-filter" class="block text-base font-bold text-slate-900">市区町村名・施設名・団体名で絞り込む</label>
-          <div class="mt-2 flex gap-2">
-            <input
-              id="place-filter"
-              type="search"
-              autocomplete="off"
-              placeholder="例：運動公園"
-              class="min-h-[44px] w-full min-w-0 rounded-lg border border-slate-500 bg-white px-3 text-base text-slate-900 placeholder:text-slate-600"
-            />
-            <button type="button" data-place-clear hidden class="tap-target shrink-0 rounded-lg border border-slate-500 bg-white px-4 text-base font-bold text-slate-800 hover:bg-slate-50">クリア</button>
-          </div>
-          <label class="tap-target mt-2 flex cursor-pointer items-center gap-3 text-base text-slate-900">
-            <input type="checkbox" data-place-detail-only class="h-6 w-6 shrink-0 accent-green-800" />
-            <span>住所・電話番号のある施設だけ</span>
-          </label>
-          <p id="place-filter-status" role="status" class="mt-2 min-h-[1.5rem] text-base text-slate-800"></p>
-        </div>
-      )}
+      {map && <PrefMap map={map} prefName={prefName} states={view.states} counts={view.counts} targets={targets} />}
 
+      <p class="mt-8 text-base leading-relaxed text-slate-800">
+        {prefName}内の市区町村の案内ページのうち、グラウンドゴルフの記載があったものへのリンクをまとめました。調べた範囲の例で、すべてではありません。{surveyed && <><time datetime={view.from!}>{surveyed}</time>に、</>}各市区町村のページで調べたもので、その後に変わっていることがあります。
+      </p>
       <p class="mt-3 text-base leading-relaxed text-slate-800">
         確認できたのは「市区町村の案内に記載がある」ところまでです。利用できるか、予約・料金・使える方は、出かける前に市区町村か施設へ確認してください。載っていない市区町村は「ない」ではなく「未確認」です。
       </p>
@@ -125,86 +222,6 @@ const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
         </ul>
       </details>
 
-      {map && <PrefMap map={map} prefName={prefName} states={view.states} counts={view.counts} targets={targets} />}
-
-      {view.cards.length > 0 && (
-        <section data-place-section aria-labelledby="places-detail-h">
-          <h3 id="places-detail-h" class={h3}>住所・電話番号が載っていた施設（{view.cards.length}件）</h3>
-          <p class="mt-2 text-base leading-relaxed text-slate-800">
-            市区町村のページに載っていた住所・電話番号、または個別に調べたものです。各カードの出典をご覧ください。{view.hasOsm && '一部の施設は、地図の共同編集プロジェクト OpenStreetMap の情報を手がかりにしています。'}営業状況や利用条件は変わることがあるため、訪問前に各施設へご確認ください。
-          </p>
-          <ul role="list" class="mt-3 grid list-none grid-cols-1 gap-3 pl-0 sm:grid-cols-2">
-            {view.cards.slice(0, SHOW_CARDS).map((c) => <PlaceCard c={c} video={videoFor(c)} />)}
-          </ul>
-          {view.cards.length > SHOW_CARDS && (
-            <details class="mt-3 rounded-xl border border-slate-300 bg-white" data-place-more>
-              <summary class={moreSummary}>ほかの{view.cards.length - SHOW_CARDS}件を見る</summary>
-              <ul role="list" class="grid list-none grid-cols-1 gap-3 p-3 sm:grid-cols-2">
-                {view.cards.slice(SHOW_CARDS).map((c) => <PlaceCard c={c} video={videoFor(c)} />)}
-              </ul>
-            </details>
-          )}
-          {view.hasOsm && (
-            <p class="mt-3 text-sm text-slate-700">
-              地図データ出典：<a href="https://www.openstreetmap.org/copyright" rel="nofollow noopener" target="_blank" class={link}>© OpenStreetMap contributors</a>（ODbLライセンス）。
-            </p>
-          )}
-        </section>
-      )}
-
-      {view.plain.length > 0 && (
-        <section data-place-section aria-labelledby="places-plain-h">
-          <h3 id="places-plain-h" class={h3}>住所・電話番号が載っていない施設（{view.plain.length}件）</h3>
-          <p class="mt-2 text-base leading-relaxed text-slate-800">市区町村の案内に施設名とグラウンドゴルフの記載があったものです。住所・電話番号は、案内ページでご確認ください。</p>
-          <ul role="list" class="mt-3 list-none divide-y divide-slate-200 rounded-xl border border-slate-300 bg-white pl-0">
-            {view.plain.slice(0, SHOW_PLAIN).map((r) => <PlainPlaceRow r={r} />)}
-          </ul>
-          {view.plain.length > SHOW_PLAIN && (
-            <details class="mt-3 rounded-xl border border-slate-300 bg-white" data-place-more>
-              <summary class={moreSummary}>ほかの{view.plain.length - SHOW_PLAIN}件を見る</summary>
-              <ul role="list" class="list-none divide-y divide-slate-200 border-t border-slate-200 pl-0">
-                {view.plain.slice(SHOW_PLAIN).map((r) => <PlainPlaceRow r={r} />)}
-              </ul>
-            </details>
-          )}
-        </section>
-      )}
-
-      {view.listings.length > 0 && (
-        <section data-place-section data-listing-section aria-labelledby="places-listing-h">
-          <h3 id="places-listing-h" class={h3}>施設名が載っていない案内ページ（{view.listings.length}市区町村）</h3>
-          <p class="mt-2 text-base leading-relaxed text-slate-800">市区町村の施設の案内ページのうち、グラウンドゴルフの記載があったものです。どの施設に記載があるかは、リンク先でご覧いただけます。1つの市区町村につき、3件までを載せています。</p>
-          <ul role="list" class="mt-3 list-none divide-y divide-slate-200 rounded-xl border border-slate-300 bg-white pl-0">
-            {view.listings.slice(0, SHOW_LISTINGS).map((r) => <ListingPlaceRow r={r} />)}
-          </ul>
-          {view.listings.length > SHOW_LISTINGS && (
-            <details class="mt-3 rounded-xl border border-slate-300 bg-white" data-place-more>
-              <summary class={moreSummary}>ほかの{view.listings.length - SHOW_LISTINGS}市区町村を見る</summary>
-              <ul role="list" class="list-none divide-y divide-slate-200 border-t border-slate-200 pl-0">
-                {view.listings.slice(SHOW_LISTINGS).map((r) => <ListingPlaceRow r={r} />)}
-              </ul>
-            </details>
-          )}
-        </section>
-      )}
-
-      {groups.length > 0 && (
-        <section data-place-section aria-labelledby="places-groups-h">
-          <h3 id="places-groups-h" class={h3}>市区町村の資料に載っていた団体（{groups.length}件）</h3>
-          <p class="mt-2 text-base leading-relaxed text-slate-800">市区町村の資料（案内ページやPDF）に載っていた、グラウンドゴルフの団体です。調べた範囲の例で、すべてではありません。入会や見学は、元のページか、市区町村の窓口に尋ねてください。</p>
-          <ul role="list" class="mt-3 list-none divide-y divide-slate-200 rounded-xl border border-slate-300 bg-white pl-0">
-            {groups.slice(0, SHOW_GROUPS).map((g) => <GroupRow g={g} />)}
-          </ul>
-          {groups.length > SHOW_GROUPS && (
-            <details class="mt-3 rounded-xl border border-slate-300 bg-white" data-place-more>
-              <summary class={moreSummary}>ほかの{groups.length - SHOW_GROUPS}件を見る</summary>
-              <ul role="list" class="list-none divide-y divide-slate-200 border-t border-slate-200 pl-0">
-                {groups.slice(SHOW_GROUPS).map((g) => <GroupRow g={g} />)}
-              </ul>
-            </details>
-          )}
-        </section>
-      )}
     </>
   )}
 
@@ -212,7 +229,7 @@ const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
     <p class="mt-6 text-base text-slate-700">市区町村の読み仮名：<a href="https://www.soumu.go.jp/denshijiti/code.html" rel="nofollow noopener" target="_blank" class={link}>総務省「全国地方公共団体コード」</a>による。</p>
   )}
   <p class="mt-8 text-base leading-relaxed text-slate-800">
-    お住まいの市区町村が載っていない場合は、市区町村のスポーツ振興課や社会福祉協議会に、グラウンドゴルフができる場所を尋ねてみてください。上の「{prefName}グラウンド・ゴルフ協会の窓口」も手がかりになります。
+    お住まいの市区町村が載っていない場合は、市区町村のスポーツ振興課や社会福祉協議会に、グラウンドゴルフができる場所を尋ねてみてください。下の「{prefName}グラウンド・ゴルフ協会の窓口」も手がかりになります。
   </p>
   <p class="mt-3 text-base leading-relaxed text-slate-800">
     当サイトは、市区町村とは関係のない個人運営の情報サイトです。この一覧は、各市区町村が作ったものではありません。掲載内容に誤りがある場合や、掲載を望まれない場合は、<a class={link} href="/about/">サイトについて／運営者情報</a>のお問い合わせ先までご連絡ください。内容を確認のうえ、対応します。調べ方は<a class={link} href="/about/#places">こちら</a>です。
@@ -232,6 +249,7 @@ const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
     box.hidden = false;
     const input = box.querySelector<HTMLInputElement>('input[type=search]')!;
     const only = box.querySelector<HTMLInputElement>('[data-place-detail-only]')!;
+    const muni = box.querySelector<HTMLSelectElement>('[data-place-muni]')!;
     const clear = box.querySelector<HTMLButtonElement>('[data-place-clear]')!;
     const status = box.querySelector<HTMLElement>('#place-filter-status')!;
     const items = [...root.querySelectorAll<HTMLElement>('[data-place-item]')];
@@ -244,21 +262,27 @@ const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
     const apply = () => {
       const raw = input.value.trim();
       const q = norm(raw);
-      const active = q !== '' || only.checked;
+      const active = q !== '' || only.checked || muni.value !== '';
       clear.hidden = !active;
       // 絞り込みを始めた時点の開閉を覚えておき、クリアしたときに戻す
       if (active && !saved) saved = new Map(more.map((d) => [d, d.open]));
       let n = 0;
       const codes = new Set<string>();
       for (const li of items) {
-        const hit = (q === '' || norm(li.dataset.search ?? '').includes(q)) && (!only.checked || li.dataset.detail === '1');
+        const hit = (q === '' || norm(li.dataset.search ?? '').includes(q)) && (!only.checked || li.dataset.detail === '1') && (muni.value === '' || li.dataset.code === muni.value);
         li.hidden = !hit;
         if (hit) { n++; if (li.dataset.code) codes.add(li.dataset.code); }
       }
-      for (const s of sections) s.hidden = !s.querySelector('[data-place-item]:not([hidden])');
+      for (const s of sections) {
+        const shown = s.querySelectorAll('[data-place-item]:not([hidden])').length;
+        s.hidden = shown === 0;
+        const count = s.querySelector<HTMLElement>('[data-place-count]');
+        if (count) { count.dataset.total ??= count.textContent ?? ''; count.textContent = active ? String(shown) : count.dataset.total; }
+      }
       for (const d of more) {
         const any = Boolean(d.querySelector('[data-place-item]:not([hidden])'));
         d.hidden = active && !any;
+        d.classList.toggle('is-filtering', active);
         d.open = active ? any : (saved?.get(d) ?? d.open);
       }
       for (const c of chips) c.hidden = active && !codes.has(c.dataset.code ?? '');
@@ -270,9 +294,11 @@ const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
     };
     input.addEventListener('input', apply);
     only.addEventListener('change', apply);
+    muni.addEventListener('change', apply);
     clear.addEventListener('click', () => {
       input.value = '';
       only.checked = false;
+      muni.value = '';
       apply();
       input.focus();
     });
@@ -282,6 +308,16 @@ const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
   const jump = (hash: string): boolean => {
     const m = /^#m-(\d+)$/.exec(decodeURIComponent(hash));
     if (!m) return false;
+    // 絞り込み欄があるときは、その市区町村を選んだ状態にする（全部の折りたたみを開くと、ページが長くなるため）
+    const muni = root?.querySelector<HTMLSelectElement>('[data-place-muni]');
+    if (muni && [...muni.options].some((o) => o.value === m[1])) {
+      const input = root!.querySelector<HTMLInputElement>('input[type=search]')!;
+      const only = root!.querySelector<HTMLInputElement>('[data-place-detail-only]')!;
+      input.value = '';
+      only.checked = false;
+      muni.value = m[1];
+      muni.dispatchEvent(new Event('change'));
+    }
     const el = visibleOf(m[1])[0] ?? document.getElementById(`m-${m[1]}`);
     if (!el) return false;
     const d = el.closest('details');
@@ -299,3 +335,10 @@ const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
   });
   if (location.hash.startsWith('#m-')) jump(location.hash);
 </script>
+
+<style>
+  /* 絞り込み中は、「ほかの◯件を見る」の見出しと枠を消して、結果を続けて見せる */
+  [data-place-more].is-filtering > summary { display: none; }
+  [data-place-more].is-filtering { border-width: 0; }
+  [data-place-more].is-filtering > ul { padding-left: 0; padding-right: 0; }
+</style>
