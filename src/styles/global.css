@@ -177,10 +177,10 @@ button {
 
 /*
  * 横スクロールできることに気づきにくいという指摘（UXレビュー）への対応。
- * スクロールバーやフェードだけでは見落とされやすいため、画面幅が
- * 狭い場合のみ、はっきり文字で案内する。
+ * スクロールバーやフェードだけでは見落とされやすいため、表が実際に
+ * はみ出しているときだけ、はっきり文字で案内する（BaseLayout のスクリプトが can-scroll を付ける）。
  */
-.prose-article :where(table)::before {
+.prose-article table.can-scroll::before {
   content: '→ 表は横にスクロールできます';
   display: block;
   margin-bottom: 0.5rem;
@@ -189,11 +189,6 @@ button {
   color: var(--color-slate-500);
 }
 
-@media (min-width: 640px) {
-  .prose-article :where(table)::before {
-    display: none;
-  }
-}
 
 .prose-article :where(thead) {
   background-color: var(--color-slate-50);
@@ -271,4 +266,28 @@ button {
   margin: 0.75rem 0 0;
   font-size: 1rem;
   color: #334155;
+}
+
+/* 印刷: 操作の部品と地図は出さず、施設の名前と電話番号が別のページに分かれないようにする */
+@media print {
+  body > header,
+  body > footer,
+  nav[aria-label='このページの内容'],
+  [data-place-filter],
+  [data-pref-map] {
+    display: none !important;
+  }
+  /* 背景色が印刷されないと白い文字が消えるので、電話ボタンは黒い文字と枠にする */
+  a[href^='tel:'] {
+    color: #000 !important;
+    background: none !important;
+    border: 1px solid #000;
+  }
+  [data-place-item] {
+    break-inside: avoid;
+  }
+  h3,
+  h4 {
+    break-after: avoid;
+  }
 }
