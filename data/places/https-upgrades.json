@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T00:00:00.000Z",
+  "checked_at": "2026-12-22T00:00:00.000Z",
   "upgrades": {
     "http://www.town.mitane.akita.jp/soshikikarasagasu/kyoikuiinkaijimukyoku/3/3377.html": "https://www.town.mitane.akita.jp/soshikikarasagasu/kyoikuiinkaijimukyoku/3/3377.html",
     "http://www.city.sanda.lg.jp/soshiki/14/gyomu/jumin_katsudo/5/12/4985.html": "https://www.city.sanda.lg.jp/soshiki/14/gyomu/jumin_katsudo/5/12/4985.html",
@@ -142,6 +142,11 @@
     "http://kyoushin.org/sports/index.php?QBlog&mode=category&catname=%E6%95%99%E5%AE%A4": "https://kyoushin.org/sports/index.php?QBlog&mode=category&catname=%E6%95%99%E5%AE%A4",
     "http://kyoushin.org/sports/index.php?QBlog-20260708-1": "https://kyoushin.org/sports/index.php?QBlog-20260708-1",
     "http://sports-yonezawa.com/tamoku/price": "https://sports-yonezawa.com/tamoku/price",
-    "http://www.ssksports.com/shisetsu/kawachinagano/about": "https://www.ssksports.com/shisetsu/kawachinagano/about"
+    "http://www.ssksports.com/shisetsu/kawachinagano/about": "https://www.ssksports.com/shisetsu/kawachinagano/about",
+    "http://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=10": "https://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=10",
+    "http://ys-park.jp/act-school/": "https://ys-park.jp/act-school/",
+    "http://spowan.com/109-lesson-program-.html": "https://spowan.com/109-lesson-program-.html",
+    "http://www.tokunoshima-town.org/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=9": "https://www.tokunoshima-town.org/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=9",
+    "http://www.town.kasamatsu.gifu.jp/docs/2026082800022/": "https://www.town.kasamatsu.gifu.jp/docs/2026082800022/"
   }
 }
