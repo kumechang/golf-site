@@ -16,7 +16,7 @@ function isActive(href: string) {
 
 {/* スマホではメニューが2段で高いので固定しない（画面を広く使う）。幅が広い画面では固定する */}
 <header class="z-40 border-b border-slate-200 bg-white/95 backdrop-blur md:sticky md:top-0">
-  <div class="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3">
+  <div class="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-1.5 md:py-3">
     <a href="/" class="flex items-center gap-2 tap-target rounded-md">
       <span
         class="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-green-600 to-sky-500 text-white"
@@ -28,7 +28,7 @@ function isActive(href: string) {
         </svg>
       </span>
       <span class="text-lg font-bold text-slate-900 leading-tight">
-        グラウンドゴルフ<br class="sm:hidden" />入門ナビ
+        グラウンドゴルフ入門ナビ
       </span>
     </a>
 
@@ -60,7 +60,7 @@ function isActive(href: string) {
   </div>
 
   <nav aria-label="メインナビゲーション（モバイル）" class="border-t border-slate-100 md:hidden">
-    <ul class="flex flex-wrap gap-y-1 px-2 py-2">
+    <ul class="flex flex-wrap gap-y-1 px-2 py-1">
       <li class="shrink-0">
         <a href="/area/" class:list={['tap-target mx-0.5 inline-flex items-center rounded-full border-2 border-green-800 px-3 py-1.5 text-sm font-bold', isActive('/area/') ? 'bg-green-700 text-white' : 'bg-white text-green-900']} aria-current={isActive('/area/') ? 'page' : undefined}>地域で探す</a>
       </li>
