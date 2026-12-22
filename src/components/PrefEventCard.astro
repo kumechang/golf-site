@@ -21,6 +21,8 @@ const unknown = '元ページで確認';
 const pill = 'inline-flex items-center rounded-full border px-3 py-1 text-sm font-bold';
 const dt = 'w-24 max-w-[40%] shrink-0 font-bold text-slate-900';
 const isPast = variant === 'past';
+const reserveDay = /予備日/.test(e.name);
+const missing = [!e.target && '対象', !e.fee && '参加費', !e.deadline && '申込期限'].filter(Boolean).join('・');
 const wrap = isPast ? 'border-slate-200 bg-slate-50' : 'border-slate-300 bg-white';
 const dateHtml = e.start ? nowrap(e.start === e.end ? formatDate(e.start) : formatRange(e.start!, e.end!)) : '';
 const pastDate = e.start ? `${e.start.slice(0, 4)}年${Number(e.start.slice(5, 7))}月${Number(e.start.slice(8, 10))}日` : '';
@@ -36,6 +38,7 @@ const telHref = e.contactPhone ? `tel:${e.contactPhone.replace(/-/g, '')}` : nul
     {variant === 'upcoming' && <span class={`${pill} border-slate-500 bg-white text-slate-800`} data-ended hidden>終了</span>}
     {variant === 'upcoming' && e.deadline && <span class={`${pill} border-amber-500 bg-amber-50 text-amber-900`} data-closed-pill hidden={!closedApp}>申込期限が過ぎています</span>}
     {variant === 'upcoming' && residentOnly && <span class={`${pill} border-slate-400 bg-white text-slate-800`}>対象に住まいなどの条件があります</span>}
+    {reserveDay && <span class={`${pill} border-amber-500 bg-amber-50 text-amber-900`}>予備日（延期になったときに使う日）</span>}
     {e.cancelled && <span class={`${pill} border-red-400 bg-red-50 text-red-900`}>中止（元のページの記載）</span>}
     {e.postponed && !e.cancelled && <span class={`${pill} border-amber-400 bg-amber-50 text-amber-900`}>延期（元のページの記載）</span>}
     {e.kind === 'multi' && <span class={`${pill} border-indigo-300 bg-indigo-50 text-indigo-900`}>複数競技の大会（グラウンドゴルフを含む）</span>}
@@ -59,14 +62,15 @@ const telHref = e.contactPhone ? `tel:${e.contactPhone.replace(/-/g, '')}` : nul
         </dd>
       </div>
       <div class="flex gap-3"><dt class={dt}>場所</dt><dd class="min-w-0 break-words">{place || unknown}</dd></div>
-      <div class="flex gap-3"><dt class={dt}>対象</dt><dd class="min-w-0 break-words">{e.target ?? unknown}</dd></div>
-      <div class="flex gap-3"><dt class={dt}>参加費</dt><dd class="min-w-0 break-words">{e.fee ?? unknown}</dd></div>
-      <div class="flex gap-3">
-        <dt class={dt}>申込期限</dt>
-        <dd class="min-w-0 break-words">
-          {e.deadline ? <time datetime={e.deadline} set:html={nowrap(formatDate(e.deadline))} /> : unknown}
-        </dd>
-      </div>
+      {e.target && <div class="flex gap-3"><dt class={dt}>対象</dt><dd class="min-w-0 break-words">{e.target}</dd></div>}
+      {e.fee && <div class="flex gap-3"><dt class={dt}>参加費</dt><dd class="min-w-0 break-words">{e.fee}</dd></div>}
+      {e.deadline && (
+        <div class="flex gap-3">
+          <dt class={dt}>申込期限</dt>
+          <dd class="min-w-0 break-words"><time datetime={e.deadline} set:html={nowrap(formatDate(e.deadline))} /></dd>
+        </div>
+      )}
+      {missing && <p class="text-slate-700">{missing}は、元のページで確認してください。</p>}
       {(e.organizer || e.listedBy) && (
         <div class="flex gap-3">
           <dt class={dt}>{e.organizer ? '主催' : '掲載元'}</dt>

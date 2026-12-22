@@ -1,4 +1,5 @@
 ---
+import { priceLabel } from '../data/price-label';
 import { Image } from 'astro:assets';
 import type { Product } from '../data/products';
 import AmazonButton from './AmazonButton.astro';
@@ -14,11 +15,6 @@ const priceFormatter = new Intl.NumberFormat('ja-JP');
 
 const { product, large = false, compactNote = false } = Astro.props as Props;
 
-const bandLabel: Record<Product['priceBand'], string> = {
-  entry: 'エントリー帯',
-  standard: 'スタンダード帯',
-  premium: '上位モデル帯',
-};
 
 const bandColor: Record<Product['priceBand'], string> = {
   entry: 'bg-green-100 text-green-800',
@@ -27,10 +23,10 @@ const bandColor: Record<Product['priceBand'], string> = {
 };
 ---
 
-<div class="not-prose rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+<div id={`p-${product.id}`} class="not-prose rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
   <div class="flex flex-wrap items-center gap-2">
     <span class:list={['rounded-full px-3 py-1 text-xs font-bold', bandColor[product.priceBand]]}>
-      {bandLabel[product.priceBand]}
+      {priceLabel(product.priceYen)}
     </span>
   </div>
 

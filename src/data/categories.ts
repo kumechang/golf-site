@@ -54,7 +54,8 @@ export const categories: CategoryMeta[] = [
   },
   {
     slug: 'rules',
-    name: '上達・ルール',
+    name: 'ルール',
+    heading: '上達・ルール',
     shortName: 'ルール',
     description: '基本ルールやスコアの数え方、マナーを詳しく解説します。',
     metaTitle: 'グラウンドゴルフのルール・上達ガイド',
@@ -64,7 +65,8 @@ export const categories: CategoryMeta[] = [
   },
   {
     slug: 'community',
-    name: '大会・地域の集まり情報',
+    name: '大会',
+    heading: '大会・地域の集まり情報',
     shortName: '大会',
     description: 'お住まいの地域のクラブの探し方、大会の種類と参加資格の見方、大会に初めて出るときのガイドです。',
     metaTitle: 'グラウンドゴルフの大会・クラブの探し方ガイド',

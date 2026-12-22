@@ -3,6 +3,7 @@
 // カード形式だけだと、複数商品を横断して見比べるのにスクロールが必要になるため、
 // 一覧性を優先した簡易表を先に置く（営業視点レビューで指摘された「一覧比較ができない」対策）。
 // データはproducts.tsを単一の情報源とし、表側で価格・仕様等を書き起こさない。
+import { priceLabel } from '../data/price-label';
 import type { Product } from '../data/products';
 
 interface Props {
@@ -13,11 +14,6 @@ const { products } = Astro.props as Props;
 
 const priceFormatter = new Intl.NumberFormat('ja-JP');
 
-const bandLabel: Record<Product['priceBand'], string> = {
-  entry: 'エントリー帯',
-  standard: 'スタンダード帯',
-  premium: '上位モデル帯',
-};
 ---
 
 <div class="not-prose overflow-x-auto rounded-2xl border border-slate-200">
@@ -38,7 +34,7 @@ const bandLabel: Record<Product['priceBand'], string> = {
           <tr>
             <td class="px-4 py-3 align-top">
               <span class="whitespace-nowrap rounded-full bg-slate-100 px-2.5 py-1 text-xs font-bold text-slate-700">
-                {bandLabel[product.priceBand]}
+                {priceLabel(product.priceYen)}
               </span>
             </td>
             <td class="px-4 py-3 align-top font-semibold text-slate-900">{product.name}</td>

@@ -291,3 +291,10 @@ button {
     break-after: avoid;
   }
 }
+
+/* ページの大見出しは、言葉の切れ目で折り返す（対応していないブラウザでは、これまでどおり）。
+   長い言葉で画面からはみ出さないように、どうしても入らないときは途中でも折り返す。 */
+h1 {
+  word-break: auto-phrase;
+  overflow-wrap: anywhere;
+}
