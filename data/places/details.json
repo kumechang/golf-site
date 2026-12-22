@@ -12049,6 +12049,18 @@
       "source_kind": "municipal",
       "source_url": "https://www.taketa-sports.jp/sports?cat=gg",
       "fetched_at": "2026-12-16T00:00:00Z"
+    },
+    {
+      "municipality_code": "46225",
+      "municipality": "姶良市",
+      "prefecture": "鹿児島県",
+      "name": "ビーラインフットボールセンター",
+      "address": "鹿児島県姶良市平松2392",
+      "phone": "0995-66-4815",
+      "phone_is_contact": false,
+      "source_kind": "municipal",
+      "source_url": "https://ppp.seika-spc.co.jp/aira-undo/football/",
+      "fetched_at": "2026-12-22T00:00:00Z"
     }
   ]
 }

@@ -5317,6 +5317,16 @@
     },
     {
       "kind": "facility",
+      "name": "浅間台大公園運動広場",
+      "prefecture": "埼玉県",
+      "municipality": "上尾市",
+      "municipality_code": "11219",
+      "source_url": "https://ageoparks.com/asamadai/",
+      "surveyed_at": "2026-12-22T00:00:00Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
       "name": "しらこばと運動公園 陸上競技場",
       "prefecture": "埼玉県",
       "municipality": "越谷市",
@@ -21780,6 +21790,16 @@
       "municipality_code": "46223",
       "source_url": "https://www.city.minamikyushu.lg.jp/soshikikarasagasu/shakaikyoikuka/sportssuishin/1/141.html",
       "surveyed_at": "2026-10-18T00:05:31Z",
+      "flags": []
+    },
+    {
+      "kind": "facility",
+      "name": "ビーラインフットボールセンター",
+      "prefecture": "鹿児島県",
+      "municipality": "姶良市",
+      "municipality_code": "46225",
+      "source_url": "https://ppp.seika-spc.co.jp/aira-undo/football/",
+      "surveyed_at": "2026-12-22T00:00:00Z",
       "flags": []
     },
     {

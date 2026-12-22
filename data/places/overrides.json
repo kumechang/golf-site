@@ -543,6 +543,18 @@
     {
       "source_url": "https://www.city.hashimoto.lg.jp/material/files/group/64/R8_sports_youkou.pdf",
       "exclude": true
+    },
+    {
+      "source_url": "https://www.city.abiko.chiba.jp/event/taiikukan_sport/sports_riyo/tamokuteki0225.files/shiyouichiran08.pdf",
+      "exclude": true
+    },
+    {
+      "source_url": "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000046/46493/1-3keikakuzenntai.pdf",
+      "exclude": true
+    },
+    {
+      "source_url": "https://www.city.fukuyama.hiroshima.jp/site/sports/408865.html",
+      "exclude": true
     }
   ]
 }

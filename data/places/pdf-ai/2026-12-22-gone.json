@@ -1,0 +1,252 @@
+[
+  {
+    "url": "https://town.iwate.iwate.jp/town/accessmap/tamokuteki/?v=cat-accessmap&w=culture-map&x=culture-map",
+    "status": 200,
+    "hasGG": true,
+    "len": 4338,
+    "pdf": false,
+    "verdict": "残す",
+    "published": [
+      "place:facility:多目的グラウンド:岩手町",
+      "detail:岩手町多目的グラウンド:岩手町"
+    ]
+  },
+  {
+    "url": "https://town.iwate.iwate.jp/town/accessmap/sogoguraundo/?v=cat-accessmap&w=culture-map&x=culture-map",
+    "status": 200,
+    "hasGG": true,
+    "len": 4597,
+    "pdf": false,
+    "verdict": "残す",
+    "published": [
+      "place:facility:総合グラウンド:岩手町",
+      "detail:総合グラウンド:岩手町"
+    ]
+  },
+  {
+    "url": "https://iruma-sports.jp/undo-park/",
+    "status": 200,
+    "hasGG": true,
+    "len": 17895,
+    "pdf": false,
+    "verdict": "残す",
+    "published": [
+      "place:facility:入間市運動公園:飯能市"
+    ]
+  },
+  {
+    "url": "https://iruma-sports.jp/taiikukan/",
+    "status": 200,
+    "hasGG": true,
+    "len": 24681,
+    "pdf": false,
+    "verdict": "残す",
+    "published": [
+      "place:facility:入間市市民体育館:飯能市"
+    ]
+  },
+  {
+    "url": "https://www.city.abiko.chiba.jp/event/taiikukan_sport/sports_riyo/tamokuteki0225.files/shiyouichiran08.pdf",
+    "status": 404,
+    "hasGG": false,
+    "len": 1787,
+    "pdf": false,
+    "verdict": "外す候補（404）",
+    "published": [
+      "place:facility:布佐下多目的広場:我孫子市"
+    ]
+  },
+  {
+    "url": "https://fukui-higashiyama.jp/facility/",
+    "status": 200,
+    "hasGG": true,
+    "len": 2973,
+    "pdf": false,
+    "verdict": "残す",
+    "published": [
+      "place:facility:福井市東山健康運動公園:福井市"
+    ]
+  },
+  {
+    "url": "https://www.city.higashiomi.shiga.jp/kids/shigashiomittedonnamachi/1006833/1006840.html",
+    "status": 200,
+    "hasGG": true,
+    "len": 4226,
+    "pdf": false,
+    "verdict": "残す",
+    "published": [
+      "place:facility:五個荘中央公園(ごかしょうちゅうおうこうえん):東近江市",
+      "detail:五個荘中央公園(ごかしょうちゅうおうこうえん):東近江市"
+    ]
+  },
+  {
+    "url": "https://www.city.uda.lg.jp/soshiki/30/",
+    "status": 200,
+    "hasGG": true,
+    "len": 3545,
+    "pdf": false,
+    "verdict": "残す",
+    "published": [
+      "place:listing::宇陀市"
+    ]
+  },
+  {
+    "url": "https://www.city.uda.lg.jp/soshiki/30/13208.html",
+    "status": 200,
+    "hasGG": true,
+    "len": 3689,
+    "pdf": false,
+    "verdict": "残す",
+    "published": [
+      "place:facility:心の森総合福祉公園グラウンド・ゴルフ場:宇陀市"
+    ]
+  },
+  {
+    "url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773043/file_contents/file_2026529517260_1.pdf",
+    "status": 200,
+    "hasGG": false,
+    "len": 0,
+    "pdf": true,
+    "verdict": "残す",
+    "published": [
+      "event:M-94e17cfd:公民館対抗グラウンド・ゴルフ大会:2026-06-20",
+      "event:M-e0393071:自治公民館対抗グラウンド・ゴルフ大会:2026-09-26"
+    ]
+  },
+  {
+    "url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773043/file_contents/file_20268285115234_1.pdf",
+    "status": 200,
+    "hasGG": false,
+    "len": 0,
+    "pdf": true,
+    "verdict": "残す",
+    "published": [
+      "event:M-2c061404:湯津上地区自治公民館対抗グラウンド・ゴルフ大会:2026-06-20",
+      "event:M-91022702:市公連グラウンド・ゴルフ大会:2026-09-26"
+    ]
+  },
+  {
+    "url": "https://www.city.abiko.chiba.jp/shisei/keikauhoushin/shogaigakushu/gohonmatukeikaku.files/0402gohonmatukeikakuzentai.pdf",
+    "status": 200,
+    "hasGG": false,
+    "len": 0,
+    "pdf": true,
+    "verdict": "残す",
+    "published": [
+      "place:facility:五本松運動広場:我孫子市",
+      "detail:五本松運動広場:我孫子市"
+    ]
+  },
+  {
+    "url": "https://www.town.hayama.lg.jp/material/files/group/23/R0812ground.pdf",
+    "status": 404,
+    "hasGG": false,
+    "len": 7237,
+    "pdf": false,
+    "verdict": "外す候補（404）",
+    "published": [
+      "event:M-7b2dd5b2:グラウンドゴルフフレンド葉山:2026-12-05"
+    ]
+  },
+  {
+    "url": "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000046/46493/1-3keikakuzenntai.pdf",
+    "status": 404,
+    "hasGG": false,
+    "len": 4058,
+    "pdf": false,
+    "verdict": "外す候補（404）",
+    "published": [
+      "place:facility:御津グラウンドゴルフ場:岡山市",
+      "place:facility:承芳ふれあい広場グラウンドゴルフ場:岡山市"
+    ]
+  },
+  {
+    "url": "https://www.city.hachioji.tokyo.jp/shisetsu/109/p011897.html",
+    "status": 200,
+    "hasGG": true,
+    "len": 4834,
+    "pdf": false,
+    "verdict": "残す",
+    "published": [
+      "place:facility:八王子のみどり公園:八王子市"
+    ]
+  },
+  {
+    "url": "https://www.city.minamiuonuma.niigata.jp/docs/946.html",
+    "status": 200,
+    "hasGG": true,
+    "len": 5155,
+    "pdf": false,
+    "verdict": "残す",
+    "published": [
+      "place:listing::南魚沼市"
+    ]
+  },
+  {
+    "url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/baraike.html",
+    "status": 200,
+    "hasGG": true,
+    "len": 3223,
+    "pdf": false,
+    "verdict": "残す",
+    "published": [
+      "place:facility:原池公園(ばらいけこうえん) 堺市:堺市",
+      "detail:原池公園:堺市"
+    ]
+  },
+  {
+    "url": "https://www.city.himeji.lg.jp/kanko/0000002946.html",
+    "status": 200,
+    "hasGG": true,
+    "len": 14368,
+    "pdf": false,
+    "verdict": "残す",
+    "published": [
+      "place:facility:付城公園:姫路市"
+    ]
+  },
+  {
+    "url": "https://www.city.fukuyama.hiroshima.jp/site/sports/408865.html",
+    "status": 404,
+    "hasGG": false,
+    "len": 1740,
+    "pdf": false,
+    "verdict": "外す候補（404）",
+    "published": [
+      "place:listing::福山市"
+    ]
+  },
+  {
+    "url": "https://www.city.ichinoseki.iwate.jp/archive/p20260917135853",
+    "status": 404,
+    "hasGG": false,
+    "len": 264433,
+    "pdf": false,
+    "verdict": "外す候補（404）",
+    "published": [
+      "event:M-548aab3b:グラウンドゴルフ大会:2026-10-25"
+    ]
+  },
+  {
+    "url": "https://www.city.yachiyo.lg.jp/soshiki/67/83901.html",
+    "status": 404,
+    "hasGG": false,
+    "len": 2921,
+    "pdf": false,
+    "verdict": "外す候補（404）",
+    "published": [
+      "event:M-b8fdbe77:阿蘇公民館主催講座「楽しく体を動かそう」~グラウンドゴルフ体験~(全3回):2026-10-01"
+    ]
+  },
+  {
+    "url": "https://www.town.oyodo.lg.jp/0000002065.html",
+    "status": 404,
+    "hasGG": false,
+    "len": 2377,
+    "pdf": false,
+    "verdict": "外す候補（404）",
+    "published": [
+      "event:M-c61e3a53:大淀町民スポーツフェスティバル:2026-11-29"
+    ]
+  }
+]
