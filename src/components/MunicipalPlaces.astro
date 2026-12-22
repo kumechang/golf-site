@@ -63,7 +63,7 @@ const moreSummary = 'tap-target cursor-pointer px-4 py-2 text-base font-bold tex
 const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
 ---
 
-<section aria-labelledby="municipal-places-h" id="municipal-places" class="mt-2 sm:mt-8">
+<section aria-labelledby="municipal-places-h" id="municipal-places" class:list={['mt-2 sm:mt-8', !filterable && 'lg:mx-auto lg:max-w-3xl']}>
   <div class="prose-article">
     <h2 id="municipal-places-h">{prefName}の市区町村の案内に、グラウンドゴルフの記載がある施設</h2>
   </div>
@@ -75,8 +75,10 @@ const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
   ) : (
     <>
       <p class="mt-3 text-base leading-relaxed text-slate-800">{view.municipalityCount}市区町村・{view.total}件を載せています。</p>
+      {/* 幅の広い画面では、左に絞り込み（スクロールしても残る）、右に結果 */}
+      <div data-place-grid class:list={[filterable && 'lg:grid lg:grid-cols-[19rem_minmax(0,1fr)] lg:items-start lg:gap-8']}>
       {filterable && (
-        <div class="mt-4 rounded-xl border border-slate-300 bg-slate-50 p-4" data-place-filter hidden>
+        <div class="mt-4 rounded-xl border border-slate-300 bg-slate-50 p-4 lg:sticky lg:top-24" data-place-filter hidden>
           <label for="place-muni" class="block text-base font-bold text-slate-900">市区町村から探す</label>
           <select id="place-muni" data-place-muni class="mt-2 min-h-[48px] w-full rounded-lg border border-slate-500 bg-white px-3 text-base text-slate-900">
             <option value="">すべての市区町村</option>
@@ -103,6 +105,7 @@ const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
         </div>
       )}
 
+      <div class="min-w-0 lg:[&>section:first-child>h3]:mt-4">
       {view.cards.length > 0 && (
         <section data-place-section aria-labelledby="places-detail-h">
           <h3 id="places-detail-h" class={h3}>住所・電話番号が載っていた施設（<span data-place-count>{view.cards.length}</span>件）</h3>
@@ -228,6 +231,8 @@ const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
         </ul>
       </details>
 
+      </div>
+      </div>
     </>
   )}
 
@@ -306,7 +311,12 @@ const h3 = 'mt-10 text-xl font-bold leading-snug text-slate-900';
     };
     input.addEventListener('input', apply);
     only.addEventListener('change', apply);
-    muni.addEventListener('change', apply);
+    // 下のほうで選び直したときは、結果の先頭が見える位置に戻る
+    muni.addEventListener('change', () => {
+      apply();
+      const grid = box.closest<HTMLElement>('[data-place-grid]');
+      if (grid && grid.getBoundingClientRect().top < 0) grid.scrollIntoView();
+    });
     clear.addEventListener('click', () => {
       input.value = '';
       only.checked = false;
