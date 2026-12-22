@@ -128,6 +128,20 @@
       "surveyed_at": "2026-11-24T00:00:00Z"
     },
     {
+      "id": "G-04203-326",
+      "prefecture": "宮城県",
+      "municipality": "塩竈市",
+      "municipality_code": "04203",
+      "name": "塩釜市グラウンド・ゴルフ協会",
+      "kind": "協会",
+      "place": null,
+      "schedule": null,
+      "source_url": "https://www.city.shiogama.miyagi.jp/soshiki/38/39108.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
       "id": "G-04205-232",
       "prefecture": "宮城県",
       "municipality": "気仙沼市",
@@ -548,6 +562,20 @@
       "surveyed_at": "2026-12-22T00:00:00Z"
     },
     {
+      "id": "G-07521-327",
+      "prefecture": "福島県",
+      "municipality": "三春町",
+      "municipality_code": "07521",
+      "name": "三春町グラウンドゴルフ協会",
+      "kind": "協会",
+      "place": null,
+      "schedule": null,
+      "source_url": "https://www.town.miharu.fukushima.jp/soshiki/12/taiikukyoukai.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
       "id": "G-07541-192",
       "prefecture": "福島県",
       "municipality": "広野町",
@@ -559,6 +587,20 @@
       "source_url": "https://www.town.hirono.fukushima.jp/kankousports/sports/1001783/1004589.html",
       "source_year": "2024年3月",
       "stale": true,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "G-08201-328",
+      "prefecture": "茨城県",
+      "municipality": "水戸市",
+      "municipality_code": "08201",
+      "name": "水戸市グラウンド・ゴルフ協会",
+      "kind": "協会",
+      "place": null,
+      "schedule": null,
+      "source_url": "https://www.city.mito.lg.jp/site/spo-jyo/77776.html",
+      "source_year": null,
+      "stale": false,
       "surveyed_at": "2026-12-22T00:00:00Z"
     },
     {
@@ -809,6 +851,20 @@
       "place": null,
       "schedule": null,
       "source_url": "https://www.town.mibu.tochigi.jp/docs/2024021900031/",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "G-10202-329",
+      "prefecture": "群馬県",
+      "municipality": "高崎市",
+      "municipality_code": "10202",
+      "name": "高崎はにわ郷グラウンド・ゴルフ協会",
+      "kind": "協会",
+      "place": null,
+      "schedule": null,
+      "source_url": "https://www.city.takasaki.gunma.jp/page/3294.html",
       "source_year": null,
       "stale": false,
       "surveyed_at": "2026-12-22T00:00:00Z"
@@ -1192,6 +1248,20 @@
       "surveyed_at": "2026-11-24T00:00:00Z"
     },
     {
+      "id": "G-11342-330",
+      "prefecture": "埼玉県",
+      "municipality": "嵐山町",
+      "municipality_code": "11342",
+      "name": "グラウンド・ゴルフ連盟",
+      "kind": "連盟",
+      "place": null,
+      "schedule": null,
+      "source_url": "https://www.town.ranzan.saitama.jp/0000003425.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
       "id": "G-11383-255",
       "prefecture": "埼玉県",
       "municipality": "神川町",
@@ -1231,6 +1301,20 @@
       "source_url": "https://www.town.sugito.lg.jp/page/1043.html",
       "source_year": null,
       "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "G-11464-331",
+      "prefecture": "埼玉県",
+      "municipality": "杉戸町",
+      "municipality_code": "11464",
+      "name": "堤グラウンドゴルフ愛好会",
+      "kind": "同好会",
+      "place": "南グラウンド(南地区)",
+      "schedule": null,
+      "source_url": "https://www.town.sugito.lg.jp/site/kyouiku/11563.html",
+      "source_year": "2024年3月",
+      "stale": true,
       "surveyed_at": "2026-12-22T00:00:00Z"
     },
     {
@@ -1329,6 +1413,20 @@
       "source_url": "https://www.city.matsudo.chiba.jp/iryoutoshi/healthcare/kenko_ouendan/gokou.html",
       "source_year": "平成30年",
       "stale": true,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "G-12207-332",
+      "prefecture": "千葉県",
+      "municipality": "松戸市",
+      "municipality_code": "12207",
+      "name": "常盤会",
+      "kind": "クラブ",
+      "place": "金ヶ作公園",
+      "schedule": null,
+      "source_url": "https://www.city.matsudo.chiba.jp/iryoutoshi/healthcare/kenko_ouendan/tokiwadaira.html",
+      "source_year": null,
+      "stale": false,
       "surveyed_at": "2026-12-22T00:00:00Z"
     },
     {
@@ -1708,6 +1806,20 @@
       "source_year": null,
       "stale": false,
       "surveyed_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "id": "G-13119-333",
+      "prefecture": "東京都",
+      "municipality": "板橋区",
+      "municipality_code": "13119",
+      "name": "高齢者スポーツ大学同窓会 グラウンド・ゴルフ部",
+      "kind": "クラブ",
+      "place": null,
+      "schedule": null,
+      "source_url": "https://www.city.itabashi.tokyo.jp/kenko/shien/1021911.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
     },
     {
       "id": "G-13121-263",
@@ -2144,6 +2256,20 @@
       "surveyed_at": "2026-11-24T00:00:00Z"
     },
     {
+      "id": "G-15211-334",
+      "prefecture": "新潟県",
+      "municipality": "見附市",
+      "municipality_code": "15211",
+      "name": "グラウンドゴルフ協会",
+      "kind": "協会",
+      "place": null,
+      "schedule": null,
+      "source_url": "https://www.city.mitsuke.niigata.jp/soshiki/4/2516.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
       "id": "G-17212-272",
       "prefecture": "石川県",
       "municipality": "野々市市",
@@ -2242,6 +2368,20 @@
       "surveyed_at": "2026-12-22T00:00:00Z"
     },
     {
+      "id": "G-21201-335",
+      "prefecture": "岐阜県",
+      "municipality": "岐阜市",
+      "municipality_code": "21201",
+      "name": "岐阜市グラウンド・ゴルフ協会",
+      "kind": "協会",
+      "place": null,
+      "schedule": null,
+      "source_url": "https://www.city.gifu.lg.jp/kankoubunka/sports/1011948/1005246.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
       "id": "G-21212-099",
       "prefecture": "岐阜県",
       "municipality": "土岐市",
@@ -2335,6 +2475,20 @@
       "place": null,
       "schedule": null,
       "source_url": "https://www.city.kaizu.lg.jp/kurashi/0000000936.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "G-21381-336",
+      "prefecture": "岐阜県",
+      "municipality": "神戸町",
+      "municipality_code": "21381",
+      "name": "グラウンドゴルフ協会",
+      "kind": "協会",
+      "place": null,
+      "schedule": null,
+      "source_url": "https://www.town.godo.gifu.jp/life/sho_supo/sho_supo12.html",
       "source_year": null,
       "stale": false,
       "surveyed_at": "2026-12-22T00:00:00Z"
@@ -2452,6 +2606,20 @@
       "surveyed_at": "2026-12-15T00:00:00Z"
     },
     {
+      "id": "G-22210-337",
+      "prefecture": "静岡県",
+      "municipality": "富士市",
+      "municipality_code": "22210",
+      "name": "富士市グラウンド・ゴルフ協会",
+      "kind": "協会",
+      "place": null,
+      "schedule": null,
+      "source_url": "https://www.city.fuji.shizuoka.jp/1015400000/p003479.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
       "id": "G-22214-281",
       "prefecture": "静岡県",
       "municipality": "藤枝市",
@@ -2461,6 +2629,20 @@
       "place": "巨石の森公園、岡部支所文館",
       "schedule": null,
       "source_url": "https://www.city.fujieda.shizuoka.jp/bunka/sports/sportsclub/1447731269096.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "G-22216-338",
+      "prefecture": "静岡県",
+      "municipality": "袋井市",
+      "municipality_code": "22216",
+      "name": "西遊会",
+      "kind": "クラブ",
+      "place": null,
+      "schedule": "毎週水・土曜日",
+      "source_url": "https://fukuroi-comicen.jp/comicen/asabawest/",
       "source_year": null,
       "stale": false,
       "surveyed_at": "2026-12-22T00:00:00Z"
@@ -2797,6 +2979,20 @@
       "place": null,
       "schedule": null,
       "source_url": "https://www.city.inazawa.aichi.jp/0000000516.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "G-23224-339",
+      "prefecture": "愛知県",
+      "municipality": "知多市",
+      "municipality_code": "23224",
+      "name": "グラウンドゴルフ運営委員会（レクリエーション・スポーツ運営委員会の1つ）",
+      "kind": null,
+      "place": null,
+      "schedule": null,
+      "source_url": "https://www.city.chita.lg.jp/docs/2014012300117/",
       "source_year": null,
       "stale": false,
       "surveyed_at": "2026-12-22T00:00:00Z"
@@ -3334,6 +3530,20 @@
       "surveyed_at": "2026-12-15T00:00:00Z"
     },
     {
+      "id": "G-27207-340",
+      "prefecture": "大阪府",
+      "municipality": "高槻市",
+      "municipality_code": "27207",
+      "name": "高槻市グラウンド・ゴルフ協会",
+      "kind": "協会",
+      "place": null,
+      "schedule": null,
+      "source_url": "https://www.city.takatsuki.osaka.jp/soshiki/61/4472.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
       "id": "G-27212-296",
       "prefecture": "大阪府",
       "municipality": "八尾市",
@@ -3432,6 +3642,20 @@
       "surveyed_at": "2026-12-15T00:00:00Z"
     },
     {
+      "id": "G-28100-341",
+      "prefecture": "兵庫県",
+      "municipality": "神戸市",
+      "municipality_code": "28100",
+      "name": "神戸市生涯体育大学同窓会 グラウンドゴルフ部",
+      "kind": null,
+      "place": null,
+      "schedule": "各部毎に開催日、曜日、会場、クラス分け等を決めています(毎月発行の行事表)",
+      "source_url": "https://www.kobe-spokyo.jp/comista/shisetsu_guide/syougaitaiiku",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
       "id": "G-28201-297",
       "prefecture": "兵庫県",
       "municipality": "姫路市",
@@ -3441,6 +3665,20 @@
       "place": null,
       "schedule": null,
       "source_url": "https://www.city.himeji.lg.jp/kanko/0000003835.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "G-28204-344",
+      "prefecture": "兵庫県",
+      "municipality": "西宮市",
+      "municipality_code": "28204",
+      "name": "スポーツクラブ21こまつ（グラウンドゴルフ）",
+      "kind": "クラブ",
+      "place": "小松小グラウンド",
+      "schedule": "中学生以上 第1・4土曜 第2日曜 13時00分~16時00分",
+      "source_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/komatsu.html",
       "source_year": null,
       "stale": false,
       "surveyed_at": "2026-12-22T00:00:00Z"
@@ -3474,6 +3712,48 @@
       "surveyed_at": "2026-12-15T00:00:00Z"
     },
     {
+      "id": "G-28204-348",
+      "prefecture": "兵庫県",
+      "municipality": "西宮市",
+      "municipality_code": "28204",
+      "name": "スポーツクラブ21安井（グラウンドゴルフ）",
+      "kind": "クラブ",
+      "place": "安井小グラウンド",
+      "schedule": "中学生以上 第1~4土曜 12時00分~14時30分",
+      "source_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/yasui.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "G-28204-353",
+      "prefecture": "兵庫県",
+      "municipality": "西宮市",
+      "municipality_code": "28204",
+      "name": "スポーツクラブ21瓦林（グラウンドゴルフ）",
+      "kind": "クラブ",
+      "place": "瓦林小グラウンド",
+      "schedule": "中学生以上 第1・4土曜 10時00分~12時00分、第2・3日曜 13時00分~16時00分",
+      "source_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/kawarabe.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "G-28204-350",
+      "prefecture": "兵庫県",
+      "municipality": "西宮市",
+      "municipality_code": "28204",
+      "name": "スポーツクラブ21甲東（グラウンドゴルフ）",
+      "kind": "クラブ",
+      "place": "甲東小グラウンド",
+      "schedule": "中学生以上 第1・3・5日曜 9時00分~11時00分、第2・4日曜 8時00分~10時00分",
+      "source_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/koto.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
       "id": "G-28204-304",
       "prefecture": "兵庫県",
       "municipality": "西宮市",
@@ -3488,6 +3768,20 @@
       "surveyed_at": "2026-12-22T00:00:00Z"
     },
     {
+      "id": "G-28204-343",
+      "prefecture": "兵庫県",
+      "municipality": "西宮市",
+      "municipality_code": "28204",
+      "name": "スポーツクラブ21上甲子園（グラウンドゴルフ）",
+      "kind": "クラブ",
+      "place": "上甲子園小グラウンド",
+      "schedule": "中学生以上 火曜・木曜 13時00分~15時00分、土曜 9時00分~11時30分",
+      "source_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/kamikoshien.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
       "id": "G-28204-298",
       "prefecture": "兵庫県",
       "municipality": "西宮市",
@@ -3497,6 +3791,62 @@
       "place": "船坂里山学校",
       "schedule": "水曜・金曜 9時30分~12時00分(中学生以上)",
       "source_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/funasaka.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "G-28204-351",
+      "prefecture": "兵庫県",
+      "municipality": "西宮市",
+      "municipality_code": "28204",
+      "name": "スポーツクラブ21大社（グラウンドゴルフ）",
+      "kind": "クラブ",
+      "place": "大社小グラウンド",
+      "schedule": "中学生以上 第1・3・5日曜 9時00分~11時00分",
+      "source_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/taisha.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "G-28204-347",
+      "prefecture": "兵庫県",
+      "municipality": "西宮市",
+      "municipality_code": "28204",
+      "name": "スポーツクラブ21段上西（グラウンドゴルフ）",
+      "kind": "クラブ",
+      "place": "段上西小グラウンド",
+      "schedule": "中学生以上 第1・2・4土曜 12時30分~15時00分、第3日曜 9時00分~11時30分",
+      "source_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/danjonishi.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "G-28204-354",
+      "prefecture": "兵庫県",
+      "municipality": "西宮市",
+      "municipality_code": "28204",
+      "name": "スポーツクラブ21東山台（グラウンドゴルフ）",
+      "kind": "クラブ",
+      "place": "東山台小グラウンド",
+      "schedule": "中学生以上 第2・4・5土曜 9時00分~12時00分(活動休止 8月1日~8月31日、12月28日~2月28日)",
+      "source_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/higashiyamadai.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "G-28204-345",
+      "prefecture": "兵庫県",
+      "municipality": "西宮市",
+      "municipality_code": "28204",
+      "name": "スポーツクラブ21浜脇（グラウンドゴルフ）",
+      "kind": "クラブ",
+      "place": "浜脇小グラウンド",
+      "schedule": "中学生以上 日曜 8時30分~10時30分",
+      "source_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/hamawaki.html",
       "source_year": null,
       "stale": false,
       "surveyed_at": "2026-12-22T00:00:00Z"
@@ -3530,6 +3880,20 @@
       "surveyed_at": "2026-12-22T00:00:00Z"
     },
     {
+      "id": "G-28204-352",
+      "prefecture": "兵庫県",
+      "municipality": "西宮市",
+      "municipality_code": "28204",
+      "name": "スポーツクラブ21鳴尾北（グラウンドゴルフ部）",
+      "kind": "クラブ",
+      "place": "鳴尾北小北グラウンド",
+      "schedule": "中学生以上 日曜 8時30分~11時00分(8月は休止)",
+      "source_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/naruokita.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
       "id": "G-28204-302",
       "prefecture": "兵庫県",
       "municipality": "西宮市",
@@ -3539,6 +3903,20 @@
       "place": "用海小グラウンド",
       "schedule": "第1・4・5日曜 13時30分~16時00分(社会人)",
       "source_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/yokai.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "G-28204-346",
+      "prefecture": "兵庫県",
+      "municipality": "西宮市",
+      "municipality_code": "28204",
+      "name": "瓦木スポーツクラブ21（グラウンドゴルフ）",
+      "kind": "クラブ",
+      "place": "瓦木小グラウンド",
+      "schedule": "中学生以上 第1土曜 13時00分~16時00分、第2土曜 9時00分~12時00分、第3・4日曜 13時00分~16時00分",
+      "source_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/kawaragi.html",
       "source_year": null,
       "stale": false,
       "surveyed_at": "2026-12-22T00:00:00Z"
@@ -3558,6 +3936,20 @@
       "surveyed_at": "2026-12-22T00:00:00Z"
     },
     {
+      "id": "G-28204-342",
+      "prefecture": "兵庫県",
+      "municipality": "西宮市",
+      "municipality_code": "28204",
+      "name": "深津スポーツクラブ21（グラウンドゴルフ）",
+      "kind": "クラブ",
+      "place": "深津小グラウンド",
+      "schedule": "中学生以上 第1・2・4日曜 13時00分~16時00分",
+      "source_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/hukazu.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
       "id": "G-28204-303",
       "prefecture": "兵庫県",
       "municipality": "西宮市",
@@ -3567,6 +3959,20 @@
       "place": "南甲子園小グラウンド、海浜公園",
       "schedule": "第1・3日曜 13時00分~16時00分(南甲子園小グラウンド)、月曜・水曜・金曜 9時00分~12時00分(海浜公園)(中学生以上)",
       "source_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/minamikoshien.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "G-28204-349",
+      "prefecture": "兵庫県",
+      "municipality": "西宮市",
+      "municipality_code": "28204",
+      "name": "樋ノ口スポーツクラブ21（グラウンドゴルフ）",
+      "kind": "クラブ",
+      "place": "樋ノ口小グラウンド",
+      "schedule": "中学生以上 第1・3・5土曜 第2・5日曜 8時30分~10時30分、第4土曜・第1日曜 10時00分~12時00分",
+      "source_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/hinokuchi.html",
       "source_year": null,
       "stale": false,
       "surveyed_at": "2026-12-22T00:00:00Z"
@@ -4006,6 +4412,20 @@
       "surveyed_at": "2026-12-22T00:00:00Z"
     },
     {
+      "id": "G-30209-355",
+      "prefecture": "和歌山県",
+      "municipality": "岩出市",
+      "municipality_code": "30209",
+      "name": "紀泉台楽生会グラウンドゴルフ（老人クラブ）",
+      "kind": "クラブ",
+      "place": "紀泉台グラウンド(紀泉台96-3、紀泉台自治会館の南側)",
+      "schedule": "毎週月曜日 午前9時~10時30分(祝日の場合や雨天時は火曜日に変更)。毎週木、金曜日の午前9時~練習(参加自由)。大会は年5回程度",
+      "source_url": "https://www.city.iwade.lg.jp/soshiki/8/1453.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
       "id": "G-30209-309",
       "prefecture": "和歌山県",
       "municipality": "岩出市",
@@ -4034,6 +4454,20 @@
       "surveyed_at": "2026-12-15T00:00:00Z"
     },
     {
+      "id": "G-30390-356",
+      "prefecture": "和歌山県",
+      "municipality": "印南町",
+      "municipality_code": "30390",
+      "name": "グランドゴルフ協会",
+      "kind": "協会",
+      "place": null,
+      "schedule": null,
+      "source_url": "https://www.town.wakayama-inami.lg.jp/0000000178.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
       "id": "G-31203-311",
       "prefecture": "鳥取県",
       "municipality": "倉吉市",
@@ -4060,6 +4494,20 @@
       "source_year": null,
       "stale": false,
       "surveyed_at": "2026-11-24T00:00:00Z"
+    },
+    {
+      "id": "G-33100-357",
+      "prefecture": "岡山県",
+      "municipality": "岡山市",
+      "municipality_code": "33100",
+      "name": "グラウンドゴルフクラブ（児童センターの学童クラブ）",
+      "kind": "クラブ",
+      "place": null,
+      "schedule": "毎月1回 土曜日",
+      "source_url": "https://www.city.okayama.jp/shisei/0000032387.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
     },
     {
       "id": "G-33213-167",
@@ -4230,6 +4678,48 @@
       "surveyed_at": "2026-12-22T00:00:00Z"
     },
     {
+      "id": "G-37364-358",
+      "prefecture": "香川県",
+      "municipality": "直島町",
+      "municipality_code": "37364",
+      "name": "直島町体育協会 グラウンドゴルフ部",
+      "kind": "協会",
+      "place": null,
+      "schedule": null,
+      "source_url": "https://www.town.naoshima.lg.jp/oshirase/kyoiku/taiiku.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "G-38215-359",
+      "prefecture": "愛媛県",
+      "municipality": "東温市",
+      "municipality_code": "38215",
+      "name": "グランドゴルフ振興会（東温市スポーツ協会の加盟団体）",
+      "kind": "協会",
+      "place": null,
+      "schedule": null,
+      "source_url": "https://www.city.toon.ehime.jp/soshiki/23/26996.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "G-39303-360",
+      "prefecture": "高知県",
+      "municipality": "田野町",
+      "municipality_code": "39303",
+      "name": "田野町体育会 グラウンドゴルフ部",
+      "kind": "クラブ",
+      "place": "新町公園グラウンド",
+      "schedule": "毎週 月、火、木曜日",
+      "source_url": "https://tanocho.jp/life/detail.php?hdnKey=143",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
       "id": "G-40202-169",
       "prefecture": "福岡県",
       "municipality": "大牟田市",
@@ -4300,6 +4790,20 @@
       "surveyed_at": "2026-12-22T00:00:00Z"
     },
     {
+      "id": "G-40231-361",
+      "prefecture": "福岡県",
+      "municipality": "那珂川市",
+      "municipality_code": "40231",
+      "name": "グランドゴルフ（那珂川市体育協会 加盟競技団体）",
+      "kind": "協会",
+      "place": null,
+      "schedule": null,
+      "source_url": "https://www.city.nakagawa.lg.jp/soshiki/39/taikyou.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
       "id": "G-40383-171",
       "prefecture": "福岡県",
       "municipality": "岡垣町",
@@ -4337,6 +4841,20 @@
       "place": "広川運動公園",
       "schedule": "毎週月・金曜日 (8月休み) 7時半から10時",
       "source_url": "https://www.town.hirokawa.fukuoka.jp/kanko_bunka_sports/sports/2028.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "G-41203-362",
+      "prefecture": "佐賀県",
+      "municipality": "鳥栖市",
+      "municipality_code": "41203",
+      "name": "鳥栖市グラウンド・ゴルフ協会",
+      "kind": "協会",
+      "place": null,
+      "schedule": null,
+      "source_url": "https://www.city.tosu.lg.jp/soshiki/12/28291.html",
       "source_year": null,
       "stale": false,
       "surveyed_at": "2026-12-22T00:00:00Z"
@@ -4468,6 +4986,20 @@
       "surveyed_at": "2026-12-15T00:00:00Z"
     },
     {
+      "id": "G-43403-363",
+      "prefecture": "熊本県",
+      "municipality": "大津町",
+      "municipality_code": "43403",
+      "name": "グラウンドゴルフ（大津町体育協会の種目協会）",
+      "kind": "協会",
+      "place": null,
+      "schedule": null,
+      "source_url": "https://www.town.ozu.kumamoto.jp/page/8107.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
       "id": "G-45402-224",
       "prefecture": "宮崎県",
       "municipality": "新富町",
@@ -4491,6 +5023,20 @@
       "place": "山塚運動広場",
       "schedule": null,
       "source_url": "https://www.town.kijo.lg.jp/sosikikarasagasu/kyouikuiinkai_kyouikuka/sport/1801.html",
+      "source_year": null,
+      "stale": false,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "G-46204-364",
+      "prefecture": "鹿児島県",
+      "municipality": "枕崎市",
+      "municipality_code": "46204",
+      "name": "グラウンドゴルフ協会（枕崎市スポーツ協会の加盟団体）",
+      "kind": "協会",
+      "place": null,
+      "schedule": null,
+      "source_url": "https://www.city.makurazaki.lg.jp/soshiki/bunka/26609.html",
       "source_year": null,
       "stale": false,
       "surveyed_at": "2026-12-22T00:00:00Z"
