@@ -716,6 +716,20 @@
       "surveyed_at": "2026-11-24T00:00:00Z"
     },
     {
+      "id": "G-12207-180",
+      "prefecture": "千葉県",
+      "municipality": "松戸市",
+      "municipality_code": "12207",
+      "name": "まつかぜ会",
+      "kind": null,
+      "place": "六高台スポーツ広場",
+      "schedule": "火曜日午前・金曜日午後（平成30年の記載）",
+      "source_url": "https://www.city.matsudo.chiba.jp/iryoutoshi/healthcare/kenko_ouendan/gokou.html",
+      "source_year": "平成30年",
+      "stale": true,
+      "surveyed_at": "2026-12-22T00:00:00Z"
+    },
+    {
       "id": "G-12217-024",
       "prefecture": "千葉県",
       "municipality": "柏市",
