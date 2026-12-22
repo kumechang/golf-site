@@ -128,9 +128,24 @@ for (const d of details.details) if (d.phone && MOBILE.test(d.phone)) { d.phone 
 details.details = details.details.filter((d) => d.address || d.phone);
 for (const e of events.events) if (e.contact_phone && MOBILE.test(e.contact_phone)) { e.contact_phone = null; blanked++; }
 console.log('携帯の番号を消した:', blanked);
+// ── 取り込んだあとの確認（verify-sources.mjs --since=2026-12-22、元のHTMLページと照合）で外すもの
+const DROP_EVENT_IDS = {
+  "M-2617cab7": "三芳町の放課後子ども教室（小学生向けの学校の事業）",
+  "M-8b58064f": "三芳町の放課後子ども教室（小学生向けの学校の事業）",
+  "M-93224ed3": "催しの中の体験ブース",
+  "M-f468d465": "催しの中の体験ブース",
+  "M-4883cb98": "催しの中の出展ブース",
+  "M-b2b73a4a": "元のページにグラウンド・ゴルフの記載が見当たらない（verify-sources）",
+  "M-f5ec1226": "月が変わると記載が消える嬉野市の行事カレンダー（12/6の取り込みと同じ扱い）",
+  "M-55fe724d": "月が変わると記載が消える嬉野市の行事カレンダー（12/6の取り込みと同じ扱い）"
+};
+for (const [id, why] of Object.entries(DROP_EVENT_IDS)) if (!(id in eventOv.exclude)) eventOv.exclude[id] = why;
+events.events = events.events.filter((e) => !(e.id in DROP_EVENT_IDS));
+for (const d of details.details) if (d.municipality === '伊東市' && d.name === '伊東市民運動場') d.address = null; // 元のページに住所が見当たらない
+details.details = details.details.filter((d) => d.address || d.phone);
 events.source_extracted_to = NOW;
 const w = (p, o) => writeFileSync(join(root, p), JSON.stringify(o, null, 2) + '\n');
-w('data/places/places.json', places); w('data/places/details.json', details); w('data/events/municipal.json', events); w('data/events/municipal-overrides.json', eventOv);
+w('data/places/places.json', places); w('data/places/details.json', details); w('data/events/municipal.json', events); w('data/events/municipal-overrides.json', eventOv); w('data/events/municipal-overrides.json', eventOv);
 if (reportPath) writeFileSync(reportPath, JSON.stringify(report, null, 1));
 const why = {};
 for (const x of report) why[`${x.kind}: ${x.reason.replace(/[:：].*$/, '')}`] = (why[`${x.kind}: ${x.reason.replace(/[:：].*$/, '')}`] ?? 0) + 1;
